@@ -1,0 +1,118 @@
+{
+  "destination_slug": "jinan",
+  "dimension": "ecology",
+  "title": "自然生态",
+  "overview": "济南的草木飞羽全跟着水土脾气走：1986年定为市树的垂柳贴着泉眼水畔垂丝，老商埠经纬路上的“法桐”穹顶与街头国槐、白蜡共同撑起北方绿荫；市鸟白鹭与湿地珍禽沿大明湖与黄河滩涂栖息，而常年约18℃的恒温泉水更在数九寒冬养出不冻的“水底绿洲”。",
+  "cards": [
+    {
+      "body_md": "来济南逛街，稍微留心头顶的树冠，就能按树种认出脚下街区的身世。老城区护城河、[[place.daming-lake|大明湖]]与[[place.qushuiting-street|曲水亭街]]旁，最抢眼的是1986年被市人大常委会正式定为市树的[[species.salix-babylonica|垂柳]]（同年当选市花的还有[[species.nelumbo-nucifera|荷花]]）。华北不少城市嫌柳树飘絮少种，济南却把垂柳供作门面，只因老城地下水位极浅——老话叫“水皮子浅”，柳根最喜湿润，泉水流到哪儿，柳丝就垂到哪儿，造就了[[work.laocan-youji|《老残游记》]]里“家家泉水，户户垂杨”的街头日常。\n\n拐进老城以西的经三路、经四路、纬四路，画风瞬间切换成两人合抱粗的“法国梧桐”。1904年[[event.jiaoji-railway-opening|胶济铁路通车]]、1905年济南设立[[concept.self-opened-commercial-port|自开商埠]]后，按织布“东西为经、南北为纬”划出棋盘路网，并在民国二三十年代陆续栽下大批[[species.platanus-acerifolia|二球悬铃木]]（俗称法桐）。它生长快、耐修剪、夏秋能搭出密不透风的绿色穹顶，成了老商埠洋房与红砖墙最默契的遮阳伞。\n\n而走出核心商埠与湖畔，真正撑起济南大部分干道绿荫的，还是[[species.sophora-japonica|国槐]]、白蜡与[[species.ginkgo-biloba|银杏]]这批北方土著。它们扛得住济南暖温带半湿润季风气候的冬春旱寒与偏碱钙质土，与法桐、垂柳错落混交，既防单一树种病害，也在秋风一起时把泉城街头染成金黄。",
+      "epistemic_tag": "verified_fact",
+      "hook": "游大明湖看垂柳，逛经三路却抬头见遮天蔽日的“法桐”——济南街头的行道树，藏着泉水老城与百年商埠的两套绿荫谱系。",
+      "id": "jinan-ecology-01",
+      "related_entities": [
+        "place.daming-lake",
+        "place.qushuiting-street",
+        "species.salix-babylonica",
+        "species.nelumbo-nucifera",
+        "work.laocan-youji",
+        "event.jiaoji-railway-opening",
+        "concept.self-opened-commercial-port",
+        "species.sophora-japonica",
+        "species.platanus-acerifolia",
+        "species.ginkgo-biloba"
+      ],
+      "scene_tags": [
+        "citywalk",
+        "on_site",
+        "dining_chat"
+      ],
+      "sources": [
+        {
+          "title": "济南商埠 - 维基百科",
+          "url": "https://zh.wikipedia.org/zh-cn/%E6%B5%8E%E5%8D%97%E5%95%86%E5%9F%A0"
+        },
+        {
+          "title": "济南：122年老商埠何时“串珠成链” - 新华网",
+          "url": "http://sd.xinhuanet.com/20260904/3f7ee94228e04d72af79999d9fce6a15/c.html"
+        },
+        {
+          "title": "玫瑰正式成为济南市市花！进入双市花时代 - 人民网",
+          "url": "http://sd.people.com.cn/BIG5/n2/2021/0421/c393199-34686401.html"
+        }
+      ],
+      "sub_category": "城市植物",
+      "takeaway": "区分济南老城与老商埠有个极简办法：贴水低垂的是市树垂柳，老洋房门口遮天蔽日的斑驳树干多半是民国栽下的“法桐”。",
+      "title": "垂柳、国槐与法桐：从市树到老街绿荫的树种图谱"
+    },
+    {
+      "body_md": "在济南看鸟，不需要专门钻进深山，沿着水网走就能读出一张生态成绩单。2008年11月，经过市民投票与专家论证，对水域洁净度和鱼虾丰度要求极高的[[species.egretta-garzetta|白鹭]]正式当选济南市鸟。清晨在[[place.daming-lake|大明湖]]湖心岛浅滩、小清河水岸或黄河滩地，常能看见它们身披雪羽、单腿静立伺机啄鱼的身影。而在市区行道树与千佛山林间，最常与人打照面的还有喜鹊、灰喜鹊和珠颈斑鸠这几类北方常见留鸟，清早走在[[species.platanus-acerifolia|法桐]]树下，头顶总少不了它们的喧闹。\n\n把视野从城心湖面拉向西郊的济西国家湿地公园与北部黄河滩涂湿地，济南作为东亚—澳大利西亚候鸟迁徙大通道重要驿站的分量就显出来了。近年来随着黄河流域生态修复与湿地补水持续推进，对清澈水域近乎苛刻的国家一级保护野生动物中华秋沙鸭屡屡现身；成片芦苇荡里，则住进了被称作“鸟中大熊猫”的中国特有珍禽——国家二级保护野生动物震旦鸦雀，专挑芦苇杆里的虫子啄食。一到隆冬，成群冬候银鸥顺着黄河与大明湖未冻的水面盘旋落脚，把原本萧瑟的北方水天点缀得热闹非凡。",
+      "epistemic_tag": "verified_fact",
+      "hook": "对水质挑剔到被称为“环保鸟”的白鹭敢在市中心筑巢安家，而城西湿地与黄河滩涂里，还藏着国宝级的秋沙鸭与震旦鸦雀。",
+      "id": "jinan-ecology-02",
+      "related_entities": [
+        "species.egretta-garzetta",
+        "place.daming-lake",
+        "species.platanus-acerifolia"
+      ],
+      "scene_tags": [
+        "on_site",
+        "pre_trip",
+        "citywalk"
+      ],
+      "sources": [
+        {
+          "title": "济南市鸟——白鹭 - 大众新闻",
+          "url": "https://m.dzplus.dzng.com/share/general/1/DZHN806949EZUFUBAUUF"
+        },
+        {
+          "title": "从白鹭到国宝级珍禽，济南的天空很热闹 - 凤凰网",
+          "url": "https://i.ifeng.com/c/8rzUD4QBTJT"
+        },
+        {
+          "title": "初冬济西湿地：绘就黄河生态新画卷 - 凤凰网",
+          "url": "https://feng.ifeng.com/c/8yNCUoSlCq6"
+        }
+      ],
+      "sub_category": "城市鸟类",
+      "takeaway": "冬春逛大明湖或济西湿地可以随身带一副小望远镜：白鹭守浅滩，银鸥掠湖面，芦苇丛深处说不定就能听见震旦鸦雀清脆的叫声。",
+      "title": "市鸟白鹭领衔：大明湖与黄河湿地的飞羽驿站"
+    },
+    {
+      "body_md": "[[work.laocan-youji|《老残游记》]]借大明湖[[person.tie-xuan|铁公]]祠楹联写下的“四面荷花三面柳”，道尽了济南市花[[species.nelumbo-nucifera|荷花]]在盛夏铺满[[place.daming-lake|大明湖]]的繁华（1986年荷花定为市花，2021年增选玫瑰后形成双市花）。不过，真正让生态观察者眼睛一亮的奇观，不在七月荷塘，而在数九寒冬的泉池与护城河水底。\n\n受深层灰岩地下水地温调节，从[[place.baotu-spring|趵突泉]]、黑虎泉涌出的泉水常年稳定在约18摄氏度。当北方多数河湖封冻停摆时，济南护城河水下仍保有充足溶氧与暖温，成了[[person.lao-she|老舍]]在[[work.jinan-de-dongtian|《济南的冬天》]]里提过一笔的“水底绿洲”——但真正厉害的，是水面下环环相扣的越冬食物链。\n\n低头看进清冽见底的泉流，河底铺满苦草、金鱼藻和黑藻等沉水植物，在18℃矿质暖水里照常光合作用、释放氧气并庇护水生昆虫与小虾；繁茂的植物群落和浮游生物又成了鱼群的天然自助餐，把游弋其间的锦鲤养得浑圆肥硕，常因体态敦实被网友戏称为“猪鲤”；而善于潜水的袖珍水鸟小䴙䴘也不必南迁，干脆把这片暖水当成越冬食堂，频频扎进碧绿草丛捉小鱼虾，构成北方隆冬罕见的水下生态链。",
+      "epistemic_tag": "verified_fact",
+      "hook": "室外零下几度的三九寒天，济南护城河却雾气腾腾、水藻油绿——只因地下泉水常年自带18℃恒温，在北方造出一座不冻的水底绿洲。",
+      "id": "jinan-ecology-03",
+      "related_entities": [
+        "work.laocan-youji",
+        "species.nelumbo-nucifera",
+        "place.daming-lake",
+        "place.baotu-spring",
+        "person.lao-she",
+        "work.jinan-de-dongtian",
+        "person.tie-xuan"
+      ],
+      "scene_tags": [
+        "on_site",
+        "citywalk",
+        "night_vibe"
+      ],
+      "sources": [
+        {
+          "title": "文化中国行丨热爱恒温18℃的你 滴滴清纯的济南泉水 - 环球网",
+          "url": "https://hqtime.huanqiu.com/article/4JyR8pVrl69"
+        },
+        {
+          "title": "沉浸式打开18℃的济南泉水 - 澎湃新闻",
+          "url": "https://www.thepaper.cn/newsDetail_forward_32439522"
+        },
+        {
+          "title": "又又又上热搜了！济南现“猪鲤plus”版 - 北京日报",
+          "url": "https://peking.bjd.com.cn/content/s642283a2e4b0e0511d886b2f.html"
+        }
+      ],
+      "sub_category": "水生生态",
+      "takeaway": "冬天来济南千万别跳过护城河和五龙潭：站在桥上往水下看，冒着热气的水面下是油绿水草、胖锦鲤和忙着潜水的小䴙䴘。",
+      "title": "“四面荷花”与冬不结冰的水底绿洲"
+    }
+  ]
+}

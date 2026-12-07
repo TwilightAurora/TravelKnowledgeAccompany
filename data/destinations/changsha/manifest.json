@@ -1,0 +1,134 @@
+{
+  "slug": "changsha",
+  "name": "长沙",
+  "province": "湖南省",
+  "tagline": "北去湘江绕洲城，半卷楚汉风雅半卷热辣江湖的星城",
+  "hero_summary": "先别急着把长沙只当成喝奶茶、嗦米粉的宵夜之都——五一广场脚下的老城中心两千四百年没挪过窝，跨过湘江一桥就能从高楼林立切进岳麓山麓与江心橘洲，几公里外还藏着马王堆两千年的鲜亮漆器。白天经开区的重工巨兽在造啃穿江底的盾构机，入夜坡子街的猪油炒肉与国风鲜茶准时开席，硬核制造与市井松弛就这么拧在同一座城里。",
+  "center_geo": {
+    "lat": 28.195,
+    "lng": 112.976
+  },
+  "best_seasons": "春秋两季最佳（3-5月春樱杜鹃盛放，10-12月秋高气爽、岳麓山万山红遍）；盛夏炎热潮湿但夜宵夜市体验极佳，冬季湿冷偶有冰雪。",
+  "quick_facts": [
+    {
+      "label": "城市别称",
+      "value": "星城、潭州、楚汉名城、山水洲城"
+    },
+    {
+      "label": "常住人口",
+      "value": "1072.14万人（2025年末）"
+    },
+    {
+      "label": "地区生产总值",
+      "value": "15737.82亿元（2025年）"
+    },
+    {
+      "label": "气候类型",
+      "value": "亚热带季风性湿润气候（年均温约17℃）"
+    },
+    {
+      "label": "市树 / 市花",
+      "value": "香樟 / 杜鹃花（映山红）"
+    },
+    {
+      "label": "核心美誉",
+      "value": "世界媒体艺术之都、工程机械之都"
+    }
+  ],
+  "in_transit_cards": [
+    {
+      "body_md": "京广高铁列车刚过洞庭湖平原南缘，窗外的地貌就会突然从一马平川碎成高低起伏的土丘，露出大片铁锈般的砖红色土壤。\n\n这不是工地挖开的黄土，而是亚热带湿热多雨气候长期淋溶后留下的典型红壤。由于长株潭丘陵盆地地形破碎，老百姓顺着低丘坡脚层层筑堰蓄水，在丘岗之间硬是嵌出一块块水田和密布的水网，构成了“山丘套稻田”的湘中农耕肌理。\n\n进站前最神奇的一段路几乎看不见风景：列车会钻入全长一万零一百一十五米的京广高铁浏阳河隧道，直接从城市干道、居民区和[[place.xiangjiang-river|湘江]]重要支流浏阳河的河床下方穿过。出洞刹那便是长沙南站——把高铁埋进河底而不是架桥横跨，正是为了保住城东天际线与河道防洪断面。",
+      "epistemic_tag": "verified_fact",
+      "hook": "快到长沙南站时别急着低头刷手机：窗外那片砖红色土丘和层层梯田，会在瞬间消失，因为列车正钻进浏阳河底的万米隧道。",
+      "id": "changsha-transit-01",
+      "related_entities": [
+        "place.xiangjiang-river"
+      ],
+      "scene_tags": [
+        "in_transit",
+        "pre_trip"
+      ],
+      "sources": [
+        {
+          "title": "浏阳河隧道 (京广高速铁路) - 维基百科",
+          "url": "https://zh.wikipedia.org/zh-cn/%E6%B5%8F%E9%98%B3%E6%B2%B3%E9%9A%A7%E9%81%93_(%E4%BA%AC%E5%B9%BF%E9%AB%98%E9%80%9F%E9%93%81%E8%B7%AF)"
+        }
+      ],
+      "sub_category": "地貌初见",
+      "takeaway": "高铁快到站时看窗外：红土低丘与河底万米隧道的切换，就是长沙盆地的第一张地理名片。",
+      "title": "高铁窗外的红壤丘陵与浏阳河水网"
+    },
+    {
+      "body_md": "客机下降切入长株潭盆地上空时，你相当于在万米高空摊开了一副天然的城市地理沙盘。\n\n先锁定那条由南向北纵贯视野的碧绿水带，那就是[[place.xiangjiang-river|湘江]]。紧贴西岸伏卧着一座起伏的山脊，是海拔三百米出头的[[place.yuelu-mountain|岳麓山]]——南岳衡山七十二峰的收尾余脉；而江心那道长约五公里的狭长绿洲，就像一艘巨轮迎着江水劈浪北行，把湘江一分为二，它就是橘子洲。\n\n绝大多数古城要么依山，要么傍水，而长沙把[[concept.shan-shui-zhou-cheng|山水洲城]]压缩在同一条东西轴线上：西边是书院名山，江心是长洲公园，东岸则是千年未移的老城街巷与高楼群。落地前这几十秒的俯瞰，足以让你秒懂后面几天为什么地铁过江就能切换完全不同的城市气质。",
+      "epistemic_tag": "verified_fact",
+      "hook": "飞抵长沙黄花机场前如果遇上晴天，记得把遮光板拉到顶：全中国只有这座省会，能让你在降落时一眼看齐“山、水、洲、城”四张底牌。",
+      "id": "changsha-transit-02",
+      "related_entities": [
+        "place.xiangjiang-river",
+        "place.yuelu-mountain",
+        "concept.shan-shui-zhou-cheng"
+      ],
+      "scene_tags": [
+        "in_transit",
+        "pre_trip"
+      ],
+      "sources": [
+        {
+          "title": "橘子洲 - 维基百科",
+          "url": "https://zh.wikipedia.org/zh-cn/%E6%A9%98%E5%AD%90%E6%B4%B2"
+        },
+        {
+          "title": "岳麓山 - 维基百科",
+          "url": "https://zh.wikipedia.org/zh-tw/%E5%B2%B3%E9%BA%93%E5%B1%B1"
+        }
+      ],
+      "sub_category": "空中沙盘",
+      "takeaway": "选靠窗座位降落黄花机场，晴天可从高空一眼对齐岳麓山、橘子洲与湘江东岸老城。",
+      "title": "万米降落俯瞰“山水洲城”立体沙盘"
+    },
+    {
+      "body_md": "无论你是从长沙南站乘全长十八点五五公里的长沙磁浮快线（中国首条拥有自主知识产权的中低速磁浮商业示范线）穿梭城东，还是搭地铁进城，最先包抄视野的总是道路两侧浓密成拱的[[species.cinnamomum-camphora|香樟]]。\n\n作为长沙市树，香樟之所以能铺满全城，全赖它刚好契合盆地“夏似火炉、冬有湿冷”的脾气——四季常绿能扛住三伏烈日，枝叶自带的樟脑清香还能天然驱虫，连冬天的湿寒都压不住这股绿意。\n\n有意思的反差藏在绿荫背后的经开区与主干道沿线：成片的黄色泵车长臂、高耸塔吊和重型厂房不时从车窗边掠过。很少有游客知道，这座爱吃辣喝茶的网红城市，同时坐拥五家全球工程机械五十强巨头（三一、中联的厂区就在东郊一带），硬核重工就藏在烟火绿荫的背面。",
+      "epistemic_tag": "verified_fact",
+      "hook": "走出南站或机场，满街四季常绿的香樟树温润得像江南小城，但一抬头看见路边一排黄色巨型机械臂，你才会惊觉它的工业底色有多硬核。",
+      "id": "changsha-transit-03",
+      "related_entities": [
+        "species.cinnamomum-camphora"
+      ],
+      "scene_tags": [
+        "in_transit",
+        "citywalk"
+      ],
+      "sources": [
+        {
+          "title": "长沙磁浮快线安全试运营一周年 - 新华网",
+          "url": "http://www.xinhuanet.com/politics/2017-05/06/c_1120929075.htm"
+        },
+        {
+          "title": "长沙5家企业上榜2026全球工程机械50强 - 中国新闻网",
+          "url": "https://www.hn.chinanews.com.cn/news/bd/2026/0507/527920.html"
+        }
+      ],
+      "sub_category": "进城动线",
+      "takeaway": "进城路上留意香樟树荫与经开区沿线的工程机械轮廓，体会星城“松弛外表、硬核骨相”的反差。",
+      "title": "进城初印象：满街香樟绿荫与硬核机械轮廓"
+    }
+  ],
+  "city_dimensions": [
+    "poetry",
+    "geography",
+    "history",
+    "economy",
+    "folklore",
+    "cuisine",
+    "celebrities",
+    "ecology",
+    "architecture_infra"
+  ],
+  "spots": [
+    "yuelu-academy",
+    "orange-isle",
+    "hunan-museum",
+    "taiping-street-tianxin"
+  ],
+  "generated_at": "2026-12-02"
+}

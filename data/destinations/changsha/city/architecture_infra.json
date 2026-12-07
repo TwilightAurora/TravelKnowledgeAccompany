@@ -1,0 +1,160 @@
+{
+  "destination_slug": "changsha",
+  "dimension": "architecture_infra",
+  "title": "江岸筑梦：火炬老站、先锋剧场与跨江桥隧",
+  "overview": "沿湘江两岸抬头看天际线，你能读出长沙半个世纪的野心：东岸是1977年顶着红色火炬的火车站钟楼与452米云端玻璃幕墙，西岸铺开扎哈流线型白色剧场与清水混凝土光影馆，江面上下更织起桥隧与磁浮交错的立体路网。",
+  "cards": [
+    {
+      "body_md": "如果说河东老城挤满了滚烫烟火气，那站在[[place.xiangjiang-river|湘江]]以西、背靠[[place.yuelu-mountain|岳麓山]]的新区，则藏着长沙最先锋的空间美学。最抢眼的莫过于梅溪湖畔的梅溪湖国际文化艺术中心——由建筑大师[[person.zaha-hadid|扎哈·哈迪德]]团队操刀，三座纯白流线形建筑宛如三朵在湖面舒展的芙蓉花瓣，几乎看不见一根生硬直线，大剧院与艺术馆被曲面外墙和天桥自然缝合，极具解构张力。\n\n再沿[[place.xiangjiang-river|湘江]]风光带向南来到洋湖湿地旁，画风一转变成极简几何：紧邻而建的谢子龙影像艺术馆与李自健美术馆，前者用大面积清水混凝土浇筑出冷峻方正的几何体量，让阳光与水面倒影直接在素灰墙面上切割出建筑本身的雕塑感；后者则以环绕水面的开阔展厅呼应湿地天光。一刚一柔之间，河西生生把工业城市衬出了国际美术馆水准。",
+      "epistemic_tag": "verified_fact",
+      "geo": {
+        "lat": 28.19964,
+        "lng": 112.90139,
+        "place_name": "梅溪湖国际文化艺术中心"
+      },
+      "hook": "跨过湘江往西走，长沙突然收起了市井烟火，在岳麓山脚与湖畔摆出扎哈遗作的白色流体波浪和极简清水混凝土方盒。",
+      "id": "changsha-architecture-01",
+      "related_entities": [
+        "place.xiangjiang-river",
+        "place.yuelu-mountain",
+        "person.zaha-hadid"
+      ],
+      "scene_tags": [
+        "citywalk",
+        "on_site",
+        "rainy_day"
+      ],
+      "sources": [
+        {
+          "title": "维基百科：梅溪湖国际文化艺术中心",
+          "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E6%BA%AA%E6%B9%96%E5%9B%BD%E9%99%85%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF%E4%B8%AD%E5%BF%83"
+        },
+        {
+          "title": "Wikipedia: Xie Zilong Photography Museum",
+          "url": "https://en.wikipedia.org/wiki/Xie_Zilong_Photography_Museum"
+        },
+        {
+          "title": "Wikipedia: Li Zijian Art Museum",
+          "url": "https://en.wikipedia.org/wiki/Li_Zijian_Art_Museum"
+        }
+      ],
+      "sub_category": "当代艺术地标",
+      "takeaway": "晴天下午三四点最适合逛洋湖与梅溪湖：谢子龙馆的清水混凝土极出光影大片，梅溪湖傍晚亮灯最美。",
+      "title": "白色芙蓉与清水混凝土：河西的先锋建筑图谱"
+    },
+    {
+      "body_md": "长沙城市天际线就像一本摊开的立体年代记。顺着五一大道向东望，1977年建成通车的长沙火车站当年曾是仅次于北京站的全国第二大客站，63.1米高的中央钟楼至今顶着一只熊熊燃烧的红色火炬——老长沙人总亲切喊它“大红辣椒”，整点依旧会敲响《东方红》的报时钟声。\n\n往西走到[[place.xiangjiang-river|湘江]]东岸，则是2005年建成开放的杜甫江阁：它并非唐代遗存，而是为纪念晚年寓居潭州、临江写下[[work.fa-tanzhou|《发潭州》]]等百余首诗作的诗圣[[person.du-fu|杜甫]]，专门新建的四层18米高仿唐木结构园林阁楼，隔江正望橘子洲与[[place.yuelu-mountain|岳麓山]]，是赏[[concept.shan-shui-zhou-cheng|山水洲城]]夜景的绝佳机位。\n\n再往市中心走两步，2018年开业的452米长沙IFS国金中心以玻璃幕墙刺破云端，楼顶的雕塑与脚下老街巷同框，把半个世纪的城市野心叠进同一幅画面。",
+      "epistemic_tag": "verified_fact",
+      "geo": {
+        "lat": 28.184442,
+        "lng": 112.968624,
+        "place_name": "杜甫江阁"
+      },
+      "hook": "在长沙抬头望天，你的视线会同时撞上1977年亮起的钟楼“大辣椒”火炬、2005年新建的仿唐木阁和452米高空摩天楼。",
+      "id": "changsha-architecture-02",
+      "related_entities": [
+        "place.xiangjiang-river",
+        "work.fa-tanzhou",
+        "person.du-fu",
+        "place.yuelu-mountain",
+        "concept.shan-shui-zhou-cheng"
+      ],
+      "scene_tags": [
+        "citywalk",
+        "on_site",
+        "night_vibe"
+      ],
+      "sources": [
+        {
+          "title": "维基百科：长沙站",
+          "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B2%99%E7%AB%99"
+        },
+        {
+          "title": "维基百科：杜甫江阁",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E7%94%AB%E6%B1%9F%E9%98%81"
+        },
+        {
+          "title": "维基百科：长沙国际金融中心",
+          "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B2%99%E5%9B%BD%E9%99%85%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83"
+        }
+      ],
+      "sub_category": "城市天际线",
+      "takeaway": "请分清真假古迹：杜甫江阁是2005年新建的仿唐纪念建筑，看的是绝佳江景；真正老故事藏在77年火车站火炬里。",
+      "title": "火炬钟楼、仿唐江阁与452米高空：时代叠影天际线"
+    },
+    {
+      "body_md": "[[concept.shan-shui-zhou-cheng|山水洲城]]听着浪漫，在古代却让长沙人吃尽“过江难”的苦——一条宽阔的[[place.xiangjiang-river|湘江]]把城硬生生劈成东西两半，直到上世纪七十年代初，两岸往来依然要靠摆渡船摇橹渡江。1972年9月底，长沙首座跨越[[place.xiangjiang-river|湘江]]的永久性公路桥——橘子洲大桥（老人口中的湘江一桥）建成通车，双曲拱桥横跨橘子洲头上方，东连五一大道、西接枫林路，彻底终结了轮渡过江的历史。\n\n随着千万级人口向河西铺展，单一桥面早已不够用：长沙干脆向江底和空中立体突围，营盘路湘江隧道、南湖路湘江隧道与湘雅路隧道接连钻穿江床，让车流从盾构掘进的地下通道静静穿江；2016年开通的长沙磁浮快线（现轨道交通S2线），则用国产中低速磁浮技术串联高铁南站与黄花机场。\n\n南北两侧更有兴联路大桥、暮坪湘江特大桥以及在建的长赣高铁长沙湘江铁路特大桥等超级工程合围，织出一张水陆空并进的立体江城路网。",
+      "epistemic_tag": "verified_fact",
+      "geo": {
+        "lat": 28.19917,
+        "lng": 112.95833,
+        "place_name": "橘子洲大桥"
+      },
+      "hook": "半个世纪前长沙人过一次湘江还得排长队等轮渡，如今他们既能从江面桥上走、钻进江底隧道开，还能坐着国产磁浮飞奔机场。",
+      "id": "changsha-architecture-03",
+      "related_entities": [
+        "concept.shan-shui-zhou-cheng",
+        "place.xiangjiang-river"
+      ],
+      "scene_tags": [
+        "in_transit",
+        "citywalk",
+        "on_site"
+      ],
+      "sources": [
+        {
+          "title": "维基百科：橘子洲大桥",
+          "url": "https://zh.wikipedia.org/wiki/%E6%A9%98%E5%AD%90%E6%B4%B2%E5%A4%A7%E6%A1%A5"
+        },
+        {
+          "title": "Wikipedia: Changsha Maglev Express",
+          "url": "https://en.wikipedia.org/wiki/Changsha_Maglev_Express"
+        },
+        {
+          "title": "维基百科：营盘路湘江隧道",
+          "url": "https://zh.wikipedia.org/wiki/%E8%90%A5%E7%9B%98%E8%B7%AF%E6%B9%98%E6%B1%9F%E9%9A%A7%E9%81%93"
+        }
+      ],
+      "sub_category": "桥梁与交通工程",
+      "takeaway": "站在橘子洲大桥上看脚下江流与远处斜拉桥，正是长沙从摆渡年代冲进桥隧磁浮立体交通的半世纪缩影。",
+      "title": "从橘子洲大桥到穿江隧道：跨越湘江的基建跃迁"
+    },
+    {
+      "body_md": "清末民初的长沙老城紧贴[[place.xiangjiang-river|湘江]]码头，既是商贾云集的米市重镇，又常年面对江南连绵春雨与密集木构屋宇极易走水的双重威胁。如今在潮宗街、太平街、化龙池一带，你依然能读出老长沙人刻在砖石里的生存智慧。\n\n先看脚下的“麻石街”。老长沙的麻石其实就是产自湘江下游望城丁字湾的坚硬花岗岩，自清雍正年间起便沿江水运入城，至光绪年间铺满大街小巷，民间戏称“丁字湾的麻石五百年长一寸”。以旧时宽约九米的米市通衢潮宗街为例，数千块麻石条并非乱砌，而是严格采用中横边直的纵横铺法：既扛得住运米独轮车日夜碾压，石缝下方更连通暗渠阴沟，大雨倾盆时雨水顺缝渗排，雨停片刻路面便干爽不泥泞。\n\n再看两侧民居的“竹筒屋”与“封火墙”。老城临街铺面寸土寸金，房子只能修成面阔仅一两间、进深长达二三十米的细长“竹筒屋”，前店后宅。为了不让深宅闷热发潮，匠人在进与进之间抠出露天天井——既引天光下照，又靠冷热空气对流产生拔风散热，同时把四面屋檐雨水汇入阴沟排走。而在屋顶上方，家家户户都要用青砖砌起高出瓦面的厚重封火墙，有的还做成流畅弧形的湖湘特色“猫弓背”，一旦邻宅失火便能死死挡住飞溅火星。即便1938年[[event.wenxi-fire|文夕大火]]烧毁全城九成以上建筑，潮宗街、太平街的鱼骨街巷肌理与封火墙形制依然留存并重生至今，成为触摸老城骨相的活标本。",
+      "epistemic_tag": "verified_fact",
+      "geo": {
+        "lat": 28.202,
+        "lng": 112.974,
+        "place_name": "潮宗街历史文化街区"
+      },
+      "hook": "走进潮宗街或太平街，先别忙着给咖啡店打卡——低头看脚下纵横拼接的麻石板，抬头看高出屋顶的青砖“猫弓背”，那是清末民初老长沙对抗湿涝与大火的保命装备。",
+      "id": "changsha-architecture-infra-04",
+      "related_entities": [
+        "place.xiangjiang-river",
+        "event.wenxi-fire"
+      ],
+      "scene_tags": [
+        "citywalk",
+        "on_site",
+        "rainy_day"
+      ],
+      "sources": [
+        {
+          "title": "维基百科：潮宗街历史文化街区",
+          "url": "https://zh.wikipedia.org/wiki/%E6%BD%AE%E5%AE%97%E8%A1%97%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA"
+        },
+        {
+          "title": "新华网：长沙历史文化街区有机更新与老街风貌保护",
+          "url": "https://www.news.cn/politics/20250126/8bdcfce37c6e40d4bb66aa15d9643f5c/c.html"
+        },
+        {
+          "title": "华声在线：望城丁字湾麻石与老长沙麻石街工艺考",
+          "url": "https://m.voc.com.cn/xhn/news/202610/34128963.html"
+        }
+      ],
+      "sub_category": "传统民居营造",
+      "takeaway": "逛潮宗街或太平街试着看三处细节：麻石条中横边直的排水缝、深宅里拔风采光的天井，以及屋顶起伏错落的青砖封火墙。",
+      "title": "麻石街、封火墙与竹筒屋：老城的防潮防火密码"
+    }
+  ]
+}

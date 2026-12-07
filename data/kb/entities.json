@@ -1,0 +1,2176 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-12-05",
+  "entities": [
+    {
+      "id": "concept.changsha-tongguanyao",
+      "type": "concept",
+      "name": "长沙铜官窑釉下彩",
+      "aliases": [
+        "长沙窑",
+        "铜官窑",
+        "长沙窑釉下彩"
+      ],
+      "era": "唐代陶瓷史",
+      "one_liner": "唐代长沙望城铜官窑首创的高温釉下多彩瓷烧造工艺，以褐绿红彩与诗文瓷畅销海上丝绸之路，“黑石号”沉船曾一次出水逾五万件长沙窑器。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：长沙铜官窑",
+          "url": "https://baike.baidu.com/item/%E9%95%BF%E6%B2%99%E9%93%9C%E5%AE%98%E7%AA%91"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：长沙铜官窑遗址",
+          "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B2%99%E7%AA%91"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：长沙铜官窑博物馆",
+          "url": "https://zh.wikipedia.org/zh-cn/%E9%95%BF%E6%B2%99%E9%93%9C%E5%AE%98%E7%AA%91%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ]
+    },
+    {
+      "id": "concept.dougong",
+      "type": "concept",
+      "name": "斗拱",
+      "aliases": [
+        "枓栱",
+        "铺作"
+      ],
+      "era": "中国传统木构",
+      "one_liner": "中国古代木构建筑在柱顶与屋檐之间层层挑出的榫卯构件组合，由斗与拱交叠而成，既能把沉重屋面荷载均匀传导至立柱并实现深远出檐，又具备抗震耗能与时代断代标识价值。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：斗拱",
+          "url": "https://baike.baidu.com/item/%E6%96%97%E6%8B%B1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：斗拱",
+          "url": "https://zh.wikipedia.org/wiki/%E6%96%97%E6%8B%B1"
+        }
+      ]
+    },
+    {
+      "id": "concept.karst-spring-artesian",
+      "type": "concept",
+      "name": "岩溶承压涌泉",
+      "aliases": [
+        "济南喀斯特承压泉",
+        "承压岩溶泉"
+      ],
+      "era": "水文地质",
+      "one_liner": "济南泉群的核心水文地质成因：南部泰山北麓石灰岩渗水顺岩层北流，遇市区北部火成岩阻水顶托形成承压水，经裂隙涌出地表成泉。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "other",
+          "label": "济南大学：济南泉水成因科普",
+          "url": "https://zh.ujn.edu.cn/info/1181/8268.htm"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：喀斯特地形",
+          "url": "https://zh.wikipedia.org/wiki/%E5%96%80%E6%96%AF%E7%89%B9%E5%9C%B0%E5%BD%A2"
+        }
+      ]
+    },
+    {
+      "id": "concept.liuyang-fireworks",
+      "type": "concept",
+      "name": "浏阳花炮",
+      "aliases": [
+        "浏阳烟花"
+      ],
+      "era": "传统工艺·非遗",
+      "one_liner": "发源于长沙浏阳的千年烟花爆竹制作技艺，首批国家级非遗，凭借精密配药与高空礼花研发使长沙成为全球重要烟花产区与燃放创意高地。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：浏阳花炮",
+          "url": "https://baike.baidu.com/item/%E6%B5%8F%E9%98%B3%E8%8A%B1%E7%82%AE"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：浏阳花炮",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B5%8F%E9%98%B3%E8%8A%B1%E7%82%AE"
+        }
+      ]
+    },
+    {
+      "id": "concept.longshan-culture",
+      "type": "concept",
+      "name": "龙山文化",
+      "aliases": [
+        "黑陶文化",
+        "城子崖遗址"
+      ],
+      "era": "新石器时代晚期考古",
+      "one_liner": "1928年发现于济南章丘城子崖遗址的新石器时代晚期考古学文化，以“黑如漆、薄如纸”的蛋壳黑陶高柄杯与早期城址为标志，现集中展陈于山东博物馆。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：龙山文化",
+          "url": "https://baike.baidu.com/item/%E9%BE%99%E5%B1%B1%E6%96%87%E5%8C%96"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：龙山文化",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E5%B1%B1%E6%96%87%E5%8C%96"
+        }
+      ]
+    },
+    {
+      "id": "concept.lu-cuisine",
+      "type": "concept",
+      "name": "鲁菜（济南菜）",
+      "aliases": [
+        "鲁菜",
+        "济南菜"
+      ],
+      "era": "饮食文化",
+      "one_liner": "中国八大菜系之首鲁菜的核心流派之一，济南菜善用甘冽泉水吊清汤、奶汤，精于爆炒烧烩，以九转大肠、糖醋鲤鱼与把子肉为市井与宴席代表。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：鲁菜",
+          "url": "https://baike.baidu.com/item/%E9%B2%81%E8%8F%9C"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：鲁菜",
+          "url": "https://zh.wikipedia.org/wiki/%E9%B2%81%E8%8F%9C"
+        }
+      ]
+    },
+    {
+      "id": "concept.mawangdui-hanmu",
+      "type": "concept",
+      "name": "马王堆汉墓",
+      "aliases": [
+        "马王堆",
+        "长沙马王堆汉墓"
+      ],
+      "era": "西汉考古",
+      "one_liner": "西汉长沙国丞相轪侯利苍家族三座墓葬，1972—1974年发掘出土素纱襌衣、T形帛画、十余万字帛书与辛追夫人遗体，现藏湖南博物院。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "museum",
+          "label": "湖南博物院官网",
+          "url": "https://www.hnmuseum.com/"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：马王堆汉墓",
+          "url": "https://baike.baidu.com/item/%E9%A9%AC%E7%8E%8B%E5%A0%86%E6%B1%89%E5%A2%93"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：马王堆汉墓",
+          "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E7%8E%8B%E5%A0%86%E6%B1%89%E5%A2%93"
+        }
+      ]
+    },
+    {
+      "id": "concept.self-opened-commercial-port",
+      "type": "concept",
+      "name": "自开商埠",
+      "aliases": [
+        "济南自开商埠",
+        "济南商埠"
+      ],
+      "era": "清末近代史",
+      "one_liner": "1904年胶济铁路通车后，清政府主动批准济南在老城西侧开辟商埠，开创中国内陆主动开埠先河，奠定“经纬路”网格化的近代城市格局。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：济南商埠",
+          "url": "https://baike.baidu.com/item/%E6%B5%8E%E5%8D%97%E5%95%86%E5%9F%A0"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：济南商埠",
+          "url": "https://zh.wikipedia.org/zh-cn/%E6%B5%8E%E5%8D%97%E5%95%86%E5%9F%A0"
+        }
+      ]
+    },
+    {
+      "id": "concept.shan-shui-zhou-cheng",
+      "type": "concept",
+      "name": "山水洲城",
+      "aliases": [
+        "一江两岸山水洲城"
+      ],
+      "era": "城市地理",
+      "one_liner": "概括长沙独有空间格局的城市地理概念：“山”为城西岳麓山，“水”为穿城湘江，“洲”为江心橘子洲，“城”为河东与河西主城区。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：山水洲城",
+          "url": "https://baike.baidu.com/item/%E5%B1%B1%E6%B0%B4%E6%B4%B2%E5%9F%8E"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：长沙市",
+          "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B2%99%E5%B8%82"
+        },
+        {
+          "site": "gov",
+          "label": "中央纪委网站：美丽山水洲城 悠久湖湘文化",
+          "url": "http://m.ccdi.gov.cn/content/92/e6/9941.html"
+        }
+      ]
+    },
+    {
+      "id": "concept.shandong-kuaishu",
+      "type": "concept",
+      "name": "山东快书",
+      "aliases": [
+        "竹板快书",
+        "武老二"
+      ],
+      "era": "传统曲艺·非遗",
+      "one_liner": "首批国家级非物质文化遗产，流行于山东及华北的传统说唱曲艺，以济南话及山东方言为语音基底，手持铜板击节，善演武松故事与市井风貌。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：山东快书",
+          "url": "https://baike.baidu.com/item/%E5%B1%B1%E4%B8%9C%E5%BF%AB%E4%B9%A6"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：山东快书",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%BF%AB%E4%B9%A6"
+        }
+      ]
+    },
+    {
+      "id": "concept.spring-preserving-shield",
+      "type": "concept",
+      "name": "保泉盾构技术",
+      "aliases": [
+        "保泉地铁盾构",
+        "泉域轨交保泉技术"
+      ],
+      "era": "轨道交通工程",
+      "one_liner": "济南在强岩溶富水地层修建地铁研发的保泉工程技术：通过超前地质探测、“绕避抬升”线位、双模盾构与原水同层回灌，实现地铁通车与名泉长涌共生。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "other",
+          "label": "科技日报：济南地铁保泉盾构施工",
+          "url": "https://www.stdaily.com/web/gdxw/2024-11/04/content_252733.html"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：济南轨道交通",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%8D%97%E8%BD%A8%E9%81%93%E4%BA%A4%E9%80%9A"
+        }
+      ]
+    },
+    {
+      "id": "concept.wenmiao",
+      "type": "concept",
+      "name": "文庙",
+      "aliases": [
+        "孔庙",
+        "府学文庙",
+        "学宫"
+      ],
+      "era": "儒家礼制建筑",
+      "one_liner": "中国古代祭祀孔子兼作官办府州县学堂的“庙学合一”建筑群，通常依礼制布置棂星门、泮池与大成殿，是古代科举文脉与地方官学体系的核心空间载体。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：文庙",
+          "url": "https://baike.baidu.com/item/%E6%96%87%E5%BA%99"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：孔庙",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AD%94%E5%BA%99"
+        }
+      ]
+    },
+    {
+      "id": "concept.xiangxiu",
+      "type": "concept",
+      "name": "湘绣",
+      "aliases": [
+        "湖南刺绣"
+      ],
+      "era": "传统工艺·非遗",
+      "one_liner": "中国四大名绣之一，以长沙为核心产地，融中国画笔墨与72种刺绣针法，独创“鬅毛针”尤擅绣狮虎毛发，2006年列入首批国家级非遗。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：湘绣",
+          "url": "https://baike.baidu.com/item/%E6%B9%98%E7%BB%A3"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：湘绣",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B9%98%E7%BB%A3"
+        }
+      ]
+    },
+    {
+      "id": "concept.xiaoxiang-eight-views",
+      "type": "concept",
+      "name": "潇湘八景",
+      "aliases": [
+        "潇湘八景图",
+        "湖湘八景"
+      ],
+      "era": "宋代山水美学",
+      "one_liner": "北宋画家宋迪首创山水组画题材、沈括《梦溪笔谈》最早著录的湖湘诗画母题，含平沙落雁、远浦归帆、山市晴岚、江天暮雪（长沙橘子洲）、洞庭秋月、潇湘夜雨、烟寺晚钟、渔村夕照，深刻影响中国及日韩东亚“八景”传统。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：潇湘八景",
+          "url": "https://baike.baidu.com/item/%E6%BD%87%E6%B9%98%E5%85%AB%E6%99%AF"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：潇湘八景",
+          "url": "https://zh.wikipedia.org/wiki/%E6%BD%87%E6%B9%98%E5%85%AB%E6%99%AF"
+        }
+      ]
+    },
+    {
+      "id": "concept.xieshan-roof",
+      "type": "concept",
+      "name": "歇山顶",
+      "aliases": [
+        "九脊殿",
+        "重檐歇山顶"
+      ],
+      "era": "古建屋顶形制",
+      "one_liner": "中国古建筑等级仅次于庑殿顶的屋顶形制，由一条正脊、四条垂脊与四条戗脊组成（共九脊），视觉上如悬山顶下半部再加一圈围檐，广泛用于重要大殿、书院讲堂与名楼。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：歇山顶",
+          "url": "https://baike.baidu.com/item/%E6%AD%87%E5%B1%B1%E9%A1%B6"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：歇山顶",
+          "url": "https://zh.wikipedia.org/wiki/%E6%AD%87%E5%B1%B1%E9%A1%B6"
+        }
+      ]
+    },
+    {
+      "id": "concept.zhuzhang-huijiang",
+      "type": "concept",
+      "name": "朱张会讲",
+      "aliases": [
+        "朱张会讲之会"
+      ],
+      "era": "南宋书院史",
+      "one_liner": "南宋乾道三年（1167年）朱熹赴长沙与岳麓书院主教张栻共论理学两月余的学术盛会，开创中国古代书院不同学派自由辩论与会讲制度先河。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：朱张会讲",
+          "url": "https://baike.baidu.com/item/%E6%9C%B1%E5%BC%A0%E4%BC%9A%E8%AE%B2"
+        },
+        {
+          "site": "other",
+          "label": "湖南大学岳麓书院：千古佳话“朱张会讲”",
+          "url": "https://ylsy.hnu.edu.cn/info/1100/2685.htm"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：岳麓书院",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B2%B3%E9%BA%93%E4%B9%A6%E9%99%A2"
+        }
+      ]
+    },
+    {
+      "id": "event.an-battle",
+      "type": "event",
+      "name": "鞌之战",
+      "aliases": [
+        "鞍之战",
+        "齐晋鞌之战",
+        "三周华不注"
+      ],
+      "era": "公元前589年（春秋）",
+      "one_liner": "春秋时期（鲁成公二年，前589年）晋军主帅郤克与齐顷公在鞌地（今济南一带）展开的齐晋决战。《左传》详载晋军大败齐师“三周华不注”与逢丑父易位护主典故，此战助力晋国重振中原霸权。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：鞌之战",
+          "url": "https://baike.baidu.com/item/%E9%9E%8C%E4%B9%8B%E6%88%98"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：鞌之战",
+          "url": "https://zh.wikipedia.org/wiki/%E9%9E%8C%E4%B9%8B%E6%88%98"
+        }
+      ]
+    },
+    {
+      "id": "event.changsha-huizhan",
+      "type": "event",
+      "name": "长沙会战",
+      "aliases": [
+        "长沙保卫战",
+        "四次长沙会战"
+      ],
+      "era": "1939—1944年（抗日战争）",
+      "one_liner": "1939至1944年抗日战争正面战场中中国军队与日军在长沙及湘北进行的四次大型会战，尤以第三次“天炉战法”大捷闻名，天心阁崇烈亭纪念之。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：长沙会战",
+          "url": "https://baike.baidu.com/item/%E9%95%BF%E6%B2%99%E4%BC%9A%E6%88%98"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：长沙会战",
+          "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B2%99%E4%BC%9A%E6%88%98"
+        }
+      ]
+    },
+    {
+      "id": "event.jiaoji-railway-opening",
+      "type": "event",
+      "name": "胶济铁路通车（1904年）",
+      "aliases": [
+        "胶济铁路通车",
+        "胶济铁路"
+      ],
+      "era": "1904年（清末）",
+      "one_liner": "1904年连接青岛与济南的胶济铁路全线通车，重塑山东近代交通与经济版图，直接催生济南自开商埠及老城西侧近代城市新区的崛起。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：胶济铁路",
+          "url": "https://baike.baidu.com/item/%E8%83%B6%E6%B5%8E%E9%93%81%E8%B7%AF"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：胶济铁路",
+          "url": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%B5%8E%E9%93%81%E8%B7%AF"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：胶济铁路济南车站旧址",
+          "url": "https://zh.wikipedia.org/zh-cn/%E8%83%B6%E6%B5%8E%E9%93%81%E8%B7%AF%E6%B5%8E%E5%8D%97%E8%BD%A6%E7%AB%99%E6%97%A7%E5%9D%80"
+        }
+      ]
+    },
+    {
+      "id": "event.jinan-campaign",
+      "type": "event",
+      "name": "济南战役（1948年）",
+      "aliases": [
+        "济南战役",
+        "解放济南战役"
+      ],
+      "era": "1948年（解放战争）",
+      "one_liner": "1948年9月华东野战军历时8天攻克济南的重大城市攻坚战，开创人民解放军夺取重兵设防大城市的先例，为随后三大战役战略决战拉开序幕。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：济南战役",
+          "url": "https://baike.baidu.com/item/%E6%B5%8E%E5%8D%97%E6%88%98%E5%BD%B9"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：济南战役",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%8D%97%E6%88%98%E5%BD%B9"
+        }
+      ]
+    },
+    {
+      "id": "event.jinan-may3-incident",
+      "type": "event",
+      "name": "五三惨案",
+      "aliases": [
+        "济南惨案",
+        "济南五三惨案"
+      ],
+      "era": "1928年（民国）",
+      "one_liner": "1928年5月3日北伐军进驻济南后，日军借口护侨出兵挑衅并屠杀中国军民的惨案，国民政府山东交涉员蔡公时及十余名外交人员惨遭杀害。今济南建有五三惨案纪念碑、纪念堂与蔡公时纪念馆以志国耻。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：五三惨案",
+          "url": "https://baike.baidu.com/item/%E4%BA%94%E4%B8%89%E6%83%A8%E6%A1%88"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：五三惨案",
+          "url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%89%E6%83%A8%E6%A1%88"
+        }
+      ]
+    },
+    {
+      "id": "event.tanzhou-defense",
+      "type": "event",
+      "name": "潭州保卫战",
+      "aliases": [
+        "潭州之战",
+        "南宋潭州保卫战"
+      ],
+      "era": "1275—1276年（南宋末）",
+      "one_liner": "1275年秋至1276年正月初一，南宋潭州知州李芾率不足三千守军、全城军民与岳麓书院数百学子血战抗击元将阿里海牙三个月，城破后李芾阖门殉国、书院诸生大部战死或自尽，成为湖湘忠义气节的悲壮丰碑。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：潭州之战",
+          "url": "https://baike.baidu.com/item/%E6%BD%AD%E5%B7%9E%E4%B9%8B%E6%88%98"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：潭州之战",
+          "url": "https://zh.wikipedia.org/wiki/%E6%BD%AD%E5%B7%9E%E4%B9%8B%E6%88%98"
+        }
+      ]
+    },
+    {
+      "id": "event.wenxi-fire",
+      "type": "event",
+      "name": "文夕大火",
+      "aliases": [
+        "长沙大火",
+        "火烧长沙事件"
+      ],
+      "era": "1938年（民国）",
+      "one_liner": "1938年11月12日夜因误传信号提前执行“焦土政策”引发的长沙全城大火，焚毁九成以上建筑并致数万民众遇难，天心阁等古建悉数毁于此劫。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：文夕大火",
+          "url": "https://baike.baidu.com/item/%E6%96%87%E5%A4%95%E5%A4%A7%E7%81%AB"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：文夕大火",
+          "url": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%A4%95%E5%A4%A7%E7%81%AB"
+        },
+        {
+          "site": "gov",
+          "label": "湖南省人民政府网：文夕大火救灾史料",
+          "url": "https://www.hunan.gov.cn/topic/fdbnlqhxzc/hxcbns/202106/t20210616_19643237.html"
+        }
+      ]
+    },
+    {
+      "id": "person.du-fu",
+      "type": "person",
+      "name": "杜甫",
+      "aliases": [
+        "杜子美",
+        "少陵野老",
+        "杜工部",
+        "诗圣"
+      ],
+      "era": "唐代",
+      "one_liner": "唐代现实主义诗人，尊称“诗圣”。大历三年至五年两度流寓潭州（长沙）舟居湘江，留下数十首诗作，今湘江东岸建有杜甫江阁纪念。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：杜甫",
+          "url": "https://baike.baidu.com/item/%E6%9D%9C%E7%94%AB"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：杜甫",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E7%94%AB"
+        }
+      ]
+    },
+    {
+      "id": "person.fang-xuanling",
+      "type": "person",
+      "name": "房玄龄",
+      "aliases": [
+        "房乔",
+        "房文昭",
+        "房谋杜断"
+      ],
+      "era": "唐初",
+      "one_liner": "唐初杰出政治家、名相，名乔，字玄龄，正史记为齐州临淄人，其父房彦谦墓及房氏家族墓葬群在今济南历城区彩石街道一带（毗邻章丘）。与杜如晦并称“房谋杜断”，辅佐唐太宗开创贞观之治，名列凌烟阁二十四功臣。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：房玄龄",
+          "url": "https://baike.baidu.com/item/%E6%88%BF%E7%8E%84%E9%BE%84"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：房玄龄",
+          "url": "https://zh.wikipedia.org/wiki/%E6%88%BF%E7%8E%84%E9%BE%84"
+        }
+      ]
+    },
+    {
+      "id": "person.huang-xing",
+      "type": "person",
+      "name": "黄兴",
+      "aliases": [
+        "黄克强",
+        "克强先生"
+      ],
+      "era": "近代",
+      "one_liner": "湖南善化（今长沙县）出身的辛亥革命元勋，创立华兴会、参与组建同盟会并指挥多次武装起义，身后国葬于长沙岳麓山云麓峰北侧。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：黄兴",
+          "url": "https://baike.baidu.com/item/%E9%BB%84%E5%85%B4"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：黄兴",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%85%B4"
+        }
+      ]
+    },
+    {
+      "id": "person.jia-yi",
+      "type": "person",
+      "name": "贾谊",
+      "aliases": [
+        "贾生",
+        "贾太傅",
+        "贾长沙"
+      ],
+      "era": "西汉",
+      "one_liner": "西汉政论家与辞赋家，早年在长安著政论《过秦论》进谏汉文帝，文帝四年贬任长沙王太傅寓居三年并作《吊屈原赋》《鵩鸟赋》，故居位于今长沙太平老街。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：贾谊",
+          "url": "https://baike.baidu.com/item/%E8%B4%BE%E8%B0%8A"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：贾谊",
+          "url": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E8%B0%8A"
+        }
+      ]
+    },
+    {
+      "id": "person.lao-she",
+      "type": "person",
+      "name": "老舍",
+      "aliases": [
+        "舒庆春",
+        "舍予"
+      ],
+      "era": "近现代",
+      "one_liner": "中国现代小说家、戏剧家，原名舒庆春，1930—1934年执教济南齐鲁大学。在济期间创作《济南的冬天》《大明湖》等名篇，塑造“温晴泉城”城市意象。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：老舍",
+          "url": "https://baike.baidu.com/item/%E8%80%81%E8%88%8D"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：老舍",
+          "url": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%88%8D"
+        }
+      ]
+    },
+    {
+      "id": "person.li-bai",
+      "type": "person",
+      "name": "李白",
+      "aliases": [
+        "李太白",
+        "青莲居士",
+        "诗仙"
+      ],
+      "era": "唐代",
+      "one_liner": "唐代浪漫主义诗人，字太白，号青莲居士，尊称“诗仙”。天宝三载（744年）离长安后漫游齐鲁，于齐州（今济南）紫极宫请北海高天师如贵授道箓正式入道，并登华不注山作《古风·昔我游齐都》。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：李白",
+          "url": "https://baike.baidu.com/item/%E6%9D%8E%E7%99%BD"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：李白",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%99%BD"
+        }
+      ]
+    },
+    {
+      "id": "person.li-qingzhao",
+      "type": "person",
+      "name": "李清照",
+      "aliases": [
+        "易安居士",
+        "李易安"
+      ],
+      "era": "两宋之交",
+      "one_liner": "两宋之交杰出女词人，号易安居士，原籍齐州（今济南）。婉约词派代表，有“千古第一才女”之称，与辛弃疾并称“济南二安”，趵突泉漱玉泉畔建有李清照纪念堂。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：李清照",
+          "url": "https://baike.baidu.com/item/%E6%9D%8E%E6%B8%85%E7%85%A7"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：李清照",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%B8%85%E7%85%A7"
+        }
+      ]
+    },
+    {
+      "id": "person.ma-yin",
+      "type": "person",
+      "name": "马殷",
+      "aliases": [
+        "楚武穆王",
+        "马霸图"
+      ],
+      "era": "五代十国",
+      "one_liner": "五代十国马楚开国君主，字霸图，907年受封楚王、927年升潭州为长沙府并正式定都。在谋士高郁辅佐下推行“关市无征”免税通商、铸铅铁钱与北方设邸务卖茶，使长沙一度成为富庶商都。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：马殷",
+          "url": "https://baike.baidu.com/item/%E9%A9%AC%E6%AE%B7"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：马殷",
+          "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E6%AE%B7"
+        }
+      ]
+    },
+    {
+      "id": "person.mao-zedong",
+      "type": "person",
+      "name": "毛泽东",
+      "aliases": [
+        "毛润之"
+      ],
+      "era": "近现代",
+      "one_liner": "中国共产党和中华人民共和国主要缔造者。青年时期求学湖南第一师范、常赴岳麓山与橘子洲“中流击水”，并作名篇《沁园春·长沙》。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：毛泽东",
+          "url": "https://baike.baidu.com/item/%E6%AF%9B%E6%B3%BD%E4%B8%9C"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：毛泽东",
+          "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E6%B3%BD%E4%B8%9C"
+        }
+      ]
+    },
+    {
+      "id": "person.qin-qiong",
+      "type": "person",
+      "name": "秦琼",
+      "aliases": [
+        "秦叔宝"
+      ],
+      "era": "隋末唐初",
+      "one_liner": "隋末唐初齐州历城（今济南）名将，字叔宝，位列凌烟阁二十四功臣。民间将其与尉迟恭并尊为门神，今济南五龙潭畔传为秦琼故居遗址并建有秦琼祠。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：秦琼",
+          "url": "https://baike.baidu.com/item/%E7%A7%A6%E7%90%BC"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：秦琼",
+          "url": "https://zh.wikipedia.org/wiki/%E7%A7%A6%E7%90%BC"
+        }
+      ]
+    },
+    {
+      "id": "person.qu-yuan",
+      "type": "person",
+      "name": "屈原",
+      "aliases": [
+        "屈平",
+        "屈灵均",
+        "三闾大夫"
+      ],
+      "era": "战国·楚",
+      "one_liner": "战国时期楚国政治家、浪漫主义诗人，楚辞鼻祖。流放沅湘期间作《离骚》《九章》等不朽诗篇，后自沉汨罗江，为“屈贾之乡”文脉之首。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：屈原",
+          "url": "https://baike.baidu.com/item/%E5%B1%88%E5%8E%9F"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：屈原",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B1%88%E5%8E%9F"
+        }
+      ]
+    },
+    {
+      "id": "person.tie-xuan",
+      "type": "person",
+      "name": "铁铉",
+      "aliases": [
+        "铁鼎石",
+        "铁忠定",
+        "铁公"
+      ],
+      "era": "明初",
+      "one_liner": "明初忠臣，字鼎石，建文年间任山东参政。建文二年（1400年）靖难之役中凭济南孤城死守三月击退朱棣燕军，后被俘不屈殉节。清代济南民众于大明湖北岸建铁公祠纪念其忠烈。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：铁铉",
+          "url": "https://baike.baidu.com/item/%E9%93%81%E9%93%89"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：铁铉",
+          "url": "https://zh.wikipedia.org/wiki/%E9%93%81%E9%93%89"
+        }
+      ]
+    },
+    {
+      "id": "person.xin-qiji",
+      "type": "person",
+      "name": "辛弃疾",
+      "aliases": [
+        "辛幼安",
+        "稼轩居士",
+        "词中之龙"
+      ],
+      "era": "南宋",
+      "one_liner": "南宋豪放派词人、抗金名将，字幼安，号稼轩，济南历城人。与苏轼合称“苏辛”，与李清照并称“济南二安”，早年聚众抗金后南归，大明湖畔建有辛稼轩纪念祠。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：辛弃疾",
+          "url": "https://baike.baidu.com/item/%E8%BE%9B%E5%BC%83%E7%96%BE"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：辛弃疾",
+          "url": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E5%BC%83%E7%96%BE"
+        }
+      ]
+    },
+    {
+      "id": "person.yi-jing",
+      "type": "person",
+      "name": "义净",
+      "aliases": [
+        "义净法师",
+        "义净三藏",
+        "张文明"
+      ],
+      "era": "唐代",
+      "one_liner": "唐代高僧与四大译经家之一，俗姓张，字文明，祖籍范阳、生于齐州山茌（今济南长清），幼年于齐州土窟寺（毗邻灵岩寺佛教文化圈）出家。671至695年经海路赴印度那烂陀寺求法25年，著《南海寄归内法传》。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：义净",
+          "url": "https://baike.baidu.com/item/%E4%B9%89%E5%87%80"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：义净",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B9%89%E5%87%80"
+        }
+      ]
+    },
+    {
+      "id": "person.yuan-haowen",
+      "type": "person",
+      "name": "元好问",
+      "aliases": [
+        "元裕之",
+        "遗山先生",
+        "元遗山"
+      ],
+      "era": "金末元初",
+      "one_liner": "金末元初文坛领袖、史学家，字裕之，号遗山。金亡次年（1235年）秋应友之邀游历济南二十日，作散文名篇《济南行记》，详记大明湖、趵突泉与诸山胜景，促成“大明湖”之名沿袭至今。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：元好问",
+          "url": "https://baike.baidu.com/item/%E5%85%83%E5%A5%BD%E9%97%AE"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：元好问",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%83%E5%A5%BD%E9%97%AE"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《济南行记》",
+          "url": "https://zh.wikisource.org/wiki/%E6%BF%9F%E5%8D%97%E8%A1%8C%E8%A8%98"
+        }
+      ]
+    },
+    {
+      "id": "person.yuan-longping",
+      "type": "person",
+      "name": "袁隆平",
+      "aliases": [
+        "杂交水稻之父",
+        "袁院士"
+      ],
+      "era": "现当代",
+      "one_liner": "中国工程院院士、“共和国勋章”获得者，誉称“杂交水稻之父”。长期扎根长沙，领衔湖南省农科院与国家杂交水稻工程技术研究中心攻克三系法、两系法及超级杂交稻技术，惠及全球粮食安全。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：袁隆平",
+          "url": "https://baike.baidu.com/item/%E8%A2%81%E9%9A%86%E5%B9%B3"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：袁隆平",
+          "url": "https://zh.wikipedia.org/wiki/%E8%A2%81%E9%9A%86%E5%B9%B3"
+        }
+      ]
+    },
+    {
+      "id": "person.zaha-hadid",
+      "type": "person",
+      "name": "扎哈·哈迪德",
+      "aliases": [
+        "Zaha Hadid",
+        "萨哈·哈帝"
+      ],
+      "era": "当代建筑师",
+      "one_liner": "伊拉克裔英国解构主义建筑大师，2004年首位女性普利兹克建筑奖得主，其事务所设计的梅溪湖国际文化艺术中心是长沙当代流线建筑地标。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：扎哈·哈迪德",
+          "url": "https://baike.baidu.com/item/%E6%89%8E%E5%93%88%C2%B7%E5%93%88%E8%BF%AA%E5%BE%B7"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：扎哈·哈迪德",
+          "url": "https://zh.wikipedia.org/wiki/%E6%89%8E%E5%93%88%C2%B7%E5%93%88%E8%BF%AA%E5%BE%B7"
+        }
+      ]
+    },
+    {
+      "id": "person.zeng-gong",
+      "type": "person",
+      "name": "曾巩",
+      "aliases": [
+        "曾子固",
+        "曾南丰",
+        "南丰先生"
+      ],
+      "era": "北宋",
+      "one_liner": "北宋文学家，“唐宋八大家”之一，熙宁四年至六年任齐州（济南）知州。在任疏浚大明湖、首以“趵突泉”命名并赋诗，大明湖畔建有南丰祠纪念其政绩。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：曾巩",
+          "url": "https://baike.baidu.com/item/%E6%9B%BE%E5%B7%A9"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：曾巩",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9B%BE%E5%B7%A9"
+        }
+      ]
+    },
+    {
+      "id": "person.zhang-shi",
+      "type": "person",
+      "name": "张栻",
+      "aliases": [
+        "张敬夫",
+        "张南轩",
+        "张宣公"
+      ],
+      "era": "南宋",
+      "one_liner": "南宋湖湘学派核心领袖，乾道年间主教岳麓书院并与朱熹“朱张会讲”、联句赫曦台，倡导“成就人才，以传道而济斯民”的经世学风。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：张栻",
+          "url": "https://baike.baidu.com/item/%E5%BC%A0%E6%A0%BC"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：张栻",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%A0%BC"
+        }
+      ]
+    },
+    {
+      "id": "person.zhang-yanghao",
+      "type": "person",
+      "name": "张养浩",
+      "aliases": [
+        "张希孟",
+        "张云庄",
+        "张文忠"
+      ],
+      "era": "元代",
+      "one_liner": "元代著名散曲家、政治家，济南历城人。作《山坡羊·潼关怀古》发出“兴，百姓苦；亡，百姓苦”之叹，晚年赈济关中大旱殉职，济南建有张养浩纪念馆。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：张养浩",
+          "url": "https://baike.baidu.com/item/%E5%BC%A0%E5%85%BB%E6%B5%A9"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：张养浩",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%85%BB%E6%B5%A9"
+        }
+      ]
+    },
+    {
+      "id": "person.zhao-mengfu",
+      "type": "person",
+      "name": "赵孟頫",
+      "aliases": [
+        "赵子昂",
+        "松雪道人",
+        "赵文敏"
+      ],
+      "era": "元代",
+      "one_liner": "元代书画大家，“楷书四大家”之一，曾任同知济南路总管府事三年。留有书法名卷《趵突泉诗卷》，后凭济南记忆创作传世山水名画《鹊华秋色图》。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：赵孟頫",
+          "url": "https://baike.baidu.com/item/%E8%B5%B5%E5%AD%9F%E9%A0%AB"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：赵孟頫",
+          "url": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E5%AD%9F%E9%A0%AB"
+        }
+      ]
+    },
+    {
+      "id": "person.zhu-xi",
+      "type": "person",
+      "name": "朱熹",
+      "aliases": [
+        "朱元晦",
+        "朱文公",
+        "朱子"
+      ],
+      "era": "南宋",
+      "one_liner": "南宋闽学集大成者与理学宗师，乾道三年千里赴长沙与张栻展开“朱张会讲”，留“忠孝廉节”手迹及赫曦台题咏，深刻重塑岳麓书院文脉。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：朱熹",
+          "url": "https://baike.baidu.com/item/%E6%9C%B1%E7%86%B9"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：朱熹",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E7%86%B9"
+        }
+      ]
+    },
+    {
+      "id": "place.baotu-spring",
+      "type": "place",
+      "name": "趵突泉",
+      "aliases": [
+        "泺泉",
+        "天下第一泉",
+        "趵突泉公园"
+      ],
+      "era": "名泉名胜·5A级景区",
+      "one_liner": "济南七十二名泉之首，素有“天下第一泉”美誉（民间常传为乾隆御封），以三股泉水昼夜喷涌“水涌若轮”闻名，园内汇集观澜亭、泺源堂与漱玉泉畔李清照纪念堂。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：趵突泉",
+          "url": "https://baike.baidu.com/item/%E8%B6%B5%E7%AA%81%E6%B3%89"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：趵突泉",
+          "url": "https://zh.wikipedia.org/wiki/%E8%B6%B5%E7%AA%81%E6%B3%89"
+        }
+      ]
+    },
+    {
+      "id": "place.daming-lake",
+      "type": "place",
+      "name": "大明湖",
+      "aliases": [
+        "大明湖景区",
+        "大明湖公园"
+      ],
+      "era": "城市名湖·5A级景区",
+      "one_liner": "由济南众泉汇流而成的天然城中湖，素有“四面荷花三面柳，一城山色半城湖”之誉，串联湖心历下亭、超然楼、北极阁、铁公祠与南丰祠等人文古建。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：大明湖",
+          "url": "https://baike.baidu.com/item/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：大明湖",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        }
+      ]
+    },
+    {
+      "id": "place.qushuiting-street",
+      "type": "place",
+      "name": "曲水亭街",
+      "aliases": [
+        "曲水亭",
+        "百花洲曲水亭街"
+      ],
+      "era": "明府城历史街区",
+      "one_liner": "济南明府城核心泉水老街，南接王府池子、北连大明湖，沿街保留“家家泉水，户户垂杨”活态市井肌理，并紧邻以泉水入泮池的济南府学文庙。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：曲水亭街",
+          "url": "https://baike.baidu.com/item/%E6%9B%B2%E6%B0%B4%E4%BA%AD%E8%A1%97"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：曲水亭街",
+          "url": "https://zh.wikipedia.org/zh-cn/%E6%9B%B2%E6%B0%B4%E4%BA%AD%E8%A1%97"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：济南府学文庙",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%8D%97%E5%BA%9C%E5%AD%A6%E6%96%87%E5%BA%99"
+        }
+      ]
+    },
+    {
+      "id": "place.shandong-museum",
+      "type": "place",
+      "name": "山东博物馆",
+      "aliases": [
+        "山东省博物馆",
+        "山博"
+      ],
+      "era": "国家一级博物馆",
+      "one_liner": "国家一级博物馆、新中国首座省级综合性地志博物馆，以鲁国大玉璧为建筑意象，馆藏蛋壳黑陶高柄杯、亚丑钺、颂簋、银雀山汉简与东平汉墓壁画。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "museum",
+          "label": "山东博物馆官网",
+          "url": "https://www.sdmuseum.com/"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：山东博物馆",
+          "url": "https://baike.baidu.com/item/%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：山东博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ]
+    },
+    {
+      "id": "place.songya-lake-wetland",
+      "type": "place",
+      "name": "松雅湖国家湿地公园",
+      "aliases": [
+        "松雅湖",
+        "松雅湖湿地公园"
+      ],
+      "era": "湿地生态·国家湿地公园",
+      "one_liner": "位于长沙县北部，依托捞刀河古河道“退田还湖”修复而成的湖南省最大生态湿地湖泊，也是东亚—澳大利西亚候鸟迁飞路线上的重要越冬栖息地。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：松雅湖国家湿地公园",
+          "url": "https://baike.baidu.com/item/%E6%9D%BE%E9%9B%85%E6%B9%96%E5%9B%BD%E5%AE%B6%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：松雅湖国家湿地公园",
+          "url": "https://zh.wikipedia.org/zh-cn/%E6%9D%BE%E9%9B%85%E6%B9%96%E5%9B%BD%E5%AE%B6%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "site": "gov",
+          "label": "湖南省生态环境厅：松雅湖国家湿地公园介绍",
+          "url": "http://sthjt.hunan.gov.cn/sthjt/sthjswzx/c101085/c101090/202403/t20240319_33256865.html"
+        }
+      ]
+    },
+    {
+      "id": "place.xiangjiang-river",
+      "type": "place",
+      "name": "湘江",
+      "aliases": [
+        "湘水"
+      ],
+      "era": "长江流域水系",
+      "one_liner": "湖南省最大河流、长江重要支流，由南向北穿长沙主城注入洞庭湖，是塑造长沙“山水洲城”一江两岸格局与湖湘诗意水运的母亲河。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：湘江",
+          "url": "https://baike.baidu.com/item/%E6%B9%98%E6%B1%9F"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：湘江",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B9%98%E6%B1%9F"
+        }
+      ]
+    },
+    {
+      "id": "place.yuelu-mountain",
+      "type": "place",
+      "name": "岳麓山",
+      "aliases": [
+        "麓山",
+        "灵麓峰"
+      ],
+      "era": "城市名山·5A级景区",
+      "one_liner": "南岳衡山七十二峰之尾峰，主峰云麓峰（禹碑峰）海拔300.8米，屹立湘江西岸，集常绿阔叶与秋枫森林生态、岳麓书院、爱晚亭及近代名人墓庐于一身。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：岳麓山",
+          "url": "https://baike.baidu.com/item/%E5%B2%B3%E9%BA%93%E5%B1%B1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：岳麓山",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B2%B3%E9%BA%93%E5%B1%B1"
+        }
+      ]
+    },
+    {
+      "id": "species.cinnamomum-camphora",
+      "type": "species",
+      "name": "香樟",
+      "aliases": [
+        "樟树",
+        "樟",
+        "香樟树"
+      ],
+      "era": "樟科常绿乔木",
+      "one_liner": "樟科常绿大乔木，全株富含清冽樟脑香气，1985年被定为长沙市树。其树冠广展四季常青，遍植长沙街巷与岳麓山麓，构筑全城浓荫绿底。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "iplant",
+          "label": "iPlant植物智：樟 Cinnamomum camphora",
+          "url": "https://www.iplant.cn/info/Cinnamomum%20camphora"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：香樟",
+          "url": "https://baike.baidu.com/item/%E9%A6%99%E6%A8%9F"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：樟树",
+          "url": "https://zh.wikipedia.org/wiki/%E6%A8%9F%E6%A0%91"
+        }
+      ]
+    },
+    {
+      "id": "species.egretta-garzetta",
+      "type": "species",
+      "name": "白鹭",
+      "aliases": [
+        "小白鹭",
+        "丝鹭"
+      ],
+      "era": "鹭科水鸟·济南市鸟",
+      "one_liner": "鹭科白鹭属中型涉禽，通体雪白、繁殖期枕部具两根长翎，对水质高度敏感。2008年定为济南市鸟，常年栖息于大明湖、华山湖及黄河沿岸湿地。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：白鹭",
+          "url": "https://baike.baidu.com/item/%E7%99%BD%E9%B9%AD"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：小白鹭",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%99%BD%E9%B9%AD"
+        }
+      ]
+    },
+    {
+      "id": "species.ginkgo-biloba",
+      "type": "species",
+      "name": "银杏",
+      "aliases": [
+        "白果树",
+        "公孙树"
+      ],
+      "era": "银杏科活化石乔木",
+      "one_liner": "中生代孑遗裸子植物“活化石”，兼具南北适应力；深秋叶片转为纯正金黄，常植于千年古刹、书院庭院与城市公园及林荫道，与古建红墙极为相衬。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：银杏",
+          "url": "https://baike.baidu.com/item/%E9%93%B6%E6%9D%8F"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：银杏",
+          "url": "https://zh.wikipedia.org/wiki/%E9%93%B6%E6%9D%8F"
+        }
+      ]
+    },
+    {
+      "id": "species.liquidambar-formosana",
+      "type": "species",
+      "name": "枫香树",
+      "aliases": [
+        "枫香",
+        "路路通"
+      ],
+      "era": "金缕梅科落叶乔木",
+      "one_liner": "落叶大乔木，叶多掌状三裂、深秋转呈炽红，是岳麓山清风峡爱晚亭周边形成“万山红遍”秋枫景观的核心乡土乔木，球状果序入药称“路路通”。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "iplant",
+          "label": "iPlant植物智：枫香树",
+          "url": "https://www.iplant.cn/bk/FA62D70D9B68D51F"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：枫香树",
+          "url": "https://baike.baidu.com/item/%E6%9E%AB%E9%A6%99%E6%A0%91"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：枫香树",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9E%AB%E9%A6%99%E6%A0%91"
+        }
+      ]
+    },
+    {
+      "id": "species.nelumbo-nucifera",
+      "type": "species",
+      "name": "荷花",
+      "aliases": [
+        "莲",
+        "莲花",
+        "芙蕖",
+        "菡萏"
+      ],
+      "era": "莲科水生草本",
+      "one_liner": "莲科莲属多年生水生草本，又名莲、芙蓉，1986年定为济南市花。大明湖自古盛产荷花，构成“四面荷花三面柳”生态画卷与夏令荷叶荷花饮食文化。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "iplant",
+          "label": "中国植物智：莲（荷花）",
+          "url": "https://www.iplant.cn/info/Nelumbo%20nucifera"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：荷花",
+          "url": "https://baike.baidu.com/item/%E8%8D%B7%E8%8A%B1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：莲",
+          "url": "https://zh.wikipedia.org/wiki/%E8%8E%B2"
+        }
+      ]
+    },
+    {
+      "id": "species.neophocaena-asiaeorientalis",
+      "type": "species",
+      "name": "长江江豚",
+      "aliases": [
+        "江豚",
+        "扬子江豚"
+      ],
+      "era": "鼠海豚科·国家一级保护动物",
+      "one_liner": "中国国家一级重点保护野生水生哺乳动物，仅分布于长江中下游及洞庭湖、鄱阳湖水系；近年随着湘江生态改善，频现湘江长沙段与望城水域。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：长江江豚",
+          "url": "https://baike.baidu.com/item/%E9%95%BF%E6%B1%9F%E6%B1%9F%E8%B1%9A"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：长江江豚",
+          "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B1%9F%E6%B1%9F%E8%B1%9A"
+        }
+      ]
+    },
+    {
+      "id": "species.platanus-acerifolia",
+      "type": "species",
+      "name": "二球悬铃木",
+      "aliases": [
+        "法国梧桐",
+        "法桐"
+      ],
+      "era": "悬铃木科行道树",
+      "one_liner": "中国南北老街与民国/开埠商埠区最经典的行道树（俗称“法国梧桐”），实为北美一球与欧洲三球悬铃木杂交种，夏遮浓荫、冬落叶透光，最能勾勒老城树冠穹顶。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：二球悬铃木",
+          "url": "https://baike.baidu.com/item/%E4%BA%8C%E7%90%83%E6%82%AC%E9%93%83%E6%9C%A8"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：二球悬铃木",
+          "url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E7%90%83%E6%82%AC%E9%93%83%E6%9C%A8"
+        }
+      ]
+    },
+    {
+      "id": "species.rhododendron-simsii",
+      "type": "species",
+      "name": "映山红（杜鹃花）",
+      "aliases": [
+        "杜鹃花",
+        "映山红",
+        "满山红"
+      ],
+      "era": "杜鹃花科灌木",
+      "one_liner": "杜鹃花科半常绿灌木，喜南方酸性山地土壤，1985年杜鹃花被确定为长沙市花，每年春末夏初在岳麓山林间及全城绿地热烈盛放。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "iplant",
+          "label": "iPlant植物智：映山红",
+          "url": "https://www.iplant.cn/info/%E6%98%A0%E5%B1%B1%E7%BA%A2?t=f"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：映山红",
+          "url": "https://baike.baidu.com/item/%E6%98%A0%E5%B1%B1%E7%BA%A2"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：映山红",
+          "url": "https://zh.wikipedia.org/wiki/%E6%98%A0%E5%B1%B1%E7%BA%A2"
+        }
+      ]
+    },
+    {
+      "id": "species.salix-babylonica",
+      "type": "species",
+      "name": "垂柳",
+      "aliases": [
+        "水柳",
+        "垂丝柳",
+        "柳树"
+      ],
+      "era": "杨柳科落叶乔木",
+      "one_liner": "杨柳科柳属落叶乔木，枝条细长下垂，喜生水畔湿润环境。1986年定为济南市树，与清泉共同构成大明湖与曲水亭街“户户垂杨”的标志性城市风貌。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "iplant",
+          "label": "中国植物智：垂柳",
+          "url": "https://www.iplant.cn/info/Salix%20babylonica"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：垂柳",
+          "url": "https://baike.baidu.com/item/%E5%9E%82%E6%9F%B3"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：垂柳",
+          "url": "https://zh.wikipedia.org/wiki/%E5%9E%82%E6%9F%B3"
+        }
+      ]
+    },
+    {
+      "id": "species.sophora-japonica",
+      "type": "species",
+      "name": "国槐",
+      "aliases": [
+        "槐",
+        "中华槐",
+        "家槐"
+      ],
+      "era": "豆科落叶乔木",
+      "one_liner": "豆科槐属落叶乔木（现植物学多归为Styphnolobium japonicum），夏季开黄白花、荚果呈念珠状，是济南老城街巷代表性本土行道与庭荫树。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "iplant",
+          "label": "中国植物智：槐（国槐）",
+          "url": "https://www.iplant.cn/info/Sophora%20japonica"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：槐",
+          "url": "https://baike.baidu.com/item/%E6%A7%90"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：槐树",
+          "url": "https://zh.wikipedia.org/wiki/%E6%A7%90%E6%A0%91"
+        }
+      ]
+    },
+    {
+      "id": "species.urocissa-erythroryncha",
+      "type": "species",
+      "name": "红嘴蓝鹊",
+      "aliases": [
+        "长尾蓝鹊",
+        "赤嘴山鸦"
+      ],
+      "era": "鸦科留鸟",
+      "one_liner": "鸦科大型留鸟，具鲜红嘴足、蓝紫背羽与标志性超长白尖尾羽，性机警喜群飞，常见于长沙岳麓山林下与城市湿地树冠间。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：红嘴蓝鹊",
+          "url": "https://baike.baidu.com/item/%E7%BA%A2%E5%98%B4%E8%93%9D%E9%B9%8A"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：红嘴蓝鹊",
+          "url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E5%98%B4%E8%93%9D%E9%B9%8A"
+        }
+      ]
+    },
+    {
+      "id": "work.baotuquan-zenggong",
+      "type": "work",
+      "name": "《趵突泉》（曾巩）",
+      "aliases": [
+        "趵突泉诗",
+        "咏趵突泉（曾巩）"
+      ],
+      "era": "北宋",
+      "one_liner": "北宋曾巩任齐州知州期间所作七言律诗，与《齐州二堂记》共同在文献史上首次正式以“趵突泉”命名并写尽泉水“涌如轮”奇观。",
+      "poem_text": "一派遥从玉水分，暗来都洒历山尘。\n滋荣冬茹温常早，润泽春茶味更真。\n已觉路傍行似鉴，最怜沙际涌如轮。\n曾成齐鲁封疆会，况托娥英诧世人。",
+      "poem_author_info": "北宋·曾巩作七言律诗，作于熙宁四年至六年（1071—1073年）任齐州知州期间，与散文《齐州二堂记》共同确立“趵突泉”之正式命名。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《趵突泉》（曾巩）",
+          "url": "https://m.gushiwen.cn/shiwenv_70fe48b19da7.aspx"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：曾巩",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9B%BE%E5%B7%A9"
+        }
+      ]
+    },
+    {
+      "id": "work.baotuquan-zhaomengfu",
+      "type": "work",
+      "name": "《趵突泉》（赵孟頫）",
+      "aliases": [
+        "咏趵突泉",
+        "书趵突泉诗卷"
+      ],
+      "era": "元代",
+      "one_liner": "元代赵孟頫咏赞趵突泉的七言律诗，“云雾润蒸华不注，波澜声震大明湖”将济南泉水与名山名湖联动入画，其亲书诗卷现藏台北故宫博物院。",
+      "poem_text": "泺水发源天下无，平地涌出白玉壶。\n谷虚久恐元气泄，岁旱不愁东海枯。\n云雾润蒸华不注，波澜声震大明湖。\n时来泉上濯尘土，冰雪满怀清兴孤。",
+      "poem_author_info": "元·赵孟頫作七言律诗，作于其任同知济南路总管府事（1292—1295年）前后，其亲书《趵突泉诗卷》现藏台北故宫博物院。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《趵突泉》（赵孟頫）",
+          "url": "https://m.gushiwen.cn/shiwenv_b92122752193.aspx"
+        },
+        {
+          "site": "museum",
+          "label": "台北故宫典藏：《书趵突泉诗卷》",
+          "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/323?dep=P"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：《趵突泉》（赵孟頫）",
+          "url": "https://baike.baidu.com/item/%E8%B6%B5%E7%AA%81%E6%B3%89/10809093"
+        }
+      ]
+    },
+    {
+      "id": "work.changsha-guo-jiayizhai",
+      "type": "work",
+      "name": "《长沙过贾谊宅》",
+      "aliases": [
+        "过贾谊宅"
+      ],
+      "era": "唐代",
+      "one_liner": "唐代诗人刘长卿再遭贬谪经长沙凭吊贾谊故居所作怀古七律，借“秋草”“寒林”抒发千古贬臣身世之悲，是太平老街贾谊故居的代表诗篇。",
+      "poem_text": "三年谪宦此栖迟，万古惟留楚客悲。\n秋草独寻人去后，寒林空见日斜时。\n汉文有道恩犹薄，湘水无情吊岂知？\n寂寂江山摇落处，怜君何事到天涯！",
+      "poem_author_info": "唐·刘长卿作七言律诗，一般认为作于唐代宗大历年间诗人再贬睦州司马途经潭州（长沙）凭吊贾谊故宅时（其初贬南巴尉在唐肃宗至德年间）。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《长沙过贾谊宅》",
+          "url": "https://m.gushiwen.cn/shiwenv_a9a0b6b0eede.aspx"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《長沙過賈誼宅》",
+          "url": "https://zh.wikisource.org/wiki/%E9%95%B7%E6%B2%99%E9%81%8E%E8%B3%88%E8%AA%BC%E5%AE%85"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：刘长卿",
+          "url": "https://zh.wikipedia.org/wiki/%E5%88%98%E9%95%BF%E5%8D%BF"
+        }
+      ]
+    },
+    {
+      "id": "work.chuci-huaisha",
+      "type": "work",
+      "name": "《九章·怀沙》",
+      "aliases": [
+        "怀沙"
+      ],
+      "era": "战国·楚",
+      "one_liner": "战国诗人屈原流放沅湘期间、自沉汨罗江前写下的绝命辞章，以“浩浩沅湘”“知死不可让”奠定湖湘文学孤忠悲壮的源头底色。",
+      "poem_text": "滔滔孟夏兮，草木莽莽。伤怀永哀兮，汩徂南土。\n眴兮杳杳，孔静幽默。郁结纡轸兮，离愍而长鞠。\n抚情效志兮，冤屈而自抑。刓方以为圜兮，常度未替。\n易初本迪兮，君子所鄙。章画志墨兮，前图未改。\n内厚质正兮，大人所盛。巧倕不斲兮，孰察其拨正？\n玄文处幽兮，蒙瞍谓之不章。离娄微睇兮，瞽以为无明。\n变白以为黑兮，倒上以为下。凤皇在笯兮，鸡鹜翔舞。\n同糅玉石兮，一概而相量。夫惟党人鄙固兮，羌不知余之所臧。\n任重载盛兮，陷滞而不济。怀瑾握瑜兮，穷不知所示。\n邑犬之群吠兮，吠所怪也。非俊疑杰兮，固庸态也。\n文质疏内兮，众不知余之异采。材朴委积兮，莫知余之所有。\n重仁袭义兮，谨厚以为丰。重华不可遌兮，孰知余之从容！\n古固有不并兮，岂知其何故？汤禹久远兮，邈而不可慕。\n惩连改忿兮，抑心而自强。离愍而不迁兮，愿志之有像。\n进路北次兮，日昧昧其将暮。舒忧娱哀兮，限之以大故。\n乱曰：浩浩沅湘，分流汩兮。修路幽蔽，道远忽兮。\n怀质抱情，独无匹兮。伯乐既没，骥焉程兮？\n万民之生，各有所错兮。定心广志，余何畏惧兮？\n曾伤爰哀，永叹喟兮。世溷浊莫吾知，人心不可谓兮。\n知死不可让，愿勿爱兮。明告君子，吾将以为类兮。",
+      "poem_author_info": "战国·屈原，《楚辞·九章》之一，《史记·屈原贾生列传》全文收录，传为屈原自沉汨罗前所作绝命辞。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《怀沙》",
+          "url": "https://m.gushiwen.cn/shiwenv_74d89294259c.aspx"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：九章",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E7%AB%A0"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《楚辞·九章》",
+          "url": "https://zh.wikisource.org/zh-hans/%E6%A5%9A%E8%BE%AD/%E4%B9%9D%E7%AB%A0"
+        }
+      ]
+    },
+    {
+      "id": "work.chuci-zhaohun",
+      "type": "work",
+      "name": "《楚辞·招魂》",
+      "aliases": [
+        "招魂"
+      ],
+      "era": "战国·楚",
+      "one_liner": "战国楚辞浪漫主义长诗，借巫阳呼唤“魂兮归来”展现四方幽冥险象与楚宫繁华，其宇宙观与马王堆汉墓T形帛画升仙礼俗一脉相承。",
+      "poem_text": "朕幼清以廉洁兮，身服义而未沫。\n主此盛德兮，牵于俗而芜秽。\n上无所考此盛德兮，长离殃而愁苦。\n帝告巫阳曰：“有人在下，我欲辅之。魂魄离散，汝筮予之。”\n巫阳对曰：“掌梦！上帝其难从；若必筮予之，恐后之谢，不能复用。”\n巫阳焉乃下招曰：\n魂兮归来！去君之恒干，何为四方些？舍君之乐处，而离彼不祥些！\n魂兮归来！东方不可以托些。长人千仞，惟魂是索些。十日代出，流金铄石些。彼皆习之，魂往必释些。归来兮！不可以托些。\n魂兮归来！南方不可以止些。雕题黑齿，得人肉以祀，以其骨为醢些。蝮蛇蓁蓁，封狐千里些。雄虺九首，往来倏忽，吞人以益其心些。归来兮！不可久淫些。\n魂兮归来！西方之害，流沙千里些。旋入雷渊，爢散而不可止些。幸而得脱，其外旷宇些。赤蚁若象，玄蜂若壶些。五谷不生，丛菅是食些。其土烂人，求水无所得些。彷徉无所倚，广大无所极些。归来兮！恐自遗贼些。\n魂兮归来！北方不可以止些。增冰峨峨，飞雪千里些。归来兮！不可以久些。\n魂兮归来！君无上天些。虎豹九关，啄害下人些。一夫九首，拔木九千些。豺狼从目，往来侁侁些。悬人以嬉，投之深渊些。致命于帝，然后得瞑些。归来！往恐危身些。\n魂兮归来！君无下此幽都些。土伯九约，其角觺觺些。敦脄血拇，逐人伂駓駓些。参目虎首，其身若牛些。此皆甘人，归来！恐自遗灾些。\n魂兮归来！入修门些。工祝招君，背行先些。秦篝齐缕，郑绵络些。招具该备，永啸呼些。\n魂兮归来！反故居些。天地四方，多贼奸些。\n像设君室，静闲安些。高堂邃宇，槛层轩些。层台累榭，临高山些。网户朱缀，刻方连些。冬有穾厦，夏室寒些。川谷径复，流潺湲些。光风转蕙，氾崇兰些。经堂入奥，朱尘筵些。砥室翠翘，挂曲琼些。翡翠珠被，烂齐光些。蒻阿拂壁，罗帱张些。纂组绮缟，结琦璜些。室中之观，多珍怪些。兰膏明烛，华容备些。二八侍宿，射递代些。九侯淑女，多迅众些。盛鬋不同制，实满宫些。容态好比，顺弥代些。弱颜固植，謇其有意些。姱容修态，絚洞房些。蛾眉曼睩，目腾光些。靡颜腻理，遗视矊些。离榭修幕，侍君之闲些。翡帷翠帐，饰高堂些。红壁沙版，玄玉梁些。仰观刻桷，画龙蛇些。坐堂伏槛，临曲池些。芙蓉始发，杂芰荷些。紫茎屏风，文缘波些。文异豹饰，侍陂陁些。轩辌既低，步骑罗些。兰薄户树，琼木篱些。\n魂兮归来！何远为些？\n室家遂宗，食多方些。稻粢穱麦，挐黄梁些。大苦醎酸，辛甘行些。肥牛之腱，臑若芳些。和酸若苦，陈吴羹些。胹鳖炮羔，有柘浆些。鹄酸臇凫，煎鸿鸧些。露鸡臛蠵，厉而不爽些。粔籹蜜饵，有餦餭些。瑶浆蜜勺，实羽觞些。挫糟冻饮，酎清凉些。华酌既陈，有琼浆些。归来反故室，敬而无妨些。\n肴羞未通，女乐罗些。敶钟按鼓，造新歌些。《涉江》《采菱》，发《扬荷》些。美人既醉，朱颜酡些。嬉光眇视，目曾波些。被文服纤，丽而不奇些。长发曼鬋，艳陆离些。二八齐容，起郑舞些。衽若交竿，抚案下些。竽瑟狂会，搷鸣鼓些。宫庭震惊，发激楚些。吴歈蔡讴，奏大吕些。士女杂坐，乱而不分些。放敶组缨，班其相纷些。郑卫妖玩，来杂陈些。《激楚》之结，独秀先些。菎蔽象棋，有六簙些。分曹并进，遒相迫些。成枭而牟，呼五白些。晋制犀比，费白日些。铿钟摇簴，揳梓瑟些。娱酒不废，沈日夜些。兰膏明烛，华灯错些。结撰至思，兰芳假些。人有所极，同心赋些。酎饮尽欢，乐先故些。\n魂兮归来！反故居些。\n乱曰：献岁发春兮，汩吾南征。菉蘋齐叶兮，白芷生。路贯庐江兮，左长薄。倚沼畦瀛兮，遥望博。青骊结驷兮，齐千乘。悬火延起兮，玄颜烝。步及骤处兮，诱骋先。抑骛若通兮，引车右还。与王趋梦兮，课后先。君王亲发兮，惮青兕。朱明承夜兮，时不可以淹。皋兰被径兮，斯路渐。湛湛江水兮，上有枫。目极千里兮，伤春心。魂兮归来，哀江南！",
+      "poem_author_info": "战国·楚辞名篇；东汉王逸《楚辞章句》题为宋玉招屈原之作，司马迁、朱熹等学者则多认为是屈原所作。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《招魂》",
+          "url": "https://m.gushiwen.cn/shiwenv_34252623bebe.aspx"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：招魂",
+          "url": "https://zh.wikipedia.org/wiki/%E6%8B%9B%E9%AD%82"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《楚辞·招魂》",
+          "url": "https://zh.wikisource.org/wiki/%E6%A5%9A%E8%BE%AD/%E6%8B%9B%E4%B0%9F"
+        }
+      ]
+    },
+    {
+      "id": "work.deng-hexitai-lianju",
+      "type": "work",
+      "name": "《登赫曦台联句》",
+      "aliases": [
+        "朱张联句",
+        "赫曦台联句"
+      ],
+      "era": "南宋",
+      "one_liner": "南宋乾道三年朱熹与张栻“朱张会讲”期间共登岳麓山观日出所作五言联句，直接赋予岳麓书院赫曦台命名来源与忧国抒怀底色。",
+      "poem_text": "泛舟长沙渚，振策湘山岑。\n烟云渺变化，宇宙穷高深。\n怀古壮士志，忧时君子心。\n寄言尘中客，莽苍谁能寻？",
+      "poem_author_info": "南宋·朱熹、张栻，作于乾道三年（1167年）秋“朱张会讲”期间；首尾两联为朱熹句，中间两联为张栻句。",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：《登赫曦台联句》",
+          "url": "https://baike.baidu.com/item/%E7%99%BB%E8%B5%AB%E6%9B%A6%E5%8F%B0%E8%81%94%E5%8F%A5"
+        },
+        {
+          "site": "other",
+          "label": "湖南大学岳麓书院：朱张会讲与赫曦台",
+          "url": "https://ylsy.hnu.edu.cn/info/1100/2685.htm"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：岳麓书院",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B2%B3%E9%BA%93%E4%B9%A6%E9%99%A2"
+        }
+      ]
+    },
+    {
+      "id": "work.diaoyuanfu",
+      "type": "work",
+      "name": "《吊屈原赋》",
+      "aliases": [
+        "吊屈原赋并序"
+      ],
+      "era": "西汉",
+      "one_liner": "西汉贾谊贬任长沙王太傅、渡湘水悼念屈原所作骚体赋，既是汉赋开山名篇，也奠定了长沙“屈贾之乡”的千古文学脉络。",
+      "poem_text": "谊为长沙王太傅，既以谪去，意不自得；及度湘水，为赋以吊屈原。屈原，楚贤臣也。被谗放逐，作《离骚》赋，其终篇曰：“已矣哉！国无人兮，莫我知也。”遂自投汨罗而死。谊追伤之，因自喻，其辞曰：\n恭承嘉惠兮，俟罪长沙；侧闻屈原兮，自沉汨罗。\n造托湘流兮，敬吊先生；遭世罔极兮，乃殒厥身。\n呜呼哀哉！逢时不祥。鸾凤伏窜兮，鸱枭翱翔。\n闒茸尊显兮，谗谀得志；贤圣逆曳兮，方正倒植。\n世谓随、夷为溷兮，谓跖、蹻为廉；莫邪为钝兮，铅刀为銛。\n吁嗟默默，生之无故兮；斡弃周鼎，宝康瓠兮。\n腾驾罢牛，骖蹇驴兮；骥垂两耳，服盐车兮。\n章甫荐履，渐不可久兮；嗟苦先生，独离此咎兮。\n讯曰：已矣！国其莫我知兮，独壹郁其谁语？\n凤漂漂其高逝兮，固自引而远去。\n袭九渊之神龙兮，沕深潜以自珍；偭蟂獭以隐处兮，夫岂从虾与蛭螾？\n所贵圣人之神德兮，远浊世而自藏；使骐骥可得系而羁兮，岂云异夫犬羊？\n般纷纷其离此尤兮，亦夫子之故也。瞝九州而相君兮，何必怀此都也？\n凤凰翔于千仞兮，览德辉而下之；见细德之险徵兮，遥曾击而去之。\n彼寻常之污渎兮，岂能容夫吞舟之巨鱼？横江湖之鳣鱏兮，固将制于蝼蚁。",
+      "poem_author_info": "西汉·贾谊，作于汉文帝四年（前176年）外放长沙王太傅渡湘水途中，收录于《史记·屈原贾生列传》《汉书·贾谊传》。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《吊屈原赋》",
+          "url": "https://m.gushiwen.cn/guwen/bookv_65f05b6f15fb.aspx"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《吊屈原赋》",
+          "url": "https://zh.wikisource.org/zh-hans/%E5%90%8A%E5%B1%88%E5%8E%9F%E8%B3%A6"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：贾谊",
+          "url": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E8%B0%8A"
+        }
+      ]
+    },
+    {
+      "id": "work.fa-tanzhou",
+      "type": "work",
+      "name": "《发潭州》",
+      "aliases": [
+        "發潭州"
+      ],
+      "era": "唐代",
+      "one_liner": "唐代诗圣杜甫大历四年春离开潭州（长沙）赴衡州时所作五言律诗，追怀贾谊与褚遂良，见证诗圣晚年湘江舟居漂泊记忆。",
+      "poem_text": "夜醉长沙酒，晓行湘水春。\n岸花飞送客，樯燕语留人。\n贾傅才未有，褚公书绝伦。\n高名前后事，回首一伤神。",
+      "poem_author_info": "唐·杜甫作五言律诗，大历四年（769年）春离潭州（今长沙）南赴衡州时作，诗中“贾傅”指贾谊，“褚公”指褚遂良。",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：《发潭州》",
+          "url": "https://baike.baidu.com/item/%E5%8F%91%E6%BD%AD%E5%B7%9E"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《發潭州》",
+          "url": "https://zh.wikisource.org/wiki/%E7%99%BC%E6%BD%AD%E5%B7%9E"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：杜甫",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E7%94%AB"
+        }
+      ]
+    },
+    {
+      "id": "work.gufeng-huabuzhu",
+      "type": "work",
+      "name": "《古风·昔我游齐都》",
+      "aliases": [
+        "古风·其二十",
+        "古风二十",
+        "登华不注峰"
+      ],
+      "era": "唐代",
+      "one_liner": "唐代诗人李白《古风五十九首》其二十，追忆漫游齐州、登临济南华不注峰遇古仙赤松子的游仙遐思，“兹山何峻秀，绿翠如芙蓉”成为咏赞华不注山的千古绝唱。",
+      "poem_text": "昔我游齐都，登华不注峰。\n兹山何峻秀，绿翠如芙蓉。\n萧飒古仙人，了知是赤松。\n借予一白鹿，自挟两青龙。\n含笑凌倒景，欣然愿相从。\n泣与亲友别，欲语再三咽。\n勖君青松心，努力保霜雪。\n世路多险艰，白日欺红颜。\n分手各千里，去去何时还。\n在世复几时，倏如飘风度。\n空闻紫金经，白首愁相误。\n抚己忽自笑，沉吟为谁故。\n名利徒煎熬，安得闲余步。\n终留赤玉舄，东上蓬莱路。\n秦帝如我求，苍苍但烟雾。",
+      "poem_author_info": "唐·李白五言古诗，《古风五十九首》其二十，作于漫游齐鲁登临济南华不注峰后（注：部分旧本分作三首，首段十句专咏登华不注峰游仙之思）。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《古风·昔我游齐都》",
+          "url": "https://m.gushiwen.cn/shiwenv_c52fb52f565e.aspx"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《古风·昔我游齐都》",
+          "url": "https://zh.wikisource.org/zh-hans/%E5%8F%A4%E9%A2%A8_(%E6%98%94%E6%88%91%E6%B8%B8%E9%BD%8A%E9%83%BD)"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：李白",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E7%99%BD"
+        }
+      ]
+    },
+    {
+      "id": "work.jinan-de-dongtian",
+      "type": "work",
+      "name": "《济南的冬天》",
+      "aliases": [
+        "济南的冬天（老舍）"
+      ],
+      "era": "1931年（现代）",
+      "one_liner": "现代作家老舍1931年写就的散文名篇，细致描绘济南冬季温晴无风、小山抱城、水藻冒热气的独特风光，深刻塑造“温暖泉城”的城市文化意象。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《济南的冬天》",
+          "url": "https://m.gushiwen.cn/shiwenv_45364682d977.aspx"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：济南的冬天",
+          "url": "https://baike.baidu.com/item/%E6%B5%8E%E5%8D%97%E7%9A%84%E5%86%AC%E5%A4%A9"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：老舍",
+          "url": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%88%8D"
+        }
+      ]
+    },
+    {
+      "id": "work.laocan-youji",
+      "type": "work",
+      "name": "《老残游记》",
+      "aliases": [
+        "老残游记初编"
+      ],
+      "era": "清末",
+      "one_liner": "清末刘鹗所著长篇小说，借老残游历山东见闻串联明府城、曲水亭街与大明湖说书场景，“家家泉水，户户垂杨”与“四面荷花三面柳”名句传诵至今。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：老残游记",
+          "url": "https://baike.baidu.com/item/%E8%80%81%E6%AE%8B%E6%B8%B8%E8%AE%B0"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：老残游记",
+          "url": "https://zh.wikipedia.org/wiki/%E8%80%81%E6%AE%8B%E6%B8%B8%E8%AE%B0"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《老残游记》",
+          "url": "https://zh.wikisource.org/wiki/%E8%80%81%E6%AE%98%E9%81%8A%E8%A8%98"
+        }
+      ]
+    },
+    {
+      "id": "work.peilibeihai-yanlixiating",
+      "type": "work",
+      "name": "《陪李北海宴历下亭》",
+      "aliases": [
+        "陪李北海宴历下亭诗",
+        "历下亭诗"
+      ],
+      "era": "唐代",
+      "one_liner": "唐代诗圣杜甫天宝四载与北海太守李邕宴饮济南历下亭所作五言古诗，“海右此亭古，济南名士多”成为大明湖历下亭最核心的千年文脉名句。",
+      "poem_text": "东藩驻皂盖，北渚凌清河。\n海右此亭古，济南名士多。\n云山已发兴，玉佩仍当歌。\n修竹不受暑，交流空涌波。\n蕴真惬所欲，落日将如何？\n贵贱俱物役，从公难重过！",
+      "poem_author_info": "唐·杜甫作五言古诗，天宝四载（745年）夏杜甫漫游齐鲁时应北海太守李邕（李北海）之邀登济南历下亭赴宴所作。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《陪李北海宴历下亭》",
+          "url": "https://m.gushiwen.cn/shiwenv_398a8b1c77a8.aspx"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《陪李北海宴歷下亭》",
+          "url": "https://zh.wikisource.org/wiki/%E9%99%AA%E6%9D%8E%E5%8C%97%E6%B5%B7%E5%AE%B4%E6%AD%B7%E4%B8%8B%E4%BA%AD"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：《陪李北海宴历下亭》",
+          "url": "https://baike.baidu.com/item/%E9%99%AA%E6%9D%8E%E5%8C%97%E6%B5%B7%E5%AE%B4%E5%8E%86%E4%B8%8B%E4%BA%AD"
+        }
+      ]
+    },
+    {
+      "id": "work.qinyuanchun-changsha",
+      "type": "work",
+      "name": "《沁园春·长沙》",
+      "aliases": [
+        "沁园春长沙"
+      ],
+      "era": "1925年（现代）",
+      "one_liner": "毛泽东1925年重游橘子洲头所作名篇，上阕绘湘江秋色万山红遍，下阕忆青年同学壮志豪情，是长沙与橘子洲的精神地标诗作。",
+      "poem_text": "独立寒秋，湘江北去，橘子洲头。\n看万山红遍，层林尽染；漫江碧透，百舸争流。\n鹰击长空，鱼翔浅底，万类霜天竞自由。\n怅寥廓，问苍茫大地，谁主沉浮？\n携来百侣曾游。忆往昔峥嵘岁月稠。\n恰同学少年，风华正茂；书生意气，挥斥方遒。\n指点江山，激扬文字，粪土当年万户侯。\n曾记否，到中流击水，浪遏飞舟？",
+      "poem_author_info": "毛泽东，作于1925年深秋（重游长沙橘子洲头时），后公开发表于1957年《诗刊》创刊号。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《沁园春·长沙》",
+          "url": "https://m.gushiwen.cn/shiwenv_7055921827d2.aspx"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：沁园春·长沙",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B2%81%E5%9B%AD%E6%98%A5%C2%B7%E9%95%BF%E6%B2%99"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：《沁园春·长沙》",
+          "url": "https://baike.baidu.com/item/%E6%B2%81%E5%9B%AD%E6%98%A5%C2%B7%E9%95%BF%E6%B2%99"
+        }
+      ]
+    },
+    {
+      "id": "work.rumengling-changji",
+      "type": "work",
+      "name": "《如梦令·常记溪亭日暮》",
+      "aliases": [
+        "如梦令（常记溪亭日暮）",
+        "常记溪亭日暮"
+      ],
+      "era": "宋代",
+      "one_liner": "宋代李清照早年回忆溪亭泛舟、误入藕花深处的婉约词名篇，生动勾勒泉城水乡清丽画卷，是趵突泉李清照纪念堂与大明湖赏荷的经典吟咏。",
+      "poem_text": "常记溪亭日暮，沉醉不知归路。\n兴尽晚回舟，误入藕花深处。\n争渡，争渡，惊起一滩鸥鹭。",
+      "poem_author_info": "宋·李清照早期词作名篇，约作于北宋元符至崇宁年间，追忆早年游赏溪亭、泛舟藕花丛的闲适意趣。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《如梦令·常记溪亭日暮》",
+          "url": "https://www.gushiwen.cn/shiwenv_3e33bfbb8f79.aspx"
+        },
+        {
+          "site": "baike",
+          "label": "百度百科：《如梦令·常记溪亭日暮》",
+          "url": "https://baike.baidu.com/item/%E5%A6%82%E6%A2%A6%E4%BB%A4%C2%B7%E5%B8%B8%E8%AE%B0%E6%BA%AA%E4%BA%AD%E6%97%A5%E6%9A%AE"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：如梦令",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A6%82%E6%A2%A6%E4%BB%A4"
+        }
+      ]
+    },
+    {
+      "id": "work.shanxing-dumu",
+      "type": "work",
+      "name": "《山行》",
+      "aliases": [
+        "山行（杜牧）"
+      ],
+      "era": "唐代",
+      "one_liner": "晚唐诗人杜牧的七言绝句名作，赞颂经霜枫叶比春花更艳丽的秋山晚景，清代毕沅据此诗将岳麓山红叶亭改名为“爱晚亭”。",
+      "poem_text": "远上寒山石径斜，白云生处有人家。\n停车坐爱枫林晚，霜叶红于二月花。",
+      "poem_author_info": "唐·杜牧作七言绝句（注：第二句“生处”一作“深处”）；清乾隆间湖广总督毕沅据此诗“停车坐爱枫林晚”将岳麓山红叶亭易名“爱晚亭”。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《山行》",
+          "url": "https://m.gushiwen.cn/shiwenv_3c36881bd247.aspx"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《山行（杜牧）》",
+          "url": "https://zh.wikisource.org/wiki/%E5%B1%B1%E8%A1%8C_(%E6%9D%9C%E7%89%A7)"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：杜牧",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E7%89%A7"
+        }
+      ]
+    },
+    {
+      "id": "work.shijing-lusong-panshui",
+      "type": "work",
+      "name": "《诗经·鲁颂·泮水》",
+      "aliases": [
+        "鲁颂·泮水",
+        "泮水"
+      ],
+      "era": "先秦·春秋",
+      "one_liner": "《诗经·鲁颂》歌颂鲁僖公修治泮宫、兴礼乐、服淮夷的四言诗篇，直接奠定后世各地文庙前开凿半月形“泮池”与“入泮”学礼的儒学建筑规制。",
+      "poem_text": "思乐泮水，薄采其芹。鲁侯戾止，言观其旂。\n其旂茷茷，鸾声哕哕。无小无大，从公于迈。\n思乐泮水，薄采其藻。鲁侯戾止，其马蹻蹻。\n其马蹻蹻，其音昭昭。载色载笑，匪怒伊教。\n思乐泮水，薄采其茆。鲁侯戾止，在泮饮酒。\n既饮旨酒，永锡难老。顺彼长道，屈此群丑。\n穆穆鲁侯，敬明其德。敬慎威仪，维民之则。\n允文允武，昭假烈祖。靡有不孝，自求伊祜。\n明明鲁侯，克明其德。既作泮宫，淮夷攸服。\n矫矫虎臣，在泮献馘。淑问如皋陶，在泮献囚。\n济济多士，克广德心。桓桓于征，狄彼东南。\n烝烝皇皇，不吴不扬。不告于訩，在泮献功。\n角弓其觩，束矢其搜。戎车孔博，徒御无斁。\n既克淮夷，孔淑不逆。式固尔犹，淮夷卒获。\n翩彼飞鸮，集于泮林。食我桑黮，怀我好音。\n憬彼淮夷，来献其琛。元龟象齿，大赂南金。",
+      "poem_author_info": "先秦《诗经·鲁颂》第四篇，约作于春秋时期鲁国，歌颂鲁僖公兴修泮宫、平服淮夷并献功学宫之事，为儒学“泮池”规制之文献渊源。",
+      "links": [
+        {
+          "site": "gushiwen",
+          "label": "古诗文网：《泮水》",
+          "url": "https://m.gushiwen.cn/shiwenv_716283ea24bf.aspx"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《诗经·泮水》",
+          "url": "https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E6%B3%AE%E6%B0%B4"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：诗经",
+          "url": "https://zh.wikipedia.org/wiki/%E8%AF%97%E7%BB%8F"
+        }
+      ]
+    },
+    {
+      "id": "work.sunzi-bingfa",
+      "type": "work",
+      "name": "《孙子兵法》",
+      "aliases": [
+        "孙子",
+        "吴孙子兵法"
+      ],
+      "era": "先秦·春秋",
+      "one_liner": "春秋兵圣孙武所著十三篇兵学经典，中国现存最早军事著作。1972年临沂银雀山汉简同时出土《孙子兵法》与《孙膑兵法》，现藏山东博物馆等馆。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：孙子兵法",
+          "url": "https://baike.baidu.com/item/%E5%AD%99%E5%AD%90%E5%85%B5%E6%B3%95"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：孙子兵法",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AD%99%E5%AD%90%E5%85%B5%E6%B3%95"
+        },
+        {
+          "site": "other",
+          "label": "维基文库：《孙子兵法》",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95"
+        }
+      ]
+    }
+  ]
+}

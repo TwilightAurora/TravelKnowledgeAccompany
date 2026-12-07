@@ -1,0 +1,192 @@
+{
+  "destination_slug": "changsha",
+  "dimension": "poetry",
+  "title": "诗韵潭州：屈贾悲歌与星城诗脉",
+  "overview": "长沙的诗脉，是一部从“悲歌”走向“高歌”的逆袭史。两千多年前，屈原与贾谊在此奠定了迁客骚人的伤怀底色；千年之后，杜甫在江舟写尽盛唐暮色，而南宋理学联句与近代《沁园春》则让湖湘诗风昂扬转身。",
+  "cards": [
+    {
+      "body_md": "长沙被称为“屈贾之乡”，源头要追溯到两位相隔百余年却命运高度重叠的失意人。战国末年，忠而被谤的[[person.qu-yuan|屈原]]在南下放逐途中写下[[work.chuci-huaisha|《九章·怀沙》]]，用“变白以为黑兮，倒上以为下”的悲愤叩问天地，不久便怀沙自沉于湘水下游的汨罗江。\n\n一百多年后，年仅二十多岁的西汉政治天才[[person.jia-yi|贾谊]]因遭朝中权贵排挤，被贬为长沙王太傅。当他渡过[[place.xiangjiang-river|湘江]]时，触景伤怀写下[[work.diaoyuanfu|《吊屈原赋》]]，既哭屈原，更在哭自己那份无处安放的治国抱负。自此，“过长沙必吊屈贾”成了中国文人的精神暗号。\n\n到了中唐，两度遭诬被贬的刘长卿途经长沙寻访贾谊旧宅，更写下千古名句[[work.changsha-guo-jiayizhai|《长沙过贾谊宅》]]：“汉文有道恩犹薄，湘水无情吊岂知？”三代文人隔着近千年时空在潭州完成了一次悲凉接力，也把孤臣清气沉淀成古城最早的文学底色。",
+      "epistemic_tag": "verified_fact",
+      "hook": "为什么古人一被贬到长沙就想哭？因为早在两千多年前，屈原和贾谊就把“怀才不遇”的千年滤镜死死扣在了湘江水面上。",
+      "id": "changsha-poetry-01",
+      "related_entities": [
+        "person.qu-yuan",
+        "work.chuci-huaisha",
+        "person.jia-yi",
+        "work.diaoyuanfu",
+        "work.changsha-guo-jiayizhai",
+        "place.xiangjiang-river"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "citywalk",
+        "rainy_day"
+      ],
+      "sources": [
+        {
+          "title": "屈原 - 维基百科",
+          "url": "https://zh.wikipedia.org/zh-tw/%E5%B1%88%E5%8E%9F"
+        },
+        {
+          "title": "长沙过贾谊宅原文及赏析 - 古诗文网",
+          "url": "https://m.gushiwen.cn/shiwenv_a9a0b6b0eede.aspx"
+        }
+      ],
+      "sub_category": "楚辞汉赋",
+      "takeaway": "下次路过湘江边或读到“楚客悲”，想想屈原、贾谊与刘长卿这场跨千年的失意者共鸣。",
+      "title": "屈贾之乡的千年悲歌：从《怀沙》到《过贾谊宅》"
+    },
+    {
+      "body_md": "唐代宗大历四年至五年（769—770年），安史之乱后的天下仍未安稳，将近花甲、贫病交加的[[person.du-fu|杜甫]]两度流寓潭州（今长沙）。他在城里买不起房，只能和家人以舟为屋，常年泊在[[place.xiangjiang-river|湘江]]岸边随水飘零，生活凄苦到连过节喝酒都要赊账。\n\n在潭州启程南行之际，他写下[[work.fa-tanzhou|《发潭州》]]：“夜醉长沙酒，晓行湘水春。”清晨寒风中解缆离岸，他低头看着江水，忍不住想起同样被贬于此的[[person.jia-yi|贾谊]]，感叹自己一辈子空有抱负却老死江湖。\n\n而真正让潭州封神的，是大历五年暮春的一次街头偶遇——老态龙钟的杜甫在潭州重逢当年开元盛世名动京城的宫廷乐师李龟年，写下绝唱《江南逢李龟年》。“正是江南好风景，落花时节又逢君”，短短二十八字不着一个愁字，却把盛唐从巅峰坠落的苍凉全藏进了湘江的暮春飞花里。",
+      "epistemic_tag": "verified_fact",
+      "hook": "你以为杜甫最惨在成都茅屋？其实他生命最后两年住在长沙的破船里，在落花飘零的江岸边撞见了大唐最后的背影。",
+      "id": "changsha-poetry-02",
+      "related_entities": [
+        "person.du-fu",
+        "work.fa-tanzhou",
+        "place.xiangjiang-river",
+        "person.jia-yi"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "citywalk",
+        "night_vibe"
+      ],
+      "sources": [
+        {
+          "title": "杜甫晚年湖湘漂泊与诗作考 - 中国华文教育网",
+          "url": "http://old.hwjyw.com/resource/content/2010/01/27/2878.shtml"
+        },
+        {
+          "title": "江南逢李龟年原文及赏析 - 古诗文网",
+          "url": "https://m.gushiwen.cn/shiwenv_514b8bc0ee4f.aspx"
+        }
+      ],
+      "sub_category": "唐诗行迹",
+      "takeaway": "读《江南逢李龟年》别只当风景诗：它是大历五年潭州暮春两位盛唐老人流落江南的诀别。",
+      "title": "暮年潭州的江上愁思：杜甫的湘江诗卷"
+    },
+    {
+      "body_md": "长沙诗词骨子里的转折，并不始于现代，而发生在八百多年前的南宋乾道三年（1167年）。当时理学大师[[person.zhu-xi|朱熹]]远赴潭州，与[[person.zhang-shi|张栻]]趁晨雾登临[[place.yuelu-mountain|岳麓山]]顶看日出，两人你一句我一句写下[[work.deng-hexitai-lianju|《登赫曦台联句》]]。\n\n其中张栻写下的“怀古壮士志，忧时君子心”，一下子把千年楚客的自怨自艾拧成了硬朗的入世担当——来湘水不是只会哭穷叹贬，更是为了直面时代、修身救世。\n\n这股埋在山林里的壮志，终于在七百多年后彻底破土。1925年深秋，三十二岁的青年[[person.mao-zedong|毛泽东]]重游橘子洲头，面对奔流北去的[[place.xiangjiang-river|湘江]]与漫山红叶，写下[[work.qinyuanchun-changsha|《沁园春·长沙》]]。“独立寒秋”不再悲风叹老，而是抛出“问苍茫大地，谁主沉浮”的世纪追问。同样的秋江寒水，从屈贾的孤泪变成了改天换地的昂扬宣言。",
+      "epistemic_tag": "verified_fact",
+      "hook": "从前写长沙全是落泪伤怀，可为什么后来这里的诗词突然变成了“指点江山”的豪迈？转折点就在岳麓山那场看日出的联句。",
+      "id": "changsha-poetry-03",
+      "related_entities": [
+        "person.zhu-xi",
+        "person.zhang-shi",
+        "work.deng-hexitai-lianju",
+        "person.mao-zedong",
+        "work.qinyuanchun-changsha",
+        "place.yuelu-mountain",
+        "place.xiangjiang-river"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "citywalk"
+      ],
+      "sources": [
+        {
+          "title": "登岳麓赫曦台联句与朱张会讲 - 凤凰网历史",
+          "url": "https://history.ifeng.com/c/7xFnqauhiDp"
+        },
+        {
+          "title": "千古佳话“朱张会讲” - 岳麓书院",
+          "url": "https://ylsy.hnu.edu.cn/info/1100/2685.htm"
+        }
+      ],
+      "sub_category": "词风演进",
+      "takeaway": "对比《登赫曦台联句》和《沁园春·长沙》，能看见长沙文风从“悲秋叹老”到“经世逐浪”的转折。",
+      "title": "从赫曦台联句到沁园春：长沙诗词的百年昂扬转身"
+    },
+    {
+      "body_md": "南宋淳熙六年（1179年）春，四十岁的[[person.xin-qiji|辛弃疾]]由湖北调任湖南转运副使，翌年正式出任潭州知州兼湖南安抚使，坐镇长沙。启程赴湘前的饯别宴上，他面对满城落花写下婉约巅峰《摸鱼儿·更能消几番风雨》——“斜阳正在，烟柳断肠处”，表面惜春，实则将主战派遭妒、国势如残阳的忧愤压进字里行间。\n\n但这位早年提刀率五十骑突袭金营的北人，到了[[person.qu-yuan|屈原]]与[[person.jia-yi|贾谊]]洒过泪的[[place.xiangjiang-river|湘江]]畔，绝不肯只做哀叹时运的文弱迁客。淳熙七年（1180年）暮春，他在潭州城外江岸送别友人东赴临安，挥笔写下《贺新郎·柳暗清波路》：“千里潇湘葡萄涨，人解扁舟欲去。”化用[[person.li-bai|李白]]春水如葡萄新酿的奇喻，将湘水涨潮写得鲜活浩荡，却又在下半阕借黄陵祠与湘娥曲韵，暗问临安朝堂昔日故交犹在否，柔情里藏着一把冷铁。\n\n同一年的夏天，就在词墨未干之际，辛弃疾在长沙城北（今营盘路一带）五代[[person.ma-yin|马殷]]营垒故基上，雷厉风行募练步军两千、马军五百，创建了后来被《宋史》誉为“江上诸军之冠”的湖南飞虎军。左手铁血练兵、右手深情填词，辛弃疾把湘江千年的悲秋文脉，硬生生注入了一股不肯低头的战马嘶风。",
+      "epistemic_tag": "verified_fact",
+      "hook": "别的迁客来长沙大多对着湘江掉眼泪，唯独辛弃疾一边提笔把暮春离愁写到极致，一边撸起袖子在城北练出了令金人胆寒的王牌精兵。",
+      "id": "changsha-poetry-04",
+      "related_entities": [
+        "person.xin-qiji",
+        "person.qu-yuan",
+        "person.jia-yi",
+        "place.xiangjiang-river",
+        "person.li-bai",
+        "person.ma-yin"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "citywalk",
+        "rainy_day"
+      ],
+      "sources": [
+        {
+          "title": "维基百科：辛弃疾",
+          "url": "https://zh.wikipedia.org/wiki/%E8%BE%9B%E5%BC%83%E7%96%BE"
+        },
+        {
+          "title": "维基文库：《宋史·卷四百一·辛弃疾传》",
+          "url": "https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2/%E5%8D%B7401"
+        }
+      ],
+      "sub_category": "南宋豪放词",
+      "takeaway": "走过营盘路的辛弃疾塑像，别只记得他是豪放词宗：他最催泪的《摸鱼儿》和最硬核的飞虎军，都和这段潭州岁月紧紧相连。",
+      "title": "辛弃疾帅湖南：一手创建飞虎军，一手写尽湘江词心"
+    },
+    {
+      "body_md": "如果说[[person.du-fu|杜甫]]代表大唐诗坛的殿堂高峰，那望城[[place.xiangjiang-river|湘江]]畔的[[concept.changsha-tongguanyao|长沙铜官窑釉下彩]]瓷器上，则封存着一部险些失传的“大唐草根诗集”。考古迄今在铜官窑址与外销器物上发现的唐诗超过一百一十首，绝大多数是通俗直白的五言绝句，但翻遍康熙朝编纂的《全唐诗》，竟有九成以上查无此诗，直到近现代学者陈尚君编纂《全唐诗补编》才把这批“瓷上遗珠”正式补进文学史。\n\n它们为何落选正统诗集？一方面，这些诗作多出自无名窑工、落第书生与市井歌谣，既不严守平仄格律，也懒得堆砌典故，一向被士大夫选本视为“俚俗”；另一方面，它们写在日常壶碗上而非藏书楼抄本里，随窑址湮没与商船沉海深埋地下千年。可恰恰是这份未经文人滤镜修饰的烟火气，写出了最戳心的大唐生活：青釉执壶上既有“君生我未生，我生君已老”的错位叹息，也有商旅离别的“一别行千里，来时未有期。月中三十日，无夜不相思”，甚至还有窑工直白吐槽买卖心理的带货文案——“买人心惆怅，卖人心不安。题诗安瓶上，将与买人看”。\n\n最妙的反差在于，这些没能进入中原雅士书房的草根五言诗，却在九世纪随满载唐瓷的商船横渡印度洋，一路流向波斯湾与阿拉伯世界。当年巴格达市集上的买家未必读得懂汉字平仄，却手捧着长沙窑工的市井情诗喝茶斟酒，让大唐最鲜活的民间心跳成了最早出海的东方文化名片。",
+      "epistemic_tag": "verified_fact",
+      "hook": "全诗二十字只用到九个汉字，一字不提爱却火遍全网的“君生我未生”，翻遍清代《全唐诗》竟然找不到——因为它原本是唐朝长沙窑工写在茶壶上的。",
+      "id": "changsha-poetry-05",
+      "related_entities": [
+        "person.du-fu",
+        "place.xiangjiang-river",
+        "concept.changsha-tongguanyao"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "rainy_day",
+        "dining_chat"
+      ],
+      "sources": [
+        {
+          "title": "维基百科：长沙铜官窑遗址",
+          "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%B2%99%E9%93%9C%E5%AE%98%E7%AA%91%E9%81%97%E5%9D%80"
+        },
+        {
+          "title": "维基百科：全唐诗",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E5%94%90%E8%AF%97"
+        }
+      ],
+      "sub_category": "唐代民间诗风",
+      "takeaway": "去铜官窑遗址博物馆看诗文瓷时别只拍“君生我未生”，多找找瓶身那些直白逗趣的五言俗诗，那是大唐最真实的市井弹幕。",
+      "title": "瓷器上的唐代草根诗潮：没进《全唐诗》却漂洋过海的五言俗诗"
+    },
+    {
+      "body_md": "今天去东亚各地旅行，总能撞见某某“八景”，这套风靡千年的审美模板，老家正是在湖南的[[concept.xiaoxiang-eight-views|潇湘八景]]。北宋熙宁年间，洛阳士大夫宋迪宦游湖湘，把[[place.xiangjiang-river|湘江]]至洞庭湖一带的水汽迷蒙、舟楫暮色，浓缩进八幅平远山水画。科学家沈括后来在《梦溪笔谈》卷十七《书画》里替它拍板定名：平沙雁落、远浦帆归、山市晴岚、江天暮雪、洞庭秋月、潇湘夜雨、烟寺晚钟、渔村落照。沈括还记下宋迪教人画山水的怪招——把白绢张在斑驳败墙上朝夕凝视，从剥落墙痕里悟出云烟丘壑的自然天趣。\n\n画刚火起来，文人题诗立刻接棒。北宋末高僧释惠洪等人率先为八景逐幅赋诗，把[[person.qu-yuan|屈原]]以来沉淀在潇湘水面的孤寂流放情结，揉进了“有声画”与“无声诗”的双重意境。到了南宋末年，禅僧画家牧溪挥洒减笔泼墨再画《潇湘八景图》，虽然因“粗简少法度”在国内画坛一度遇冷，却随宋元禅僧与商船东渡日本，反倒被室町幕府奉为至宝、列为日本国宝。\n\n一套湖南烟雨图式，从此彻底改写了东亚山水审美：朝鲜半岛画家纷纷临摹衍化出“汉阳八景”，日本则直接照着潇湘八景的时空密码，在琵琶湖畔对位造出“近江八景”并融入浮世绘。虽说宋迪原画写的是泛潇湘意象，后世仍习惯将“江天暮雪”锚定在长沙橘子洲、将“山市晴岚”寄托于城南昭山——冬日薄雪落在湘江洲头时，你眼前的正是传遍东亚的千年母本。",
+      "epistemic_tag": "verified_fact",
+      "hook": "日本琵琶湖畔为何也有一套“近江八景”？顺着京都古寺里的国宝水墨往前追，源头竟是北宋画家在湖南对着破墙悟出来的湘江烟雨。",
+      "id": "changsha-poetry-06",
+      "related_entities": [
+        "concept.xiaoxiang-eight-views",
+        "place.xiangjiang-river",
+        "person.qu-yuan"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "citywalk",
+        "rainy_day"
+      ],
+      "sources": [
+        {
+          "title": "维基百科：潇湘八景",
+          "url": "https://zh.wikipedia.org/wiki/%E6%BD%87%E6%B9%98%E5%85%AB%E6%99%AF"
+        },
+        {
+          "title": "维基文库：《梦溪笔谈·卷十七·书画》",
+          "url": "https://zh.wikisource.org/wiki/%E5%A4%A2%E6%BA%AA%E7%AD%86%E8%AB%87/%E5%8D%B717"
+        }
+      ],
+      "sub_category": "诗画意境与东亚传播",
+      "takeaway": "雨天或冬暮站在湘江岸望向橘子洲与雾中岳麓，试着用宋人“平远水墨”的眼光取景，你看到的正是影响整个东亚的八景母本。",
+      "title": "“潇湘八景”诗画母题：一幅湘江烟雨如何长成东亚审美母本"
+    }
+  ]
+}

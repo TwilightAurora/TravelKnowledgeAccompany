@@ -1,0 +1,38 @@
+{
+  "built_at": "2026-12-07",
+  "stats": {
+    "destination_count": 2,
+    "total_cards": 124,
+    "total_spots": 8,
+    "total_kb_entities": 80,
+    "cross_city_entities": 8
+  },
+  "destinations": [
+    {
+      "slug": "changsha",
+      "name": "长沙",
+      "province": "湖南省",
+      "tagline": "北去湘江绕洲城，半卷楚汉风雅半卷热辣江湖的星城",
+      "center_geo": {
+        "lat": 28.195,
+        "lng": 112.976
+      },
+      "spot_count": 4,
+      "card_count": 62,
+      "generated_at": "2026-12-02"
+    },
+    {
+      "slug": "jinan",
+      "name": "济南",
+      "province": "山东省",
+      "tagline": "一城山色半城泉，名士诗心入市井",
+      "center_geo": {
+        "lat": 36.68,
+        "lng": 117.02
+      },
+      "spot_count": 4,
+      "card_count": 62,
+      "generated_at": "2026-12-02"
+    }
+  ]
+}

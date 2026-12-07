@@ -1,0 +1,108 @@
+{
+  "destination_slug": "changsha",
+  "dimension": "ecology",
+  "title": "生灵星城：绿荫、江豚与湿地飞羽",
+  "overview": "长沙的生态并不只躲在深山保护区里，它就长在街头巷尾的绿荫里，藏在穿城而过的江水中。从春日换叶的市树香樟、燃遍山坡的市花杜鹃，到重返江面的长江江豚，再到从岳麓山延伸至松雅湖的林鸟与越冬候鸟，这座千万人口的都市依然留住了会呼吸的水岸与林冠。",
+  "cards": [
+    {
+      "body_md": "这个让人摸不着头脑的“春日秋景”，主角正是长沙人最熟悉的市树[[species.cinnamomum-camphora|香樟]]。早在1985年，香樟就被正式定为长沙市树。这种樟科常绿乔木全身带着挥发性芳香油，天生防虫防腐，特别扛得住长沙春夏潮湿闷热的病虫害。不过“常绿”不等于不落叶，香樟很聪明地把换叶期安排在气温回暖的三四月：一边冒出嫩红新芽，一边把去年的老叶集中抖落，远看四季常青蔽日，脚下却沙沙铺满落叶。\n\n而在东风路、烈士公园和[[place.yuelu-mountain|岳麓山]]脚的老街区，与香樟搭档多年的老伙计是俗称“法国梧桐”的[[species.platanus-acerifolia|二球悬铃木]]——夏天它撑开硕大掌状叶为行人遮住火炉烈日，秋天飘起厚厚黄叶，冬天光秃枝桠又刚好把宝贵阳光让给湿冷的街道；待到十一月下旬，烈士公园年嘉湖畔与古寺旁的[[species.ginkgo-biloba|银杏]]便会接力洒下满地碎金。\n\n到了春夏之交的四五月，另一种城市主角登场：同样在1985年被定为市花的[[species.rhododendron-simsii|杜鹃花]]（本地常称映山红），最偏爱湘中酸性红壤与湿润山岚，一到花期便从岳麓山坡一路燃到全城公园，把整座城点缀得热气腾腾。",
+      "epistemic_tag": "verified_fact",
+      "hook": "如果你四月份来长沙，一定会困惑为什么满地都是金黄枯叶、环卫车忙得像深秋——抬头一看，树冠明明绿得发亮。",
+      "id": "changsha-ecology-01",
+      "related_entities": [
+        "species.cinnamomum-camphora",
+        "place.yuelu-mountain",
+        "species.rhododendron-simsii",
+        "species.platanus-acerifolia",
+        "species.ginkgo-biloba"
+      ],
+      "scene_tags": [
+        "citywalk",
+        "on_site",
+        "pre_trip"
+      ],
+      "sources": [
+        {
+          "title": "红网：你知道长沙市的市树市花吗？",
+          "url": "https://moment.rednet.cn/rednetcms/news/visual/20150312/56995.html"
+        },
+        {
+          "title": "澎湃新闻：挨过了寒冬却在春季落叶的大树——香樟",
+          "url": "https://www.thepaper.cn/newsDetail_forward_6795837"
+        },
+        {
+          "title": "华声在线：湖湘自然历丨法国梧桐，既不法国，也不梧桐",
+          "url": "https://m.voc.com.cn/xhn/news/202111/14111231.html"
+        }
+      ],
+      "sub_category": "城市植物",
+      "takeaway": "春游捡一片香樟叶揉碎闻闻清香，秋末去烈士公园看银杏悬铃木，四五月上岳麓山正好撞见满坡映山红。",
+      "title": "行道树图鉴：四季香樟、悬铃木落叶与满城杜鹃红"
+    },
+    {
+      "body_md": "这位自带“微笑唇”的稀客，是被称为“水中大熊猫”的国家一级重点保护野生动物[[species.neophocaena-asiaeorientalis|长江江豚]]。作为处于淡水食物链顶端的指示性物种，江豚对水体洁净度和鱼类丰度极其挑剔，过去很长一段时期里，它们在[[place.xiangjiang-river|湘江]]城市江段几乎难觅踪影。\n\n转机始于一场水陆联动的铁腕护水。2021年长江流域重点水域“十年禁渔”全面实施后，长沙将湘江干流及主要支流纳入网格化严管，取缔非法网具、严查电毒炸鱼，同时连续开展土著鱼类增殖放流。渔网撤离了，小鱼小虾重新成群游回深水湾，江豚的“移动食堂”也就丰盛起来。\n\n更硬核的底气来自水质跃升：根据官方发布的生态环境状况公报，截至2024至2025年，长沙全市三十二个国、省控断面水质优良率已连续多年保持百分之百，湘江长沙段常年稳居优良水体之列。水清鱼肥之后，2023年春节以来，在湘江长沙段尤其是望城蔡家洲一带，市民与巡护员频频拍到江豚“一家三口”并肩逐浪、跃水捕鱼的画面——这座千万人口的特大都市，实打实留住了挑剔的江豚。",
+      "epistemic_tag": "verified_fact",
+      "hook": "沿着湘江长沙北段的望城江畔散步，突然看到国家一级保护动物从水里拱出圆背喷水——这不是科幻片，而是望城江段近年频频拍到的惊喜画面。",
+      "id": "changsha-ecology-02",
+      "related_entities": [
+        "species.neophocaena-asiaeorientalis",
+        "place.xiangjiang-river"
+      ],
+      "scene_tags": [
+        "on_site",
+        "citywalk",
+        "dining_chat"
+      ],
+      "sources": [
+        {
+          "title": "湖南省人民政府门户网站：给江豚一个健康安全的“长沙之家”",
+          "url": "https://www.hunan.gov.cn/hnszf/hnyw/zwdt/202302/t20230205_29239547.html"
+        },
+        {
+          "title": "红网：十年交响 长江之歌︱湖南：江豚逐浪，湘江“竞自由”",
+          "url": "https://hn.rednet.cn/content/646747/91/12428280.html"
+        },
+        {
+          "title": "长沙晚报网：《2024年长沙市生态环境状况公报》发布",
+          "url": "https://www.icswb.com/h/151/20250605/930204.html"
+        }
+      ],
+      "sub_category": "水生旗舰物种",
+      "takeaway": "去望城湘江边或沿江步道散步时，若看见江面有灰黑圆背连续出水换气，记得安静远观，别惊扰这群江中微笑精灵。",
+      "title": "江豚重返湘江：一座特大城市的水系生态考"
+    },
+    {
+      "body_md": "长沙能够吸引这么多野生羽翼落脚，靠的是“山地林冠＋城市湿地”的双重生态走廊。第一站先上[[place.yuelu-mountain|岳麓山]]：这片城市森林植被茂密、溪涧纵横，是留鸟和林间猛禽的天然乐园。沿着石阶往上走，林冠间常会蹿出一群拖着长长蓝白尾羽、嘴巴鲜红夺目的[[species.urocissa-erythroryncha|红嘴蓝鹊]]，它们嗓门嘹亮、性格泼辣；天气晴朗时仰望山脊上空，说不定还能邂逅羽冠微耸的中型猛禽凤头鹰乘着热气流盘旋俯冲。\n\n第二站则要在秋冬季直奔湿地：紧邻洞庭湖生态辐射带的长沙，正好处在候鸟南迁休息的黄金节点上。每年十一月至次年二月，东北部的[[place.songya-lake-wetland|松雅湖国家湿地公园]]（记录鸟类超一百八十种）与西南部的洋湖国家湿地公园（记录超两百种）及望城团头湖等浅滩湿地联手组成水鸟补给站。\n\n在松雅湖东码头和洋湖三期芦苇荡，成群白骨顶鸡顶着醒目白额头扎猛子啃水草，斑嘴鸭与凤头䴙䴘穿行其间；寒冬时节，国家二级保护动物小天鹅会优雅降落松雅湖面休憩，而长着琵琶形扁平大嘴的白琵鹭也常在望城开阔浅滩左右扫水捉鱼虾。山上有林鹊猛禽，湖里有远道而来的越冬候鸟，星城生态好不好，天上的翅膀最诚实。",
+      "epistemic_tag": "verified_fact",
+      "hook": "别以为观鸟非得跑去深山老林，在长沙只要把双筒望远镜对准山林树梢和城市湿地，一天就能解锁林鸟猛禽与越冬水鸟两张图鉴。",
+      "id": "changsha-ecology-03",
+      "related_entities": [
+        "place.yuelu-mountain",
+        "species.urocissa-erythroryncha",
+        "place.songya-lake-wetland"
+      ],
+      "scene_tags": [
+        "on_site",
+        "citywalk",
+        "pre_trip"
+      ],
+      "sources": [
+        {
+          "title": "光明网：长沙观鸟胜地松雅湖",
+          "url": "https://m.gmw.cn/2024-06/17/content_1303765359.htm"
+        },
+        {
+          "title": "红网：候鸟南飞来“歇脚”，观鸟地图请收好",
+          "url": "https://hn.rednet.cn/content/2020/11/13/8582225.html"
+        },
+        {
+          "title": "华声在线：湿地之美——湖南观鸟路线TOP10发布",
+          "url": "https://hunan.voc.com.cn/news/202602/31479119.html"
+        }
+      ],
+      "sub_category": "林鸟与湿地候鸟",
+      "takeaway": "观鸟黄金时段是清晨日出后和下午三点至黄昏，穿暗色系衣服、保持安静，一副八倍双筒望远镜就能看清羽色细节。",
+      "title": "从岳麓林鹊到松雅湖候鸟：星城的羽翼栖息地"
+    }
+  ]
+}

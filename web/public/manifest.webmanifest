@@ -1,0 +1,9 @@
+{
+  "name": "旅游搭子 · 旅途知识伴游",
+  "short_name": "旅游搭子",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F4EE",
+  "theme_color": "#F7F4EE",
+  "description": "行前AI精编、旅途离线秒开的当地知识伴游"
+}

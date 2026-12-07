@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://travel-accompany.local/schemas/web-bundle.schema.json",
+  "title": "WebBundleSpec",
+  "description": "静态编译后 web/public/data/ 下三类消费文件的结构规范",
+  "type": "object",
+  "required": ["index", "kb", "destination_bundle"],
+  "properties": {
+    "index": {
+      "type": "object",
+      "required": ["built_at", "stats", "destinations"],
+      "properties": {
+        "built_at": { "type": "string" },
+        "stats": {
+          "type": "object",
+          "required": [
+            "destination_count",
+            "total_cards",
+            "total_spots",
+            "total_kb_entities",
+            "cross_city_entities"
+          ],
+          "properties": {
+            "destination_count": { "type": "integer" },
+            "total_cards": { "type": "integer" },
+            "total_spots": { "type": "integer" },
+            "total_kb_entities": { "type": "integer" },
+            "cross_city_entities": { "type": "integer" }
+          }
+        },
+        "destinations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "slug",
+              "name",
+              "province",
+              "tagline",
+              "center_geo",
+              "spot_count",
+              "card_count",
+              "generated_at"
+            ]
+          }
+        }
+      }
+    },
+    "kb": {
+      "type": "object",
+      "required": ["updated_at", "entities_map", "backlinks", "cross_city_ids"],
+      "properties": {
+        "updated_at": { "type": "string" },
+        "entities_map": {
+          "type": "object",
+          "description": "以 entity_id 为键的实体字典"
+        },
+        "backlinks": {
+          "type": "object",
+          "description": "以 entity_id 为键的跨城引用位置列表"
+        },
+        "cross_city_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "destination_bundle": {
+      "type": "object",
+      "required": ["manifest", "city_modules", "spot_guides", "referenced_entities"],
+      "properties": {
+        "manifest": { "$ref": "./destination-manifest.schema.json" },
+        "city_modules": {
+          "type": "array",
+          "items": { "$ref": "./city-module.schema.json" }
+        },
+        "spot_guides": {
+          "type": "array",
+          "items": { "$ref": "./spot-guide.schema.json" }
+        },
+        "referenced_entities": {
+          "type": "object",
+          "description": "本城引用到的 KB 实体子集，保证单文件离线可用"
+        }
+      }
+    }
+  }
+}

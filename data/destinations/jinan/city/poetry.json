@@ -1,0 +1,227 @@
+{
+  "destination_slug": "jinan",
+  "dimension": "poetry",
+  "title": "诗与文学",
+  "overview": "从盛唐杜甫一声“济南名士多”定调城市气质，到宋元名家为泉湖“点睛定名”，再到近代白话文里的市井声色与冬日绿水，济南的湖光泉韵是被一代代诗文写活的。读懂这条跨越千年的文学长廊，再去城中走一圈，每处亭台水面都会自带背景音。",
+  "cards": [
+    {
+      "body_md": "公元745年秋天，三十四岁的[[person.du-fu|杜甫]]漫游齐州，陪着大书法家兼北海太守李邕在历下亭饮宴，酒酣耳热写下[[work.peilibeihai-yanlixiating|《陪李北海宴历下亭》]]，其中“海右此亭古，济南名士多”十个字，成了济南最早也最响亮的城市名片。\n\n没想到几百年后，这句夸赞竟变成超额兑现的预言——济南先后走出了“二安”：婉约派词宗[[person.li-qingzhao|李清照]]（号易安）与豪放派巨擘[[person.xin-qiji|辛弃疾]]（号幼安）。两人都喝着泉水长大，人生却在宋金易代的乱世里划出截然不同的弧线：少女李清照在溪亭荷塘间写下[[work.rumengling-changji|《如梦令·常记溪亭日暮》]]的明媚，晚年国破家亡后却字字血泪；年轻的辛弃疾则在济南历城率领义军突袭金营、南归半生，把无法回返的故土化成“醉里挑灯看剑”的悲壮。一柔一刚，把济南的泉水与家国记忆写进中国文学史的最高峰。",
+      "epistemic_tag": "verified_fact",
+      "hook": "唐朝大诗人杜甫在济南吃了一顿饭，随口一句诗直接给这座城签了一千多年的“文化人设”；四百年后，这片水土果然接连走出宋词南北两座巅峰。",
+      "id": "jinan-poetry-01",
+      "related_entities": [
+        "person.du-fu",
+        "work.peilibeihai-yanlixiating",
+        "person.li-qingzhao",
+        "person.xin-qiji",
+        "work.rumengling-changji"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "citywalk",
+        "dining_chat"
+      ],
+      "sources": [
+        {
+          "title": "古诗文网：杜甫《陪李北海宴历下亭》原文与注释",
+          "url": "https://m.gushiwen.cn/shiwenv_398a8b1c77a8.aspx"
+        },
+        {
+          "title": "维基百科：历下亭与济南名士文化",
+          "url": "https://zh.wikipedia.org/zh-cn/%E5%8E%86%E4%B8%8B%E4%BA%AD"
+        }
+      ],
+      "sub_category": "诗与词",
+      "takeaway": "逛大明湖和趵突泉时，记得“二安”就住在同一座城的词史里：一个是少女时期的明媚溪亭，一个是壮志未酬的故国回望，合起来才是完整的宋词济南。",
+      "title": "“济南名士多”与二安词脉：从杜甫到李清照、辛弃疾"
+    },
+    {
+      "body_md": "去济南之前，不妨先看看它的两大头牌景点是怎么“上户口”的。北宋熙宁年间，唐宋八大家之一的[[person.zeng-gong|曾巩]]调任齐州知州，一边修堤治水，一边考察城中名泉。那口在《水经注》里还叫“泺水”的泉眼，被他在《齐州二堂记》与诗作[[work.baotuquan-zenggong|《趵突泉》]]中正式写为“趵突”——取泉水跳跃奔突之象，[[place.baotu-spring|趵突泉]]之名从此一锤定音。\n\n过了百余年，金代大诗人[[person.yuan-haowen|元好问]]在1235年秋游历济南二十天，写下名篇《济南行记》。其实“大明湖”早在北魏就出现过，但唐宋时当地人常叫它“莲子湖”或“西湖”，直到元好问在游记里重新点明并大力书写，“[[place.daming-lake|大明湖]]”之名才真正叫响并沿用至今。又过了六十年，元代官员[[person.zhao-mengfu|赵孟頫]]挥毫写就[[work.baotuquan-zhaomengfu|《趵突泉》]]，“云雾润蒸华不注，波澜声震大明湖”一联（今泺源堂抱柱楹联常误刻为“波涛”，台北故宫藏真迹诗卷实作“波澜”），把泉、山、湖三点一线串成气势磅礴的城市诗意坐标系。",
+      "epistemic_tag": "verified_fact",
+      "hook": "今天人尽皆知的“趵突泉”和“大明湖”，当年其实都有过别的名字；是北宋、金元三位顶级文人一路写过来，硬生生用诗文把城市地标“官宣”定型。",
+      "id": "jinan-poetry-02",
+      "related_entities": [
+        "person.zeng-gong",
+        "work.baotuquan-zenggong",
+        "place.baotu-spring",
+        "place.daming-lake",
+        "person.zhao-mengfu",
+        "work.baotuquan-zhaomengfu",
+        "person.yuan-haowen"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "citywalk",
+        "rainy_day"
+      ],
+      "sources": [
+        {
+          "title": "大众新闻：曾巩知齐州与“趵突泉”定名考",
+          "url": "https://m.dzplus.dzng.com/share/general/1/DZHN369890UHFMCWQSYU"
+        },
+        {
+          "title": "人民日报海外版：诗意涌动趵突泉（曾巩定名与泉水文脉）",
+          "url": "http://paper.people.com.cn/rmrbhwb/html/2017-05/29/content_1778112.htm"
+        },
+        {
+          "title": "舜网：赵孟頫《趵突泉》诗卷与大明湖渊源",
+          "url": "http://news.e23.cn/jnnews/2023-03-17/2023031700048.html"
+        }
+      ],
+      "sub_category": "山水咏怀",
+      "takeaway": "在济南看景别只顾着低头拍照：曾巩给泉水起了“趵突”的名，元好问唤醒了“大明湖”，赵孟頫用十四个字把全城格局连成一张水墨网。",
+      "title": "从曾巩到赵孟頫：千古泉水名篇如何给济南景观“定名”"
+    },
+    {
+      "body_md": "如果说唐宋名家写出了济南的骨气，近代两位作家则用截然不同的文体留住了泉城的日常声色。清末刘鹗在1903年连载的[[work.laocan-youji|《老残游记》]]里，借游医老残的行程展开社会百态：第二回里“家家泉水，户户垂杨”写活了老街巷与[[species.salix-babylonica|垂柳]]相映的清雅底色，紧接着又用大段绝妙白描记录明湖居说书艺人白妞的声腔起落，满纸皆是晚清谴责小说的市井烟火与江湖劲道。\n\n二十多年后，[[person.lao-she|老舍]]于1930年春受聘执教齐鲁大学，在济南一住四年，于1931年写就散文[[work.jinan-de-dongtian|《济南的冬天》]]。北京人老舍卸下北平寒风的凛冽视角，反而在散文里用近乎拟人的温柔笔调捕捉小山与城郭的“温晴”气质，顺带留下一笔地下泉水冬日不冻、冒着轻雾的质感。一个用章回小说写活江湖声色，一个以白话散文定格抒情慢调，两人把近代济南的文学气质拉出了迥异却互补的纵深。",
+      "epistemic_tag": "verified_fact",
+      "hook": "同样写老济南，晚清小说家刘鹗写出了一派市井说书的江湖热闹，三十年后老舍却用温柔散文留住了北国冬日的静谧暖意——两枝截然不同的笔，拼出近代泉城文学的半壁江山。",
+      "id": "jinan-poetry-03",
+      "related_entities": [
+        "work.laocan-youji",
+        "species.salix-babylonica",
+        "person.lao-she",
+        "work.jinan-de-dongtian"
+      ],
+      "scene_tags": [
+        "citywalk",
+        "rainy_day",
+        "pre_trip"
+      ],
+      "sources": [
+        {
+          "title": "维基文库：《老残游记》第二回（家家泉水，户户垂杨）",
+          "url": "https://zh.wikisource.org/zh-hant/%E8%80%81%E6%AE%98%E9%81%8A%E8%A8%98/%E7%AC%AC02%E5%9B%9E"
+        },
+        {
+          "title": "古文岛：老舍《济南的冬天》原文与创作背景",
+          "url": "https://www.guwendao.net/shiwenv_45364682d977.aspx"
+        },
+        {
+          "title": "光明日报：老舍在齐鲁大学与《济南的冬天》",
+          "url": "https://epaper.gmw.cn/wzb/html/2011-12/15/nw.D110000wzb_20111215_9-05.htm"
+        }
+      ],
+      "sub_category": "现代诗文",
+      "takeaway": "读济南现代文学不妨把两本书对照看：《老残游记》是清末市井浮世绘，《济南的冬天》则是民国知识分子的情书，一动一静刚好拼齐泉城神韵。",
+      "title": "《老残游记》与《济南的冬天》：近代文人笔下的泉城气韵"
+    },
+    {
+      "body_md": "天宝三载（744年）春，[[person.li-bai|李白]]在长安遭权贵排挤，黯然告别翰林院。很多人以为他从此一路买醉消愁，其实就在同年秋天，他来到齐州（今济南），在当地官办道观紫极宫郑重请北海高天师高如贵授道箓——相当于完成了道教的正式入籍授职仪式。也正是这一年前后的齐鲁漫游，促成了他与[[person.du-fu|杜甫]]传诵千古的山东相会。\n\n在齐州入道期间，李白登上了城东北平地拔起的孤峰华不注山（今济南历城区华山）。这座山海拔其实只有197米，但因四周是一望无际的黄河冲积平川，单峰尖挺耸立、形如未开的[[species.nelumbo-nucifera|莲花]]花苞（古语“华不”即花蒂），视觉冲击力极强。站在峰顶，满腹失意的诗仙瞬间打开了游仙模式，在[[work.gufeng-huabuzhu|《古风·昔我游齐都》]]（《古风五十九首》其二十）里挥笔赞叹：“兹山何峻秀，绿翠如芙蓉”，并幻想邂逅上古仙人赤松子，借一匹白鹿、随两道青龙凌空远去，把庙堂受挫的憋闷彻底酿成了盛唐最洒脱的浪漫。\n\n今天再去找李白的仙缘，唐代官办紫极宫确切旧址已湮没于历史（学界对其原址在州城内还是华山一带仍有探讨），但华不注山南麓的华阳宫古建群自元代起便存有李白登峰诗刻；如今环山已建成大片碧水湿地公园，傍晚绕湖望向那座锥形青峰，依然能一眼认出诗仙笔下的出水芙蓉。",
+      "epistemic_tag": "verified_fact",
+      "geo": {
+        "lat": 36.7267,
+        "lng": 117.0628,
+        "place_name": "华不注山（华山历史文化湿地公园）"
+      },
+      "hook": "四十四岁被“赐金放还”离开长安后，李白没有消沉回乡，反而跑到济南办了一张“正式道士证”，还对着城北一座不到两百米的小孤山写出了仙气飘飘的千古名句。",
+      "id": "jinan-poetry-04",
+      "related_entities": [
+        "person.li-bai",
+        "person.du-fu",
+        "work.gufeng-huabuzhu",
+        "species.nelumbo-nucifera"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "citywalk",
+        "on_site"
+      ],
+      "sources": [
+        {
+          "title": "古诗文网：李白《古风·昔我游齐都》原文与注释",
+          "url": "https://m.gushiwen.cn/shiwenv_c52fb52f565e.aspx"
+        },
+        {
+          "title": "维基文库：《古风·昔我游齐都》",
+          "url": "https://zh.wikisource.org/zh-hans/%E5%8F%A4%E9%A2%A8_(%E6%98%94%E6%88%91%E6%B8%B8%E9%BD%8A%E9%83%BD)"
+        },
+        {
+          "title": "维基百科：华不注山",
+          "url": "https://zh.wikipedia.org/zh-cn/%E5%8D%8E%E4%B8%8D%E6%B3%A8%E5%B1%B1"
+        }
+      ],
+      "sub_category": "盛唐诗踪",
+      "takeaway": "去济南华山历史文化湿地公园看“绿翠如芙蓉”时，别只当它是座197米的城郊小山——公元744年秋天，正是这座孤峰与齐州紫极宫接住了刚离开长安的李白。",
+      "title": "诗仙李白的齐州仙缘：登华不注山赋“兹山何峻秀，绿翠如芙蓉”与齐州紫极宫受道箓"
+    },
+    {
+      "body_md": "1234年金朝覆灭，一代文宗[[person.yuan-haowen|元好问]]（号遗山）经历国破家亡的剧痛，被羁管在聊城冠氏一带。次年（1235年）秋七月，他在济南任漕司属吏的好友李辅之来信相邀。儿时随父路过济南只模糊记得是个“大城府”的元好问，决定赴约补看这座城，一待便是二十天。\n\n踏进济南时，连年战火早已把北宋盛世的高楼画栋毁成“荆榛瓦砾”。可神奇的是，当元好问和朋友在历下亭故基饮酒、走近[[place.daming-lake|大明湖]]畔，却瞬间被眼前生机击中：他在散文名篇《济南行记》里盛赞满湖[[species.nelumbo-nucifera|荷花]]“秋荷方盛，红绿如绣，令人渺然有吴儿州渚之想”——在黄土朔风的北方，竟撞见了堪比江南水乡的清雅烟波，感叹这里虽无人工雕饰，却“天巧具在，不待外饰而后奇也”。他还兴致勃勃地跑去城西南看[[place.baotu-spring|趵突泉]]（文中记作“爆流泉”），连当地好事者往渴马崖撒谷糠、追踪伏流直涌泉眼的古老水文实验都如实写进游记。\n\n这二十天里，元好问接连写下《济南杂诗》等十五首诗作，最后在《济南杂诗》其十里袒露心迹：“看山看水自由身，著处题诗发兴新。日日扁舟藕花里，有心长作济南人。”对一位刚刚失去故国的北方遗民来说，这绝不是轻飘飘的游客夸赞，而是乱世漂泊里好不容易寻到的一方精神江南。",
+      "epistemic_tag": "verified_fact",
+      "geo": {
+        "lat": 36.6752,
+        "lng": 117.0186,
+        "place_name": "大明湖"
+      },
+      "hook": "亡国第二年，身处兵荒马乱的北方文坛领袖在残破的济南城里住了二十天，却对着一湖秋荷动情写下“有心长作济南人”——这句诗背后，藏着乱世里最难得的喘息。",
+      "id": "jinan-poetry-05",
+      "related_entities": [
+        "person.yuan-haowen",
+        "place.daming-lake",
+        "species.nelumbo-nucifera",
+        "place.baotu-spring"
+      ],
+      "scene_tags": [
+        "pre_trip",
+        "citywalk",
+        "rainy_day"
+      ],
+      "sources": [
+        {
+          "title": "维基文库：元好问《济南行记》原文",
+          "url": "https://zh.wikisource.org/wiki/%E6%BF%9F%E5%8D%97%E8%A1%8C%E8%A8%98"
+        },
+        {
+          "title": "维基百科：元好问",
+          "url": "https://zh.wikipedia.org/zh-cn/%E5%85%83%E5%A5%BD%E9%97%AE"
+        }
+      ],
+      "sub_category": "游记名篇",
+      "takeaway": "泛舟大明湖看秋荷残柳时，读一遍元好问的“有心长作济南人”：1235年他在断壁残垣里仍被泉湖治愈，靠的正是这座城“天巧具在”的山水底气。",
+      "title": "金元文人的北国江南梦：元好问《济南行记》与“有心长作济南人”的乱世寄情"
+    },
+    {
+      "body_md": "先看挂在[[place.daming-lake|大明湖]]北岸铁公祠（纪念[[person.tie-xuan|铁铉]]）内小沧浪亭的头号名联——“四面荷花三面柳，一城山色半城湖”。清嘉庆九年（1804年）盛夏，山东学政刘凤诰与擅长书法的山东巡抚铁保在亭中雅集，刘凤诰脱口吟出、铁保挥毫刻石。很多人好奇：既然[[species.nelumbo-nucifera|荷花]]开满四面，为什么[[species.salix-babylonica|垂柳]]偏偏只写“三面”？并非凑数字对仗：站在小沧浪亭四望皆是荷田，而从老济南城湖格局看，大明湖东、西、北三面依堤密植垂柳，唯有南岸紧挨旧城街巷与官署民居，难以连片成林；下联更堪称航拍级实景——老城墙北半边几乎被众泉汇成的城中湖占去，站在北岸南望，城南千佛山的苍翠山影正倒映湖面，十四字精准锁死了“南山北水、城湖相嵌”的地理骨架。\n\n再看[[place.baotu-spring|趵突泉]]泺源堂抱柱名联“云雾润蒸华不注，波涛声震大明湖”，源自元代[[person.zhao-mengfu|赵孟頫]]的[[work.baotuquan-zhaomengfu|《趵突泉》]]（台北故宫藏赵孟頫亲书诗卷实作“波澜”，今堂前楹联沿袭刻作“波涛”）。它表面写气势，底层却藏着水文与视线的硬核联动：济南[[concept.karst-spring-artesian|岩溶承压涌泉]]常年恒温18摄氏度上下，秋冬冷空气压境时泉池热雾蒸腾，沿南高北低的地势望向东北十余公里外拔地而起的华不注山，泉气与山岚宛如一线相通；而趵突泉涌出的泺水正是一路向北穿城注入大明湖，泉声与湖波本就是同一条泉脉的上下游。",
+      "epistemic_tag": "verified_fact",
+      "geo": {
+        "lat": 36.6753,
+        "lng": 117.0186,
+        "place_name": "大明湖小沧浪亭（铁公祠内）"
+      },
+      "hook": "济南流传最广的两副十四字名联，乍看只是文人炫技的写景对仗，摊开老城地图和水文剖面一看，字字竟是古人精准丈量过的城市地理密码。",
+      "id": "jinan-poetry-06",
+      "related_entities": [
+        "place.daming-lake",
+        "person.tie-xuan",
+        "species.nelumbo-nucifera",
+        "species.salix-babylonica",
+        "place.baotu-spring",
+        "person.zhao-mengfu",
+        "work.baotuquan-zhaomengfu",
+        "concept.karst-spring-artesian"
+      ],
+      "scene_tags": [
+        "citywalk",
+        "on_site",
+        "dining_chat"
+      ],
+      "sources": [
+        {
+          "title": "台北故宫典藏：元赵孟頫《书趵突泉诗卷》",
+          "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/323?dep=P"
+        },
+        {
+          "title": "维基百科：大明湖",
+          "url": "https://zh.wikipedia.org/zh-cn/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        },
+        {
+          "title": "维基百科：刘凤诰",
+          "url": "https://zh.wikipedia.org/zh-cn/%E5%88%98%E5%87%A4%E8%AF%B0"
+        }
+      ],
+      "sub_category": "楹联典故",
+      "takeaway": "打卡铁公祠小沧浪亭和趵突泉泺源堂时，别光背对联：前者拆出“三面堤柳、一面靠城”的老城格局，后者暗藏18度恒温泉水北流汇入大明湖的水文动脉。",
+      "title": "泉城名联里的地理机锋：“四面荷花三面柳，一城山色半城湖”与“云雾润蒸华不注，波涛声震大明湖”拆解"
+    }
+  ]
+}
