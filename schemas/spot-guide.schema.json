@@ -55,11 +55,12 @@
     },
     "value_anchor": {
       "type": "object",
-      "required": ["status_coordinate", "founding_motive"],
+      "required": ["status_coordinate", "founding_motive", "name_origin"],
       "additionalProperties": false,
       "properties": {
         "status_coordinate": { "type": "string", "minLength": 15, "maxLength": 150 },
-        "founding_motive": { "type": "string", "minLength": 15, "maxLength": 200 }
+        "founding_motive": { "type": "string", "minLength": 15, "maxLength": 200 },
+        "name_origin": { "type": "string", "minLength": 15, "maxLength": 240 }
       }
     },
     "authenticity_guide": {

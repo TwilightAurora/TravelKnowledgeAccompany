@@ -9,6 +9,7 @@ import type {
 
 export const DIMENSION_META: Record<CityDimension, { label: string; short: string }> = {
   poetry: { label: '诗词歌赋与文学', short: '诗词歌赋' },
+  toponymy: { label: '地名寻根与古今演变', short: '地名演变' },
   geography: { label: '地理地质与气候', short: '地理气候' },
   history: { label: '历史风云与城建', short: '历史城建' },
   economy: { label: '经济与隐形冠军', short: '经济产业' },

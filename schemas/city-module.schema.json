@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://travel-accompany.local/schemas/city-module.schema.json",
   "title": "CityModule",
-  "description": "城市级 9 大维度知识分片文件协议",
+  "description": "城市级 10 大维度知识分片文件协议",
   "type": "object",
   "required": ["destination_slug", "dimension", "title", "overview", "cards"],
   "additionalProperties": false,
@@ -15,6 +15,7 @@
       "type": "string",
       "enum": [
         "poetry",
+        "toponymy",
         "geography",
         "history",
         "economy",

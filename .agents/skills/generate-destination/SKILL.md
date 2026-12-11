@@ -14,7 +14,7 @@ description: >-
 
 ## 支持模式
 
-1. **`init-city`（整城初始化）**：为新城市生成 `manifest.json`（含在途车窗看点）、9 大城市维度 `city/*.json`、4 个覆盖四大形态（古建园林 / 自然山水 / 博物馆 / 历史街区）的 `spots/*.json`，并增量扩充 `data/kb/entities.json`。
+1. **`init-city`（整城初始化）**：为新城市生成 `manifest.json`（含古今地名演变时间轴与在途车窗看点）、10 大城市维度 `city/*.json`（含地名由来与演变 `toponymy`）、4 个覆盖四大形态（古建园林 / 自然山水 / 博物馆 / 历史街区）的 `spots/*.json`（含景区与亭阁得名流变 `name_origin`），并增量扩充 `data/kb/entities.json`。
 2. **`add-spot`（增量追加景区）**：在已有城市基础上追加 1 个新景区/街区 `spots/<spot_slug>.json`，自动查重复用城市已有故事与知识库词条，并更新 `manifest.json`。
 
 ## 参考规范

@@ -35,6 +35,7 @@ import { CityPickerDrawer } from './components/CityPickerDrawer';
 import { EntitySheet } from './components/EntitySheet';
 import { KnowledgeCardView } from './components/KnowledgeCardView';
 import { MyBagDrawer, type SavedCardRef } from './components/MyBagDrawer';
+import { NameEvolutionTimeline } from './components/NameEvolutionTimeline';
 import { NavigationDrawer, type MainTab } from './components/NavigationDrawer';
 import { SearchModal } from './components/SearchModal';
 import { SpotDetailView } from './components/SpotDetailView';
@@ -461,13 +462,18 @@ export default function App() {
     readIds.has(x.card.id)
   ).length;
 
+  const cityDimCount = currentBundle?.city_modules.length || 10;
+  const toponymyModule = currentBundle?.city_modules.find(
+    (m) => m.dimension === 'toponymy'
+  );
+
   const activeSectionBreadcrumb =
     activeTab === 'pre_trip'
       ? sceneFilter === 'all'
         ? '在途总览'
         : `场景 · #${SCENE_META[sceneFilter]}`
       : activeTab === 'city'
-      ? `城市9维 · ${DIMENSION_META[activeDimension]?.short || ''}`
+      ? `城市${cityDimCount}维 · ${DIMENSION_META[activeDimension]?.short || ''}`
       : activeTab === 'spots'
       ? `景区 · ${activeSpotEntry?.spot.name || '门道'}`
       : '共享知识词典';
@@ -582,7 +588,7 @@ export default function App() {
                 ))}
               </div>
 
-              {/* Quick Entry Cards to Jump into City 9 Dimensions & Spots */}
+              {/* Quick Entry Cards to Jump into City Dimensions & Spots */}
               <div className="mt-5 flex flex-wrap gap-2">
                 <button
                   type="button"
@@ -592,7 +598,7 @@ export default function App() {
                   }}
                   className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-bold text-[#1B4D3E] shadow-xs transition hover:bg-emerald-50"
                 >
-                  <span>读懂{currentBundle.manifest.name} · 城市9维</span>
+                  <span>读懂{currentBundle.manifest.name} · 城市{cityDimCount}维</span>
                   <ChevronRight className="h-3.5 w-3.5" />
                 </button>
                 <button
@@ -608,6 +614,21 @@ export default function App() {
                 </button>
               </div>
             </section>
+
+            {/* City Toponymy Evolution Timeline */}
+            {currentBundle.manifest.name_evolution &&
+              currentBundle.manifest.name_evolution.length > 0 && (
+                <NameEvolutionTimeline
+                  cityName={currentBundle.manifest.name}
+                  items={currentBundle.manifest.name_evolution}
+                  toponymyCardCount={toponymyModule?.cards.length}
+                  onExploreToponymy={() => {
+                    setActiveTab('city');
+                    setActiveDimension('toponymy');
+                    scrollTop();
+                  }}
+                />
+              )}
 
             {/* In-Transit Cards */}
             <section className="space-y-3">
@@ -705,7 +726,7 @@ export default function App() {
           </div>
         )}
 
-        {/* View 2: City 9 Dimensions */}
+        {/* View 2: City Dimensions */}
         {activeTab === 'city' && currentBundle && activeDimModule && (
           <div className="space-y-4">
             <div className="rounded-2xl border border-[#DED4C1] bg-white p-5 sm:p-6">
@@ -728,6 +749,15 @@ export default function App() {
                 {activeDimModule.overview}
               </p>
             </div>
+
+            {activeDimModule.dimension === 'toponymy' &&
+              currentBundle.manifest.name_evolution &&
+              currentBundle.manifest.name_evolution.length > 0 && (
+                <NameEvolutionTimeline
+                  cityName={currentBundle.manifest.name}
+                  items={currentBundle.manifest.name_evolution}
+                />
+              )}
 
             <div className="space-y-4">
               {activeDimModule.cards.map((card) => (

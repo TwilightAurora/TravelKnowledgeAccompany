@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-10",
   "entities": [
     {
       "id": "concept.changsha-tongguanyao",
@@ -267,6 +267,62 @@
       ]
     },
     {
+      "id": "concept.shannan-shuibei",
+      "type": "concept",
+      "name": "山南水北为阳",
+      "aliases": [
+        "山南水北谓之阳",
+        "山北水南为阴",
+        "地名阴阳方位"
+      ],
+      "era": "中国传统地名学",
+      "one_liner": "中国传统地名以日照向背定方位的经典通则，早见于《春秋谷梁传·僖公二十八年》“水北为阳，山南为阳”。北半球太阳偏南照射，故山之南坡与河之北岸向阳称“阳”，山北水南背阴称“阴”。浏阳（浏水之北）、济阳（古济水之北）、洛阳、衡阳、华阴、江阴皆循此律得名。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：山南水北为阳",
+          "url": "https://baike.baidu.com/item/%E5%B1%B1%E5%8D%97%E6%B0%B4%E5%8C%97%E4%B8%BA%E9%98%B3"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：阴阳（地理方位释义）",
+          "url": "https://zh.wikipedia.org/wiki/%E9%98%B4%E9%98%B3"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：谷梁传",
+          "url": "https://zh.wikipedia.org/wiki/%E8%B0%B7%E6%A2%81%E4%BC%A0"
+        }
+      ]
+    },
+    {
+      "id": "concept.sidu",
+      "type": "concept",
+      "name": "四渎",
+      "aliases": [
+        "江河淮济",
+        "中国古代四渎"
+      ],
+      "era": "古代水系与国家祀典",
+      "one_liner": "中国古代对长江、黄河、淮河、济水四条独立入海大川的尊称，首见于《尔雅·释水》“江、河、淮、济为四渎。四渎者，发源注海者也”。古代国家祀典将其与五岳并重，唐代定东渎淮、南渎江、西渎河、北渎济，正因这份礼制崇高，古济水虽已消逝却仍在济南等地名中留下千年印记。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：四渎",
+          "url": "https://baike.baidu.com/item/%E5%9B%9B%E6%B8%8E"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：四渎",
+          "url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%B8%8E"
+        }
+      ]
+    },
+    {
       "id": "concept.spring-preserving-shield",
       "type": "concept",
       "name": "保泉盾构技术",
@@ -388,6 +444,38 @@
           "site": "wikipedia_zh",
           "label": "维基百科：歇山顶",
           "url": "https://zh.wikipedia.org/wiki/%E6%AD%87%E5%B1%B1%E9%A1%B6"
+        }
+      ]
+    },
+    {
+      "id": "concept.xingye-fenye",
+      "type": "concept",
+      "name": "星野分野",
+      "aliases": [
+        "分野",
+        "天文分野",
+        "星土分野",
+        "二十八宿分野"
+      ],
+      "era": "古代天文与地名文化",
+      "one_liner": "中国古代将天球二十八宿与十二次星区对应地上州国的“天人对应”体系，见载于《史记·天官书》《晋书·天文志》等典籍。南方朱雀轸宿旁附“长沙星”，故长沙别称“星沙”“星城”，天心阁亦取星宿之象；齐地济南一带则对应玄枵（虚、危）星野，深刻影响城市雅称与古建命名。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：分野",
+          "url": "https://baike.baidu.com/item/%E5%88%86%E9%87%8E"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：十二次（分野）",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E6%AC%A1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：二十八宿",
+          "url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E5%85%AB%E5%AE%BF"
         }
       ]
     },
@@ -783,6 +871,37 @@
           "site": "wikipedia_zh",
           "label": "维基百科：李清照",
           "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%B8%85%E7%85%A7"
+        }
+      ]
+    },
+    {
+      "id": "person.luo-dian",
+      "type": "person",
+      "name": "罗典",
+      "aliases": [
+        "罗徽五",
+        "罗慎斋",
+        "慎斋先生"
+      ],
+      "era": "清代",
+      "one_liner": "清代学者、教育家（1718—1808），字徽五，号慎斋，湖南湘潭人。乾隆四十七年（1782年）起任岳麓书院山长二十七年，培养陶澍、欧阳厚均等湖湘名士并辟建“岳麓书院八景”。乾隆五十七年（1792年）在清风峡创建“红叶亭”，后由湖广总督毕沅取杜牧《山行》诗意改名“爱晚亭”。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：罗典",
+          "url": "https://baike.baidu.com/item/%E7%BD%97%E5%85%B8"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：罗典",
+          "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%85%B8"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：爱晚亭",
+          "url": "https://zh.wikipedia.org/wiki/%E7%88%B1%E6%99%9A%E4%BA%AD"
         }
       ]
     },
@@ -1226,6 +1345,70 @@
       ]
     },
     {
+      "id": "place.ji-river",
+      "type": "place",
+      "name": "古济水",
+      "aliases": [
+        "济水",
+        "大清河",
+        "沇水",
+        "兖水"
+      ],
+      "era": "古代水系·四渎之一",
+      "one_liner": "中国古代“四渎”之一，发源于河南济源王屋山，曾以清澈独流入渤海著称，济南（济水之南）、济宁、济阳、济源皆因它得名。清咸丰五年（1855年）黄河在铜瓦厢决口北徙，夺取古济水下游河道（大清河）入海，古济水自此消逝，今流经济南城北的黄河即循其故道。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：济水",
+          "url": "https://baike.baidu.com/item/%E6%B5%8E%E6%B0%B4"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：济水",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E6%B0%B4"
+        },
+        {
+          "site": "wikipedia_en",
+          "label": "Wikipedia: Ji River",
+          "url": "https://en.wikipedia.org/wiki/Ji_River"
+        }
+      ]
+    },
+    {
+      "id": "place.qianfo-mountain",
+      "type": "place",
+      "name": "千佛山",
+      "aliases": [
+        "历山",
+        "舜耕山",
+        "舜山",
+        "靡笄山"
+      ],
+      "era": "城市名山·济南三大名胜",
+      "one_liner": "位于济南主城南侧的泰山北端余脉，海拔285米，与趵突泉、大明湖并称“济南三大名胜”。春秋称靡笄山，汉魏以来以“历山”与“舜耕历山”传说著称，是济南古称“历下”（历山之下）及“历城”县名之源；隋开皇年间依崖镌刻佛像建千佛寺（唐改兴国禅寺），遂名千佛山。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：千佛山",
+          "url": "https://baike.baidu.com/item/%E5%8D%83%E4%BD%9B%E5%B1%B1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：千佛山",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E4%BD%9B%E5%B1%B1"
+        },
+        {
+          "site": "wikipedia_en",
+          "label": "Wikipedia: Thousand Buddha Mountain",
+          "url": "https://en.wikipedia.org/wiki/Thousand_Buddha_Mountain"
+        }
+      ]
+    },
+    {
       "id": "place.qushuiting-street",
       "type": "place",
       "name": "曲水亭街",
@@ -1361,6 +1544,37 @@
           "site": "wikipedia_zh",
           "label": "维基百科：岳麓山",
           "url": "https://zh.wikipedia.org/wiki/%E5%B2%B3%E9%BA%93%E5%B1%B1"
+        }
+      ]
+    },
+    {
+      "id": "place.zhaoshan",
+      "type": "place",
+      "name": "昭山与昭潭",
+      "aliases": [
+        "昭山",
+        "昭潭",
+        "湘州潭"
+      ],
+      "era": "湘江古地标",
+      "one_liner": "位于长沙与湘潭交界处的湘江东岸，绝壁临江、海拔185米，山下旋潭深邃称“昭潭”（相传周昭王南巡殁于此）。唐《元和郡县图志》载隋开皇九年（589年）置潭州即“取昭潭为名”，长沙自隋唐至明初七百余年间长期称潭州，湘潭之名与“山市晴岚”景致亦源于此。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：昭山",
+          "url": "https://baike.baidu.com/item/%E6%98%AD%E5%B1%B1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：昭山",
+          "url": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%B1%B1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：昭潭",
+          "url": "https://zh.wikipedia.org/wiki/%E6%98%AD%E6%BD%AD"
         }
       ]
     },

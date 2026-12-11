@@ -106,6 +106,14 @@ export const SpotDetailView: React.FC<SpotDetailViewProps> = ({
               {spot.value_anchor.founding_motive}
             </p>
           </div>
+          {spot.value_anchor.name_origin && (
+            <div className="@lg:col-span-2 rounded-xl bg-[#FBF6EB] border border-[#E5D7BB] p-3.5">
+              <div className="text-xs font-semibold text-[#7A3E0A]">地名与亭阁得名流变</div>
+              <p className="mt-1 text-sm leading-relaxed text-[#25302B]">
+                {spot.value_anchor.name_origin}
+              </p>
+            </div>
+          )}
         </div>
       </section>
 

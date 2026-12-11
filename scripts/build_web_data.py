@@ -116,7 +116,7 @@ def build_all() -> int:
             for eid in refs:
                 add_backlink(eid, "transit", "in_transit", "在途车窗看点", card["id"], card["title"])
 
-        # 2. 城市 9 维模块
+        # 2. 城市 10 维模块
         city_modules: List[Dict[str, Any]] = []
         for dim in manifest.get("city_dimensions", []):
             mod = _load_json(os.path.join(dest_dir, "city", f"{dim}.json"))

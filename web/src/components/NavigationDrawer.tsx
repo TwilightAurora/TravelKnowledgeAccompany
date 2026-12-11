@@ -186,12 +186,12 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
             </div>
           </section>
 
-          {/* 2. 城市 9 维 */}
+          {/* 2. 城市多维知识 */}
           {currentBundle && (
             <section className="space-y-2">
               <div className="flex items-center gap-1.5 px-1 text-xs font-bold text-[#546059]">
                 <Layers className="h-3.5 w-3.5 text-[#1B4D3E]" />
-                <span>城市 9 维 · 读懂整座城</span>
+                <span>城市 {currentBundle.city_modules.length} 维 · 读懂整座城</span>
               </div>
 
               <div className="grid grid-cols-1 gap-1.5">
@@ -199,6 +199,7 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
                   const active =
                     activeTab === 'city' && mod.dimension === activeDimension;
                   const isPoetry = mod.dimension === 'poetry';
+                  const isToponymy = mod.dimension === 'toponymy';
                   const readInDim = mod.cards.filter((c) => readIds.has(c.id)).length;
                   return (
                     <button
@@ -213,6 +214,8 @@ export const NavigationDrawer: React.FC<NavigationDrawerProps> = ({
                           ? 'border-[#1B4D3E] bg-[#1B4D3E] text-white shadow-xs'
                           : isPoetry
                           ? 'border-amber-300 bg-amber-50/80 text-amber-950 hover:bg-amber-100/70'
+                          : isToponymy
+                          ? 'border-[#D9C8A9] bg-[#FAF5EA] text-[#17201C] hover:border-[#1B4D3E]'
                           : 'border-[#E2D9C8] bg-white text-[#17201C] hover:border-[#1B4D3E]'
                       }`}
                     >

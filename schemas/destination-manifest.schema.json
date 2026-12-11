@@ -13,6 +13,7 @@
     "center_geo",
     "best_seasons",
     "quick_facts",
+    "name_evolution",
     "in_transit_cards",
     "city_dimensions",
     "spots",
@@ -72,6 +73,21 @@
         }
       }
     },
+    "name_evolution": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["period", "name", "note"],
+        "additionalProperties": false,
+        "properties": {
+          "period": { "type": "string", "minLength": 2, "maxLength": 24 },
+          "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+          "note": { "type": "string", "minLength": 10, "maxLength": 110 }
+        }
+      }
+    },
     "in_transit_cards": {
       "type": "array",
       "minItems": 1,
@@ -82,12 +98,13 @@
     },
     "city_dimensions": {
       "type": "array",
-      "minItems": 9,
-      "maxItems": 9,
+      "minItems": 10,
+      "maxItems": 10,
       "items": {
         "type": "string",
         "enum": [
           "poetry",
+          "toponymy",
           "geography",
           "history",
           "economy",

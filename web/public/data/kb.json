@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-10",
   "entities_map": {
     "concept.changsha-tongguanyao": {
       "id": "concept.changsha-tongguanyao",
@@ -265,6 +265,62 @@
         }
       ]
     },
+    "concept.shannan-shuibei": {
+      "id": "concept.shannan-shuibei",
+      "type": "concept",
+      "name": "山南水北为阳",
+      "aliases": [
+        "山南水北谓之阳",
+        "山北水南为阴",
+        "地名阴阳方位"
+      ],
+      "era": "中国传统地名学",
+      "one_liner": "中国传统地名以日照向背定方位的经典通则，早见于《春秋谷梁传·僖公二十八年》“水北为阳，山南为阳”。北半球太阳偏南照射，故山之南坡与河之北岸向阳称“阳”，山北水南背阴称“阴”。浏阳（浏水之北）、济阳（古济水之北）、洛阳、衡阳、华阴、江阴皆循此律得名。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：山南水北为阳",
+          "url": "https://baike.baidu.com/item/%E5%B1%B1%E5%8D%97%E6%B0%B4%E5%8C%97%E4%B8%BA%E9%98%B3"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：阴阳（地理方位释义）",
+          "url": "https://zh.wikipedia.org/wiki/%E9%98%B4%E9%98%B3"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：谷梁传",
+          "url": "https://zh.wikipedia.org/wiki/%E8%B0%B7%E6%A2%81%E4%BC%A0"
+        }
+      ]
+    },
+    "concept.sidu": {
+      "id": "concept.sidu",
+      "type": "concept",
+      "name": "四渎",
+      "aliases": [
+        "江河淮济",
+        "中国古代四渎"
+      ],
+      "era": "古代水系与国家祀典",
+      "one_liner": "中国古代对长江、黄河、淮河、济水四条独立入海大川的尊称，首见于《尔雅·释水》“江、河、淮、济为四渎。四渎者，发源注海者也”。古代国家祀典将其与五岳并重，唐代定东渎淮、南渎江、西渎河、北渎济，正因这份礼制崇高，古济水虽已消逝却仍在济南等地名中留下千年印记。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：四渎",
+          "url": "https://baike.baidu.com/item/%E5%9B%9B%E6%B8%8E"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：四渎",
+          "url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%B8%8E"
+        }
+      ]
+    },
     "concept.spring-preserving-shield": {
       "id": "concept.spring-preserving-shield",
       "type": "concept",
@@ -387,6 +443,38 @@
           "site": "wikipedia_zh",
           "label": "维基百科：歇山顶",
           "url": "https://zh.wikipedia.org/wiki/%E6%AD%87%E5%B1%B1%E9%A1%B6"
+        }
+      ]
+    },
+    "concept.xingye-fenye": {
+      "id": "concept.xingye-fenye",
+      "type": "concept",
+      "name": "星野分野",
+      "aliases": [
+        "分野",
+        "天文分野",
+        "星土分野",
+        "二十八宿分野"
+      ],
+      "era": "古代天文与地名文化",
+      "one_liner": "中国古代将天球二十八宿与十二次星区对应地上州国的“天人对应”体系，见载于《史记·天官书》《晋书·天文志》等典籍。南方朱雀轸宿旁附“长沙星”，故长沙别称“星沙”“星城”，天心阁亦取星宿之象；齐地济南一带则对应玄枵（虚、危）星野，深刻影响城市雅称与古建命名。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：分野",
+          "url": "https://baike.baidu.com/item/%E5%88%86%E9%87%8E"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：十二次（分野）",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E6%AC%A1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：二十八宿",
+          "url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E5%85%AB%E5%AE%BF"
         }
       ]
     },
@@ -782,6 +870,37 @@
           "site": "wikipedia_zh",
           "label": "维基百科：李清照",
           "url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%B8%85%E7%85%A7"
+        }
+      ]
+    },
+    "person.luo-dian": {
+      "id": "person.luo-dian",
+      "type": "person",
+      "name": "罗典",
+      "aliases": [
+        "罗徽五",
+        "罗慎斋",
+        "慎斋先生"
+      ],
+      "era": "清代",
+      "one_liner": "清代学者、教育家（1718—1808），字徽五，号慎斋，湖南湘潭人。乾隆四十七年（1782年）起任岳麓书院山长二十七年，培养陶澍、欧阳厚均等湖湘名士并辟建“岳麓书院八景”。乾隆五十七年（1792年）在清风峡创建“红叶亭”，后由湖广总督毕沅取杜牧《山行》诗意改名“爱晚亭”。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：罗典",
+          "url": "https://baike.baidu.com/item/%E7%BD%97%E5%85%B8"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：罗典",
+          "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E5%85%B8"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：爱晚亭",
+          "url": "https://zh.wikipedia.org/wiki/%E7%88%B1%E6%99%9A%E4%BA%AD"
         }
       ]
     },
@@ -1224,6 +1343,70 @@
         }
       ]
     },
+    "place.ji-river": {
+      "id": "place.ji-river",
+      "type": "place",
+      "name": "古济水",
+      "aliases": [
+        "济水",
+        "大清河",
+        "沇水",
+        "兖水"
+      ],
+      "era": "古代水系·四渎之一",
+      "one_liner": "中国古代“四渎”之一，发源于河南济源王屋山，曾以清澈独流入渤海著称，济南（济水之南）、济宁、济阳、济源皆因它得名。清咸丰五年（1855年）黄河在铜瓦厢决口北徙，夺取古济水下游河道（大清河）入海，古济水自此消逝，今流经济南城北的黄河即循其故道。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：济水",
+          "url": "https://baike.baidu.com/item/%E6%B5%8E%E6%B0%B4"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：济水",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E6%B0%B4"
+        },
+        {
+          "site": "wikipedia_en",
+          "label": "Wikipedia: Ji River",
+          "url": "https://en.wikipedia.org/wiki/Ji_River"
+        }
+      ]
+    },
+    "place.qianfo-mountain": {
+      "id": "place.qianfo-mountain",
+      "type": "place",
+      "name": "千佛山",
+      "aliases": [
+        "历山",
+        "舜耕山",
+        "舜山",
+        "靡笄山"
+      ],
+      "era": "城市名山·济南三大名胜",
+      "one_liner": "位于济南主城南侧的泰山北端余脉，海拔285米，与趵突泉、大明湖并称“济南三大名胜”。春秋称靡笄山，汉魏以来以“历山”与“舜耕历山”传说著称，是济南古称“历下”（历山之下）及“历城”县名之源；隋开皇年间依崖镌刻佛像建千佛寺（唐改兴国禅寺），遂名千佛山。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：千佛山",
+          "url": "https://baike.baidu.com/item/%E5%8D%83%E4%BD%9B%E5%B1%B1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：千佛山",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E4%BD%9B%E5%B1%B1"
+        },
+        {
+          "site": "wikipedia_en",
+          "label": "Wikipedia: Thousand Buddha Mountain",
+          "url": "https://en.wikipedia.org/wiki/Thousand_Buddha_Mountain"
+        }
+      ]
+    },
     "place.qushuiting-street": {
       "id": "place.qushuiting-street",
       "type": "place",
@@ -1360,6 +1543,37 @@
           "site": "wikipedia_zh",
           "label": "维基百科：岳麓山",
           "url": "https://zh.wikipedia.org/wiki/%E5%B2%B3%E9%BA%93%E5%B1%B1"
+        }
+      ]
+    },
+    "place.zhaoshan": {
+      "id": "place.zhaoshan",
+      "type": "place",
+      "name": "昭山与昭潭",
+      "aliases": [
+        "昭山",
+        "昭潭",
+        "湘州潭"
+      ],
+      "era": "湘江古地标",
+      "one_liner": "位于长沙与湘潭交界处的湘江东岸，绝壁临江、海拔185米，山下旋潭深邃称“昭潭”（相传周昭王南巡殁于此）。唐《元和郡县图志》载隋开皇九年（589年）置潭州即“取昭潭为名”，长沙自隋唐至明初七百余年间长期称潭州，湘潭之名与“山市晴岚”景致亦源于此。",
+      "poem_text": "",
+      "poem_author_info": "",
+      "links": [
+        {
+          "site": "baike",
+          "label": "百度百科：昭山",
+          "url": "https://baike.baidu.com/item/%E6%98%AD%E5%B1%B1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：昭山",
+          "url": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%B1%B1"
+        },
+        {
+          "site": "wikipedia_zh",
+          "label": "维基百科：昭潭",
+          "url": "https://zh.wikipedia.org/wiki/%E6%98%AD%E6%BD%AD"
         }
       ]
     },
@@ -2319,6 +2533,15 @@
         "dest_slug": "changsha",
         "dest_name": "长沙",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-03",
+        "card_title": "地铁报站里的长沙区县密码：岳麓、开福与浏阳之阳"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
         "section_slug": "economy",
         "section_title": "硬核与潮玩：万亿星城的产业密码",
         "card_id": "changsha-economy-04",
@@ -2415,6 +2638,15 @@
         "dest_slug": "changsha",
         "dest_name": "长沙",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-04",
+        "card_title": "司门口、潮宗街与马王堆：老街官署密码与千年乌龙"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
         "section_slug": "history",
         "section_title": "楚汉重镇：三千年不移的古城记忆",
         "card_id": "changsha-history-01",
@@ -2498,6 +2730,15 @@
         "dest_slug": "jinan",
         "dest_name": "济南",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-04",
+        "card_title": "为什么济南“经路”竟是东西向、“纬路”是南北向？"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
         "section_slug": "history",
         "section_title": "历史沿革",
         "card_id": "jinan-history-02",
@@ -2537,7 +2778,7 @@
         "section_slug": "architecture_infra",
         "section_title": "建筑与基建",
         "card_id": "jinan-architecture-infra-01",
-        "card_title": "“经”东西、“纬”南北：自开商埠的城市网格密码"
+        "card_title": "正交棋盘与中西立面：1904年自开商埠的城市营造"
       },
       {
         "dest_slug": "jinan",
@@ -2634,6 +2875,37 @@
         "card_title": "一声“老师儿”叫遍泉城：济南方言里的孔孟古风与“杠赛来、拉呱、业乎”的直爽脾气"
       }
     ],
+    "concept.shannan-shuibei": [
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-03",
+        "card_title": "地铁报站里的长沙区县密码：岳麓、开福与浏阳之阳"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-03",
+        "card_title": "区县名字里的“山南水北”、齐长城与百年铁路桥"
+      }
+    ],
+    "concept.sidu": [
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-01",
+        "card_title": "“济南”之母去哪了？消失在地图上的古济水"
+      }
+    ],
     "concept.spring-preserving-shield": [
       {
         "dest_slug": "jinan",
@@ -2664,6 +2936,15 @@
       }
     ],
     "concept.wenmiao": [
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-04",
+        "card_title": "司门口、潮宗街与马王堆：老街官署密码与千年乌龙"
+      },
       {
         "dest_slug": "jinan",
         "dest_name": "济南",
@@ -2716,6 +2997,15 @@
       {
         "dest_slug": "changsha",
         "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-02",
+        "card_title": "七百年“潭州”与元代“天临路”：深潭与帝王心术"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
         "scope": "spot",
         "section_slug": "orange-isle",
         "section_title": "橘子洲",
@@ -2750,6 +3040,26 @@
         "section_title": "大明湖历下亭与超然楼",
         "card_id": "jinan-daming-lake-04",
         "card_title": "济南城唯一的水门：北水门控水密码与“汇波晚照”"
+      }
+    ],
+    "concept.xingye-fenye": [
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-01",
+        "card_title": "“长沙”从何而来：星宿、万里沙与白沙的千年辩论"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-03",
+        "card_title": "地铁报站里的长沙区县密码：岳麓、开福与浏阳之阳"
       }
     ],
     "concept.zhuzhang-huijiang": [
@@ -2826,6 +3136,15 @@
         "dest_slug": "jinan",
         "dest_name": "济南",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-04",
+        "card_title": "为什么济南“经路”竟是东西向、“纬路”是南北向？"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
         "section_slug": "history",
         "section_title": "历史沿革",
         "card_id": "jinan-history-02",
@@ -2856,7 +3175,7 @@
         "section_slug": "architecture_infra",
         "section_title": "建筑与基建",
         "card_id": "jinan-architecture-infra-01",
-        "card_title": "“经”东西、“纬”南北：自开商埠的城市网格密码"
+        "card_title": "正交棋盘与中西立面：1904年自开商埠的城市营造"
       },
       {
         "dest_slug": "jinan",
@@ -2904,6 +3223,15 @@
         "dest_slug": "changsha",
         "dest_name": "长沙",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-02",
+        "card_title": "七百年“潭州”与元代“天临路”：深潭与帝王心术"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
         "section_slug": "history",
         "section_title": "楚汉重镇：三千年不移的古城记忆",
         "card_id": "changsha-history-06",
@@ -2911,6 +3239,15 @@
       }
     ],
     "event.wenxi-fire": [
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-04",
+        "card_title": "司门口、潮宗街与马王堆：老街官署密码与千年乌龙"
+      },
       {
         "dest_slug": "changsha",
         "dest_name": "长沙",
@@ -2989,6 +3326,15 @@
         "dest_slug": "changsha",
         "dest_name": "长沙",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-02",
+        "card_title": "七百年“潭州”与元代“天临路”：深潭与帝王心术"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
         "section_slug": "architecture_infra",
         "section_title": "江岸筑梦：火炬老站、先锋剧场与跨江桥隧",
         "card_id": "changsha-architecture-02",
@@ -3033,6 +3379,15 @@
       {
         "dest_slug": "jinan",
         "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-02",
+        "card_title": "从泺邑、历下、齐州到济南府：两千六百年升格密码"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
         "scope": "spot",
         "section_slug": "daming-lake",
         "section_title": "大明湖历下亭与超然楼",
@@ -3052,6 +3407,15 @@
       }
     ],
     "person.huang-xing": [
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-04",
+        "card_title": "司门口、潮宗街与马王堆：老街官署密码与千年乌龙"
+      },
       {
         "dest_slug": "changsha",
         "dest_name": "长沙",
@@ -3201,6 +3565,15 @@
         "section_title": "诗与文学",
         "card_id": "jinan-poetry-04",
         "card_title": "诗仙李白的齐州仙缘：登华不注山赋“兹山何峻秀，绿翠如芙蓉”与齐州紫极宫受道箓"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-02",
+        "card_title": "从泺邑、历下、齐州到济南府：两千六百年升格密码"
       }
     ],
     "person.li-qingzhao": [
@@ -3250,6 +3623,26 @@
         "card_title": "北岸古建巡礼：七米高台、铁公祠与曾巩北水门"
       }
     ],
+    "person.luo-dian": [
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "spot",
+        "section_slug": "yuelu-academy",
+        "section_title": "岳麓书院与爱晚亭",
+        "card_id": "changsha-yuelu-academy-02",
+        "card_title": "从山顶搬到门口的戏台，装进半部宋代唱和"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "spot",
+        "section_slug": "yuelu-academy",
+        "section_title": "岳麓书院与爱晚亭",
+        "card_id": "changsha-yuelu-academy-04",
+        "card_title": "出后门两百米，1952年“拉高”出来的秋枫名亭"
+      }
+    ],
     "person.ma-yin": [
       {
         "dest_slug": "changsha",
@@ -3259,6 +3652,33 @@
         "section_title": "诗韵潭州：屈贾悲歌与星城诗脉",
         "card_id": "changsha-poetry-04",
         "card_title": "辛弃疾帅湖南：一手创建飞虎军，一手写尽湘江词心"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-02",
+        "card_title": "七百年“潭州”与元代“天临路”：深潭与帝王心术"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-03",
+        "card_title": "地铁报站里的长沙区县密码：岳麓、开福与浏阳之阳"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-04",
+        "card_title": "司门口、潮宗街与马王堆：老街官署密码与千年乌龙"
       },
       {
         "dest_slug": "changsha",
@@ -3293,10 +3713,19 @@
         "dest_slug": "changsha",
         "dest_name": "长沙",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-03",
+        "card_title": "地铁报站里的长沙区县密码：岳麓、开福与浏阳之阳"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
         "section_slug": "geography",
         "section_title": "山水洲城：江流北去与星城地理",
         "card_id": "changsha-geography-02",
-        "card_title": "湘江为何独向北去，星城又因何得名"
+        "card_title": "湘江为何独向北去：马蹄形盆地里的水文密码"
       },
       {
         "dest_slug": "changsha",
@@ -3327,6 +3756,15 @@
       }
     ],
     "person.qin-qiong": [
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-05",
+        "card_title": "老城街巷里的泉水、王府、官署与方言活化石"
+      },
       {
         "dest_slug": "jinan",
         "dest_name": "济南",
@@ -3549,6 +3987,15 @@
         "section_title": "诗与文学",
         "card_id": "jinan-poetry-02",
         "card_title": "从曾巩到赵孟頫：千古泉水名篇如何给济南景观“定名”"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-02",
+        "card_title": "从泺邑、历下、齐州到济南府：两千六百年升格密码"
       },
       {
         "dest_slug": "jinan",
@@ -3798,6 +4245,33 @@
         "dest_slug": "jinan",
         "dest_name": "济南",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-01",
+        "card_title": "“济南”之母去哪了？消失在地图上的古济水"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-02",
+        "card_title": "从泺邑、历下、齐州到济南府：两千六百年升格密码"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-05",
+        "card_title": "老城街巷里的泉水、王府、官署与方言活化石"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
         "section_slug": "geography",
         "section_title": "山川地理",
         "card_id": "jinan-geography-01",
@@ -3966,6 +4440,15 @@
         "section_title": "诗与文学",
         "card_id": "jinan-poetry-06",
         "card_title": "泉城名联里的地理机锋：“四面荷花三面柳，一城山色半城湖”与“云雾润蒸华不注，波涛声震大明湖”拆解"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-05",
+        "card_title": "老城街巷里的泉水、王府、官署与方言活化石"
       },
       {
         "dest_slug": "jinan",
@@ -4175,7 +4658,155 @@
         "card_title": "6吨重“铁牛”与云庄“龙石”悬案：大成门边还藏着哪些未解旧物？"
       }
     ],
+    "place.ji-river": [
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-01",
+        "card_title": "“济南”之母去哪了？消失在地图上的古济水"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-02",
+        "card_title": "从泺邑、历下、齐州到济南府：两千六百年升格密码"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-03",
+        "card_title": "区县名字里的“山南水北”、齐长城与百年铁路桥"
+      }
+    ],
+    "place.qianfo-mountain": [
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "transit",
+        "section_slug": "in_transit",
+        "section_title": "在途车窗看点",
+        "card_id": "jinan-transit-02",
+        "card_title": "《鹊华秋色图》实景重现：车窗外的鹊山与华不注山"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "poetry",
+        "section_title": "诗与文学",
+        "card_id": "jinan-poetry-06",
+        "card_title": "泉城名联里的地理机锋：“四面荷花三面柳，一城山色半城湖”与“云雾润蒸华不注，波涛声震大明湖”拆解"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-02",
+        "card_title": "从泺邑、历下、齐州到济南府：两千六百年升格密码"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-03",
+        "card_title": "区县名字里的“山南水北”、齐长城与百年铁路桥"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "geography",
+        "section_title": "山川地理",
+        "card_id": "jinan-geography-03",
+        "card_title": "南山北水与“齐烟九点”：读懂济南的地形骨架"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "folklore",
+        "section_title": "民俗与非遗",
+        "card_id": "jinan-folklore-03",
+        "card_title": "千佛山三月三庙会与“鲁匠”老字号记忆"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "celebrities",
+        "section_title": "历史人物",
+        "card_id": "jinan-celebrities-05",
+        "card_title": "治水文学市长曾巩：任齐州知州疏浚大明湖、筑百花堤建北水门根治水患，济南后人建南丰祠纪念至今"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "ecology",
+        "section_title": "自然生态",
+        "card_id": "jinan-ecology-02",
+        "card_title": "市鸟白鹭领衔：大明湖与黄河湿地的飞羽驿站"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "spot",
+        "section_slug": "baotu-spring",
+        "section_title": "趵突泉与李清照纪念堂",
+        "card_id": "jinan-baotu-spring-01",
+        "card_title": "三股水“趵突腾空”：声如隐雷的喷涌密码"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "spot",
+        "section_slug": "daming-lake",
+        "section_title": "大明湖历下亭与超然楼",
+        "card_id": "jinan-daming-lake-02",
+        "card_title": "北岸古建巡礼：七米高台、铁公祠与曾巩北水门"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "spot",
+        "section_slug": "shandong-museum",
+        "section_title": "山东博物馆",
+        "card_id": "jinan-shandong-museum-01",
+        "card_title": "穹顶与微雕：鲁国大玉璧的60倍时空折叠"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "spot",
+        "section_slug": "qushuiting-wenmiao",
+        "section_title": "曲水亭街与府学文庙",
+        "card_id": "jinan-qushuiting-wenmiao-04",
+        "card_title": "6吨重“铁牛”与云庄“龙石”悬案：大成门边还藏着哪些未解旧物？"
+      }
+    ],
     "place.qushuiting-street": [
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-05",
+        "card_title": "老城街巷里的泉水、王府、官署与方言活化石"
+      },
       {
         "dest_slug": "jinan",
         "dest_name": "济南",
@@ -4411,6 +5042,42 @@
         "dest_slug": "changsha",
         "dest_name": "长沙",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-01",
+        "card_title": "“长沙”从何而来：星宿、万里沙与白沙的千年辩论"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-02",
+        "card_title": "七百年“潭州”与元代“天临路”：深潭与帝王心术"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-03",
+        "card_title": "地铁报站里的长沙区县密码：岳麓、开福与浏阳之阳"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-04",
+        "card_title": "司门口、潮宗街与马王堆：老街官署密码与千年乌龙"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
         "section_slug": "geography",
         "section_title": "山水洲城：江流北去与星城地理",
         "card_id": "changsha-geography-01",
@@ -4423,7 +5090,7 @@
         "section_slug": "geography",
         "section_title": "山水洲城：江流北去与星城地理",
         "card_id": "changsha-geography-02",
-        "card_title": "湘江为何独向北去，星城又因何得名"
+        "card_title": "湘江为何独向北去：马蹄形盆地里的水文密码"
       },
       {
         "dest_slug": "changsha",
@@ -4674,6 +5341,15 @@
         "dest_slug": "changsha",
         "dest_name": "长沙",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-03",
+        "card_title": "地铁报站里的长沙区县密码：岳麓、开福与浏阳之阳"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
         "section_slug": "geography",
         "section_title": "山水洲城：江流北去与星城地理",
         "card_id": "changsha-geography-01",
@@ -4786,6 +5462,35 @@
         "section_title": "橘子洲",
         "card_id": "changsha-orange-isle-02",
         "card_title": "8000块石头里的空心展厅：在洲头逐句核对百年词境"
+      }
+    ],
+    "place.zhaoshan": [
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "poetry",
+        "section_title": "诗韵潭州：屈贾悲歌与星城诗脉",
+        "card_id": "changsha-poetry-06",
+        "card_title": "“潇湘八景”诗画母题：一幅湘江烟雨如何长成东亚审美母本"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-02",
+        "card_title": "七百年“潭州”与元代“天临路”：深潭与帝王心术"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
+        "section_slug": "geography",
+        "section_title": "山水洲城：江流北去与星城地理",
+        "card_id": "changsha-geography-04",
+        "card_title": "长株潭品字形格局与500平方公里“绿心”禁令"
       }
     ],
     "species.cinnamomum-camphora": [
@@ -4940,6 +5645,15 @@
         "section_title": "诗与文学",
         "card_id": "jinan-poetry-06",
         "card_title": "泉城名联里的地理机锋：“四面荷花三面柳，一城山色半城湖”与“云雾润蒸华不注，波涛声震大明湖”拆解"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-05",
+        "card_title": "老城街巷里的泉水、王府、官署与方言活化石"
       },
       {
         "dest_slug": "jinan",
@@ -5113,6 +5827,15 @@
       }
     ],
     "species.sophora-japonica": [
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-03",
+        "card_title": "区县名字里的“山南水北”、齐长城与百年铁路桥"
+      },
       {
         "dest_slug": "jinan",
         "dest_name": "济南",
@@ -5360,6 +6083,15 @@
         "dest_slug": "changsha",
         "dest_name": "长沙",
         "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "星城寻根：从潭州天临到街巷密码",
+        "card_id": "changsha-toponymy-02",
+        "card_title": "七百年“潭州”与元代“天临路”：深潭与帝王心术"
+      },
+      {
+        "dest_slug": "changsha",
+        "dest_name": "长沙",
+        "scope": "city",
         "section_slug": "architecture_infra",
         "section_title": "江岸筑梦：火炬老站、先锋剧场与跨江桥隧",
         "card_id": "changsha-architecture-02",
@@ -5384,6 +6116,15 @@
         "section_title": "诗与文学",
         "card_id": "jinan-poetry-04",
         "card_title": "诗仙李白的齐州仙缘：登华不注山赋“兹山何峻秀，绿翠如芙蓉”与齐州紫极宫受道箓"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-02",
+        "card_title": "从泺邑、历下、齐州到济南府：两千六百年升格密码"
       }
     ],
     "work.jinan-de-dongtian": [
@@ -5502,6 +6243,15 @@
       {
         "dest_slug": "jinan",
         "dest_name": "济南",
+        "scope": "city",
+        "section_slug": "toponymy",
+        "section_title": "地名寻根与古今演变",
+        "card_id": "jinan-toponymy-02",
+        "card_title": "从泺邑、历下、齐州到济南府：两千六百年升格密码"
+      },
+      {
+        "dest_slug": "jinan",
+        "dest_name": "济南",
         "scope": "spot",
         "section_slug": "daming-lake",
         "section_title": "大明湖历下亭与超然楼",
@@ -5535,7 +6285,7 @@
         "section_slug": "geography",
         "section_title": "山水洲城：江流北去与星城地理",
         "card_id": "changsha-geography-02",
-        "card_title": "湘江为何独向北去，星城又因何得名"
+        "card_title": "湘江为何独向北去：马蹄形盆地里的水文密码"
       },
       {
         "dest_slug": "changsha",
@@ -5692,6 +6442,8 @@
     ]
   },
   "cross_city_ids": [
+    "concept.shannan-shuibei",
+    "concept.wenmiao",
     "concept.xieshan-roof",
     "person.du-fu",
     "person.li-bai",

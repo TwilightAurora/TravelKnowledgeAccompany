@@ -25,6 +25,7 @@ VALIDATOR_PATH = os.path.join(ROOT_DIR, "scripts", "validate_data.py")
 
 CITY_DIMENSIONS = [
     "poetry",
+    "toponymy",
     "geography",
     "history",
     "economy",
@@ -298,10 +299,11 @@ SPOT_GUIDE_SCHEMA = {
         "suggested_duration": {"type": "string", "description": "2到18字简短游览时长，例如 2.5小时，严禁加长括号说明"},
         "value_anchor": {
             "type": "object",
-            "required": ["status_coordinate", "founding_motive"],
+            "required": ["status_coordinate", "founding_motive", "name_origin"],
             "properties": {
                 "status_coordinate": {"type": "string"},
-                "founding_motive": {"type": "string"}
+                "founding_motive": {"type": "string"},
+                "name_origin": {"type": "string", "description": "20到220字，讲清该景区及核心亭阁最初古称、得名由来与历代更名节点"}
             }
         },
         "authenticity_guide": {
@@ -360,7 +362,7 @@ PLANNER_SCHEMA = {
     "properties": {
         "manifest_meta": {
             "type": "object",
-            "required": ["name", "province", "tagline", "hero_summary", "center_geo", "best_seasons", "quick_facts"],
+            "required": ["name", "province", "tagline", "hero_summary", "center_geo", "best_seasons", "quick_facts", "name_evolution"],
             "properties": {
                 "name": {"type": "string"},
                 "province": {"type": "string"},
@@ -378,6 +380,19 @@ PLANNER_SCHEMA = {
                         "type": "object",
                         "required": ["label", "value"],
                         "properties": {"label": {"type": "string"}, "value": {"type": "string"}}
+                    }
+                },
+                "name_evolution": {
+                    "type": "array",
+                    "description": "按时代先后排列的3到8个古今地名演变节点",
+                    "items": {
+                        "type": "object",
+                        "required": ["period", "name", "note"],
+                        "properties": {
+                            "period": {"type": "string", "description": "2到24字朝代或纪年"},
+                            "name": {"type": "string", "description": "1到24字历史地名或政区名"},
+                            "note": {"type": "string", "description": "12到100字得名或更名核心缘由"}
+                        }
                     }
                 }
             }
@@ -567,10 +582,11 @@ async def run_init_city() -> None:
             f"{hint_line}\n\n"
             f"【当前全局知识库已有词条（请优先复用以下精确 ID，严禁重复创建同义词条！）】\n{kb_summary}\n\n"
             f"规划要求：\n"
-            f"1. `dimension_plans` 必须包含全部 9 个维度：{CITY_DIMENSIONS}。**严禁所有维度机械凑成相同篇数**！必须依据{destination}在各维度的真实家底丰厚程度动态规划篇数（通常 2～8 篇不等，例如底蕴深厚的诗词、历史、饮食、名人或特色产业维度可规划 5～8 篇以覆盖大部分值得一提的核心内容，特征相对集中的维度可规划 2～4 篇；宁缺毋滥，但绝不漏掉重要谈资）。card id 以 `{slug}-<dim>-01` 顺序命名。\n"
-            f"2. `in_transit_topics` 规划 2-4 个高铁/飞机抵达{destination}沿途的车窗看点，id 以 `{slug}-transit-01` 命名。\n"
-            f"3. `spot_plans` 规划 4 个覆盖四大形态的景区，划清城市级与景区的叙事边界（避免撞车）。\n"
-            f"4. `kb_candidates` 列出 30-50 个本城最核心的关联实体（优先包含复用已有词条，以及新增的本城名人、必吟古诗词 `work.*`、古建/地质/历史概念、特有动植物）。每个景区至少对应 1 个 `work.*` 诗词名篇。"
+            f"1. `manifest_meta.name_evolution` 按时代先后整理 4～7 个核心古今地名演变节点（讲清先秦/秦汉/唐宋/元明清至今城名变更与得名缘由）。\n"
+            f"2. `dimension_plans` 必须包含全部 10 个维度：{CITY_DIMENSIONS}（含独立维度 `toponymy` 专讲主城名考辨、政区更名、区县“山南水北”方位与老街巷微地名活化石）。**严禁所有维度机械凑成相同篇数**！必须依据{destination}在各维度的真实家底丰厚程度动态规划篇数（通常 2～8 篇不等，例如底蕴深厚的诗词、地名、历史、饮食、名人或特色产业维度可规划 4～8 篇以覆盖大部分值得一提的核心内容，特征相对集中的维度可规划 2～4 篇；宁缺毋滥，但绝不漏掉重要谈资）。card id 以 `{slug}-<dim>-01` 顺序命名。\n"
+            f"3. `in_transit_topics` 规划 2-4 个高铁/飞机抵达{destination}沿途的车窗看点，id 以 `{slug}-transit-01` 命名。\n"
+            f"4. `spot_plans` 规划 4 个覆盖四大形态的景区，划清城市级与景区的叙事边界（避免撞车）。\n"
+            f"5. `kb_candidates` 列出 30-50 个本城最核心的关联实体（优先包含复用已有词条，以及新增的本城名人、必吟古诗词 `work.*`、古建/地质/历史/地名概念、特有动植物）。每个景区至少对应 1 个 `work.*` 诗词名篇。"
         ),
         schema=PLANNER_SCHEMA,
         role=f"Chief Planner · {destination}",
@@ -608,7 +624,7 @@ async def run_init_city() -> None:
     log(f"知识库更新完成：复用 {len(curated.get('reused_ids', []))} 个，新增 {len(curated.get('new_entities', []))} 个，全库总计 {len(valid_kb_ids)} 个")
 
     # ---------- Phase 3: Parallel Writers ----------
-    phase("3. 并发分维度与景区撰稿 (1 Transit + 9 City Dimensions + N Spots)")
+    phase("3. 并发分维度与景区撰稿 (1 Transit + 10 City Dimensions + N Spots)")
     dim_map = {d["dimension"]: d for d in plan["dimension_plans"]}
 
     common_rules = (
@@ -651,7 +667,7 @@ async def run_init_city() -> None:
             prompt=(
                 f"你是【{destination} · {sp['name']}】驻场深度导览撰稿官（类型：`{sp['category']}`）。\n"
                 f"聚焦方向：{sp['focus_angle']}，spot_slug 固定为 `{sp['spot_slug']}`。\n"
-                f"请用 search_web 核实该景区的真假古迹构成（哪座建筑/文物是原物，哪座是清末/近现代重修或水泥仿建）、必看镇馆/镇园核心、99%游客易忽略彩蛋、游览动线与光影机位，并按景区丰富度编写 3-6 张深度卡片（id 以 `{slug}-{sp['spot_slug']}-01` 命名）。\n"
+                f"请用 search_web 核实该景区的真假古迹构成（哪座建筑/文物是原物，哪座是清末/近现代重修或水泥仿建）、景区及核心亭阁的古称与得名流变（写入 `value_anchor.name_origin`）、必看镇馆/镇园核心、99%游客易忽略彩蛋、游览动线与光影机位，并按景区丰富度编写 3-6 张深度卡片（id 以 `{slug}-{sp['spot_slug']}-01` 命名）。\n"
                 f"`on_site_poems` 必须引用上方词典中存在的 `work.*` 诗词 ID。\n\n{common_rules}"
             ),
             schema=SPOT_GUIDE_SCHEMA,
@@ -673,7 +689,7 @@ async def run_init_city() -> None:
     dim_results = results[1:1 + len(CITY_DIMENSIONS)]
     spot_results = results[1 + len(CITY_DIMENSIONS):]
 
-    # 落盘 manifest + 9 个 city/*.json + N 个 spots/*.json
+    # 落盘 manifest + 10 个 city/*.json + N 个 spots/*.json
     meta = plan["manifest_meta"]
     manifest_obj = {
         "slug": slug,
@@ -684,6 +700,14 @@ async def run_init_city() -> None:
         "center_geo": meta["center_geo"],
         "best_seasons": meta["best_seasons"][:120],
         "quick_facts": meta["quick_facts"][:6],
+        "name_evolution": [
+            {
+                "period": str(item.get("period", "")).strip()[:24],
+                "name": str(item.get("name", "")).strip()[:24],
+                "note": str(item.get("note", "")).strip().replace("$", "美元")[:110],
+            }
+            for item in meta.get("name_evolution", [])[:8]
+        ],
         "in_transit_cards": [_normalize_card(c, valid_kb_ids) for c in transit_res["in_transit_cards"]],
         "city_dimensions": CITY_DIMENSIONS,
         "spots": [sp["spot_slug"] for sp in plan["spot_plans"]],

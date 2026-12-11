@@ -3,7 +3,7 @@
 
 校验范围：
 1. 全局知识库 data/kb/entities.json 的结构、ID 正则、重复 ID、别名冲突、诗词原文与信源链接。
-2. 目的地 manifest.json、9 个 city/<dimension>.json 与所有 spots/<spot_slug>.json 的完整度与字段合法性。
+2. 目的地 manifest.json（含古今地名演变时间轴）、10 个 city/<dimension>.json 与所有 spots/<spot_slug>.json 的完整度与字段合法性。
 3. 卡片 ID 唯一性、[[entity_id|label]] 内联引用、related_entities 与 on_site_poems 的零悬空引用检查。
 """
 
@@ -23,6 +23,7 @@ DESTS_DIR = os.path.join(DATA_DIR, "destinations")
 
 CITY_DIMENSIONS = [
     "poetry",
+    "toponymy",
     "geography",
     "history",
     "economy",
@@ -321,6 +322,23 @@ def validate_destination(
             _check_str(qf.get("label"), f"{m_ctx}.quick_facts[{i}].label", 2, 16, errors=errors)
             _check_str(qf.get("value"), f"{m_ctx}.quick_facts[{i}].value", 2, 50, errors=errors)
 
+    name_evo = manifest.get("name_evolution")
+    if not isinstance(name_evo, list) or not (3 <= len(name_evo) <= 8):
+        errors.append(f"{m_ctx}.name_evolution: 需包含 3 到 8 个古今地名演变节点")
+    else:
+        for i, item in enumerate(name_evo):
+            n_ctx = f"{m_ctx}.name_evolution[{i}]"
+            if not isinstance(item, dict):
+                errors.append(f"{n_ctx}: 必须为对象")
+                continue
+            _check_str(item.get("period"), f"{n_ctx}.period", 2, 24, errors=errors)
+            _check_str(item.get("name"), f"{n_ctx}.name", 1, 24, errors=errors)
+            _check_str(item.get("note"), f"{n_ctx}.note", 10, 110, errors=errors)
+            for fld in ("period", "name", "note"):
+                val = item.get(fld)
+                if isinstance(val, str) and "$" in val:
+                    warnings.append(f"{n_ctx}.{fld}: 包含 '$' 符号，建议改用中文单位")
+
     transit_cards = manifest.get("in_transit_cards")
     if not isinstance(transit_cards, list) or not (1 <= len(transit_cards) <= 6):
         errors.append(f"{m_ctx}.in_transit_cards: 需包含 1 到 6 张在途卡片")
@@ -331,7 +349,7 @@ def validate_destination(
 
     dims = manifest.get("city_dimensions")
     if dims != CITY_DIMENSIONS:
-        errors.append(f"{m_ctx}.city_dimensions: 必须严格等于 9 大维度 {CITY_DIMENSIONS}")
+        errors.append(f"{m_ctx}.city_dimensions: 必须严格等于 10 大维度 {CITY_DIMENSIONS}")
 
     for dim in CITY_DIMENSIONS:
         c_path = os.path.join(dest_dir, "city", f"{dim}.json")
@@ -385,6 +403,9 @@ def validate_destination(
         else:
             _check_str(va.get("status_coordinate"), f"{s_ctx}.value_anchor.status_coordinate", 15, 150, errors=errors)
             _check_str(va.get("founding_motive"), f"{s_ctx}.value_anchor.founding_motive", 15, 200, errors=errors)
+            _check_str(va.get("name_origin"), f"{s_ctx}.value_anchor.name_origin", 15, 240, errors=errors)
+            if isinstance(va.get("name_origin"), str) and "$" in va["name_origin"]:
+                warnings.append(f"{s_ctx}.value_anchor.name_origin: 包含 '$' 符号，建议改用中文单位")
 
         auth = s_data.get("authenticity_guide")
         if not isinstance(auth, list) or not (2 <= len(auth) <= 8):

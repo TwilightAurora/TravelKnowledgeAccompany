@@ -1,4 +1,4 @@
-const CACHE_NAME = 'travel-accompany-v5';
+const CACHE_NAME = 'travel-accompany-v6';
 const BASE_PATH = new URL('./', self.location).pathname;
 const PRECACHE_URLS = [
   BASE_PATH,

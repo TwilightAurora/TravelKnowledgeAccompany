@@ -83,6 +83,7 @@ export interface KnowledgeCard {
 
 export type CityDimension =
   | 'poetry'
+  | 'toponymy'
   | 'geography'
   | 'history'
   | 'economy'
@@ -131,6 +132,7 @@ export interface SpotGuide {
   value_anchor: {
     status_coordinate: string;
     founding_motive: string;
+    name_origin: string;
   };
   authenticity_guide: AuthenticityItem[];
   must_see_top: MustSeeItem[];
@@ -143,6 +145,12 @@ export interface SpotGuide {
   cards: KnowledgeCard[];
 }
 
+export interface NameEvolutionItem {
+  period: string;
+  name: string;
+  note: string;
+}
+
 export interface DestinationManifest {
   slug: string;
   name: string;
@@ -152,6 +160,7 @@ export interface DestinationManifest {
   center_geo: { lat: number; lng: number };
   best_seasons: string;
   quick_facts: Array<{ label: string; value: string }>;
+  name_evolution: NameEvolutionItem[];
   in_transit_cards: KnowledgeCard[];
   city_dimensions: CityDimension[];
   spots: string[];
